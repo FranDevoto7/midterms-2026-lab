@@ -1,20 +1,37 @@
 {
-  "updated_at": "2026-11-28T10:21:00Z",
+  "updated_at": "2026-11-28T18:53:59Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
+      "category": "Senate",
+      "title": "Alaska Senate Election Certification Draws Juneau Rally",
+      "summary": "Open the source for the full story.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "JournalArta",
+      "published": "2026-11-28T16:41:03Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmVRemZkVzFHNlo5ckxfeTFxaHNJbFFCLVVQUFJ6cXBITFlwelBDUHRlV29yVThuYXBqTVM5ZF9VRjhTS1J1Z2g4aTRqQ19ZUG1Td0ViVTVnWW9PdFZiOThfTzNuWFp1ZFk1czRsV3FwNHBPMHVMODdRNzdMUnVWcWExY3lDc0kwUUlYMUdMTHVndw?oc=5",
+      "concepts": [
+        "federalism"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Federalism and election administration",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
       "category": "Redistricting",
-      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
+      "title": "Federal judges block Alabama from using contested congressional map in 2026 elections",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-27T15:13:10Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
+      "source": "WTVC",
+      "published": "2026-11-28T12:23:48Z",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQdXZHUVk2Z2xjS205UGpMRlpER2lVNmlPSjZQVi1iTElKdF9CSVFXX2dfTHRRS2VIVDRLSk5pSkdpTi1uczAwS0dBOHFZMHJJWWxrVEtHanVGRVNQUmc2bzY4aDhod0ZTR0Vzb2ZYNXVsSTBGeFRqTVN4UmZScXpRTG5tRXhzam9QamRmY0tpZHZMbEEyUmNjLUR0STlYLTU0bXNTQ0pmN000WXhkSHBHcE5JcENSOU8yNm9GNVo0Nk54YkJuR0lqcjEyME5DR09oR3BwaUE3cDhEWHdWX3o0VDRwR1BjOWdQY2hXRUNsOUpyZGd3cXRib1VLU0hzLXRoZW9ocTl1Ty1oT1h0Q2Z3U3h3LWxNbHdsTmxINlltTnZxVG85VmNkMzJOUUNTRVFHdHdVZHhSMVhqYkF6MW9LZ2VWMlVhUjduVmxLYW1Ddm5vQjd5UllvRmJ1ZkdJNVZTWk5sakVmOXk1WnB6dXEyc2FUZ3h0TUFCZE93V2VwWlN2RkE?oc=5",
       "concepts": [
-        "redistricting",
-        "federalism"
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -42,6 +59,24 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-27T04:05:32Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
       "category": "Redistricting",
       "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
       "summary": "Open the source for the full story.",
@@ -60,6 +95,23 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Economy and war",
+      "title": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
+      "summary": "Clay Fuller says the GOP lost its ability to reach young voters after Charlie Kirk's assassination, urging economic policies to restore the American dream.",
+      "why": "The president’s party usually loses House seats in midterms.",
+      "source": "Fox News",
+      "published": "2026-11-28T16:00:41Z",
+      "url": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z",
+      "concepts": [
+        "midterm-penalty",
+        "referendum"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Midterm penalty",
+      "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
+    },
+    {
       "category": "Senate",
       "title": "Governor sets 12/15 date for special election to fill Iowa Senate vacancy",
       "summary": "Open the source for the full story.",
@@ -74,40 +126,6 @@
       "signal": 2,
       "mechanism": "",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
-      "title": "Democrat James Talarico flips a US Senate seat in Texas",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "KRGV",
-      "published": "2026-11-27T04:29:32Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV043cXc4SDZweVY0aTJnbUg2bDhNcW5XbW9SZjJ4NlNpVE9KWm82UmJVRlJ3NTZIUTg5WmRBNFNOOXRYdW01dXI4SE9ZemU2X1VIT2lRcjJ2dFUwZzhXZFdqUnVxUGpJcy1reWZQNmhBbmpqWmQ2M3Q2WGxsRmloaVlLODU2emU5M2FyYw?oc=5",
-      "concepts": [],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Senate",
-      "title": "Jackson, progressive Maine senator-elect, backs Van Hollen for leader",
-      "summary": "Troy Jackson, the progressive senator-elect from Maine who defeated Sen. Susan Collins (R-Maine), announced Wednesday that he will support Sen. Chris Van Hollen (D-Md.) to become the next Senate majority leader.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "The Hill",
-      "published": "2026-11-25T18:38:58Z",
-      "url": "https://thehill.com/homenews/senate/6243237-troy-jackson-chris-van-hollen-support-senate-leadership-race/",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [
-        "maine"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
     },
     {
       "category": "U.S. politics",
@@ -125,23 +143,6 @@
       "signal": 1,
       "mechanism": "Elite cues and endorsements",
       "watch": "Movement among the sender’s constituency after the cue, relative to comparable places or people."
-    },
-    {
-      "category": "Economy and war",
-      "title": "Trump Weighs-in on Veto Power, Nvidia, Iran War and Putin",
-      "summary": "While making calls to U.S.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "NBC News",
-      "published": "2026-11-27T12:15:08Z",
-      "url": "https://www.today.com/video/trump-weighs-in-on-veto-power-nvidia-iran-war-and-putin-274257989639",
-      "concepts": [
-        "referendum",
-        "veto-players"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
