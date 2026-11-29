@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-11-28T18:53:59Z",
+  "updated_at": "2026-11-29T00:34:09Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 18,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
       "category": "Senate",
@@ -21,24 +23,6 @@
       "signal": 2,
       "mechanism": "Federalism and election administration",
       "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Federal judges block Alabama from using contested congressional map in 2026 elections",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WTVC",
-      "published": "2026-11-28T12:23:48Z",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQdXZHUVk2Z2xjS205UGpMRlpER2lVNmlPSjZQVi1iTElKdF9CSVFXX2dfTHRRS2VIVDRLSk5pSkdpTi1uczAwS0dBOHFZMHJJWWxrVEtHanVGRVNQUmc2bzY4aDhod0ZTR0Vzb2ZYNXVsSTBGeFRqTVN4UmZScXpRTG5tRXhzam9QamRmY0tpZHZMbEEyUmNjLUR0STlYLTU0bXNTQ0pmN000WXhkSHBHcE5JcENSOU8yNm9GNVo0Nk54YkJuR0lqcjEyME5DR09oR3BwaUE3cDhEWHdWX3o0VDRwR1BjOWdQY2hXRUNsOUpyZGd3cXRib1VLU0hzLXRoZW9ocTl1Ty1oT1h0Q2Z3U3h3LWxNbHdsTmxINlltTnZxVG85VmNkMzJOUUNTRVFHdHdVZHhSMVhqYkF6MW9LZ2VWMlVhUjduVmxLYW1Ddm5vQjd5UllvRmJ1ZkdJNVZTWk5sakVmOXk1WnB6dXEyc2FUZ3h0TUFCZE93V2VwWlN2RkE?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -77,24 +61,6 @@
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
-      "category": "Redistricting",
-      "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-27T01:19:24Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHlPeDNnZGpjNE9wbzNCRnlJZEVtei1zMXUzU25DWFA4aVZmVUN0Y056X3FuaFBfYmx6UGltbE5QdG13QmJaYkd1TVlCckxiTGVzSkFFSWdmc3pZNWhsZmNYT0Rmb09UOXhEWVZQQU83aGphOTdiSHBKNTB3ZkdzbjhscEwwZDlKNU5lYTV4WXFRQmJqdlQxd3NDNFBqcjjSAaQBQVVfeXFMTjZuWnR2MDNFdGk1Q3ZnMElLeUJJd19SXzVWY2VpakkzVUxmdENOTEN2YnI2STRkNDd2cFJETlhHQTQ5X0NqWTZUc2Y1aXB0WHJpWFhqNEEyMkJVbmVYd2tXTlM4R3N1Yy1NbXFkN281TTV3V3JWXzFsLVBaU08yU0tQUnhTVlB5Mlg1MkptdGhhRExlNjlUR28tQV9QSzEyNDRkQ0o?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Economy and war",
       "title": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
       "summary": "Clay Fuller says the GOP lost its ability to reach young voters after Charlie Kirk's assassination, urging economic policies to restore the American dream.",
@@ -112,20 +78,20 @@
       "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
     },
     {
-      "category": "Senate",
-      "title": "Governor sets 12/15 date for special election to fill Iowa Senate vacancy",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Radio Iowa",
-      "published": "2026-11-27T19:03:21Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXdTYlZYY01PbU1FZ21XYTVNUS13dnRWRGtLNndjX1VNQTBvX0dlaVJDUldiYzJ2YnhoZFM4RDdRUjlvYUZNZjlCeU1NeGU5VUNzUFNGZUdyUnVLU0FvbWFfYkQ0NWlMcGV3RXNPN2FTeVp1MVpNY3NJZkFWbWx2MmUzM1JDa3Y4MzMtLTdya2VoQnI5cV9NT0dnRFhKbDBaU3FDVFpxcUhvRTc0VGJfOA?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
+      "category": "Economy and war",
+      "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+      "summary": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "PBS News",
+      "published": "2026-11-28T22:29:03Z",
+      "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+      "concepts": [
+        "referendum"
       ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     },
     {
       "category": "U.S. politics",
@@ -143,6 +109,39 @@
       "signal": 1,
       "mechanism": "Elite cues and endorsements",
       "watch": "Movement among the sender’s constituency after the cue, relative to comparable places or people."
+    },
+    {
+      "category": "Economy and war",
+      "title": "Trump Weighs-in on Veto Power, Nvidia, Iran War and Putin",
+      "summary": "While making calls to U.S.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "NBC News",
+      "published": "2026-11-27T12:15:08Z",
+      "url": "https://www.today.com/video/trump-weighs-in-on-veto-power-nvidia-iran-war-and-putin-274257989639",
+      "concepts": [
+        "referendum",
+        "veto-players"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+    },
+    {
+      "category": "Turnout",
+      "title": "Voter turnout surged in many states in the midterms, but not in Arkansas",
+      "summary": "Open the source for the full story.",
+      "why": "Margins change when voters switch, or when a different electorate shows up.",
+      "source": "Kiowa County Press",
+      "published": "2026-11-28T12:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEVNbkstUVQ5Vm9oZUF1YTZhX3RoNE50R0VSOEJqbGkxZFFCNjkzTjRxd3FDNG9nTGMxQ1E1SnZ4c20yRi03dFZTMkJrUzQyd1lOeHVUalNOc0NsUkFMS0tNb0FuVEJkUjJIbjVtV1ZGejNuaU1ZOThXNExnTUhrQmdEaHozOTRqV1ZDWEJLMzFiNDV4RFE?oc=5",
+      "concepts": [
+        "turnout"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Turnout versus persuasion",
+      "watch": "Turnout by county relative to 2022 and 2024; later, validated voter files."
     }
   ]
 }
