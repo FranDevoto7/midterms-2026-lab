@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-11-29T00:34:09Z",
+  "updated_at": "2026-11-29T08:42:22Z",
   "mode": "automatic-rss",
-  "feeds_ok": 18,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
     {
       "category": "Senate",
@@ -41,24 +39,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-27T04:05:32Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
       "category": "Economy and war",
@@ -135,6 +115,22 @@
       "source": "Kiowa County Press",
       "published": "2026-11-28T12:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEVNbkstUVQ5Vm9oZUF1YTZhX3RoNE50R0VSOEJqbGkxZFFCNjkzTjRxd3FDNG9nTGMxQ1E1SnZ4c20yRi03dFZTMkJrUzQyd1lOeHVUalNOc0NsUkFMS0tNb0FuVEJkUjJIbjVtV1ZGejNuaU1ZOThXNExnTUhrQmdEaHozOTRqV1ZDWEJLMzFiNDV4RFE?oc=5",
+      "concepts": [
+        "turnout"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Turnout versus persuasion",
+      "watch": "Turnout by county relative to 2022 and 2024; later, validated voter files."
+    },
+    {
+      "category": "Turnout",
+      "title": "Democrats see missed opportunities after Black turnout surge across the South",
+      "summary": "Open the source for the full story.",
+      "why": "Margins change when voters switch, or when a different electorate shows up.",
+      "source": "Livingston Parish News",
+      "published": "2026-11-28T10:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEFVVkZMU183XzhndWpyRDh0b0xDaE1VT1BBSXpCWURHWVdXaGttWUR5TXFUZG93Mmc4VUllRnpZbV9VRXVnNG0tdlNyelRidDJBVVRJSTZ1MjFUdUtucDJOUWNhM2U4T05VSWJhMjhjcXhRRXE3RW1qdEdkbUVNekJHcjNRd3NIYmdqVDUzYjVmZnozaGRpV25hODgyZGF5YjVWOWJMeTVPY2thOXI0dHJlYlFoU2hjYnlKUndpb1VCdlhLTndQQQ?oc=5",
       "concepts": [
         "turnout"
       ],
