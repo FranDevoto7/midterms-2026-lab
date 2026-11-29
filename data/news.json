@@ -1,26 +1,43 @@
 {
-  "updated_at": "2026-11-29T08:42:22Z",
+  "updated_at": "2026-11-29T17:46:35Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
-      "category": "Senate",
-      "title": "Alaska Senate Election Certification Draws Juneau Rally",
+      "category": "Redistricting",
+      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
       "summary": "Open the source for the full story.",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "JournalArta",
-      "published": "2026-11-28T16:41:03Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNmVRemZkVzFHNlo5ckxfeTFxaHNJbFFCLVVQUFJ6cXBITFlwelBDUHRlV29yVThuYXBqTVM5ZF9VRjhTS1J1Z2g4aTRqQ19ZUG1Td0ViVTVnWW9PdFZiOThfTzNuWFp1ZFk1czRsV3FwNHBPMHVMODdRNzdMUnVWcWExY3lDc0kwUUlYMUdMTHVndw?oc=5",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T11:02:14Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
       "concepts": [
+        "redistricting",
         "federalism"
       ],
       "cases": [
-        "alaska"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Federalism and election administration",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Immigration enforcement becomes a flashpoint in Maine Senate race after fatal ICE shooting",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-29T11:27:20Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEQtY1YzWFdDd3BMZzZaT2RGVHVlSXJkQ2pMQnViM0RnRUQ3NHVfUk45OW9UcTlibUwtSUppTmczNkFOTGcyUm1MMGZmMC1Xb2tGV3Z0b2V3MmFER0RYdWR1VS1RSFdfR0k4elRRMkdUTHJsSUVGWUhOU0dVeTF4cW1YWFRnOUE1WGZwV2kyaUN2Wk1tWGdSMTZMbktzNWZxZk91NzlxTEJmbjdNMndMQ2VR0gG3AUFVX3lxTE0xUFJCYWhia1IxMC0wa2RmclhCVERGXzR3c1UyTVVzSExZNGxKSjRKZWxqYnRoZVZ3RzdFOG92SkR4TkxEWnVNVVIzRzk3dVlYLUJEUzZCT1UwVnEtdm8zR0NCSExrR3BBb2YwOHdFTmYzTDEwenBpUy0xLURKZmg2b0NOaXZGZUJRVEp1WEE2eDR5Vkp3b0wxTVlWVTBnYUprRUFwbkFzVWFMTnA0YUhOaHBiSnBPYw?oc=5",
+      "concepts": [],
+      "cases": [
+        "maine"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
     },
     {
       "category": "Redistricting",
@@ -58,13 +75,29 @@
       "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
     },
     {
+      "category": "U.S. politics",
+      "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
+      "summary": "The 2028 White House race is underway in the early primary states, where GOP strategist Jim Merrill says contenders don't wait for January 2027 to run.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "Fox News",
+      "published": "2026-11-29T15:00:17Z",
+      "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Whether primary losers’ supporters return in November, and how replacement nominees perform."
+    },
+    {
       "category": "Economy and war",
-      "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
-      "summary": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made.",
+      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+      "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
       "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "PBS News",
-      "published": "2026-11-28T22:29:03Z",
-      "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+      "source": "NPR",
+      "published": "2026-11-29T13:06:18Z",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
       "concepts": [
         "referendum"
       ],
@@ -75,69 +108,35 @@
     },
     {
       "category": "U.S. politics",
-      "title": "Cenk Uygur backs Ro Khanna in 2028 race",
-      "summary": "Progressive media personality Cenk Uygur on Thursday backed Rep. Ro Khanna (D-Calif.) as a candidate in the 2028 presidential race if he decides to run. “So, 2028 presidential campaign starts right now. I endorse Rep.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "The Hill",
-      "published": "2026-11-27T18:04:27Z",
-      "url": "https://thehill.com/homenews/campaign/6245451-cenk-uygur-ro-khanna-2028-election/",
+      "title": "Utah Democrats’ race to replace Mike Lee is on",
+      "summary": "This year’s blue wave gives Democrats in the ruby-red state hope they can oust a Trump ally. They already have ideas of who to recruit.",
+      "why": "The president’s party usually loses House seats in midterms.",
+      "source": "Politico",
+      "published": "2026-11-29T14:00:00Z",
+      "url": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
       "concepts": [
-        "elite-cues",
-        "party-coalitions"
+        "midterm-penalty"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Movement among the sender’s constituency after the cue, relative to comparable places or people."
+      "mechanism": "Midterm penalty",
+      "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
     },
     {
-      "category": "Economy and war",
-      "title": "Trump Weighs-in on Veto Power, Nvidia, Iran War and Putin",
-      "summary": "While making calls to U.S.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "NBC News",
-      "published": "2026-11-27T12:15:08Z",
-      "url": "https://www.today.com/video/trump-weighs-in-on-veto-power-nvidia-iran-war-and-putin-274257989639",
-      "concepts": [
-        "referendum",
-        "veto-players"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
-    },
-    {
-      "category": "Turnout",
-      "title": "Voter turnout surged in many states in the midterms, but not in Arkansas",
+      "category": "Governors",
+      "title": "Becerra wins governor race, first Latino elected to position in California",
       "summary": "Open the source for the full story.",
-      "why": "Margins change when voters switch, or when a different electorate shows up.",
-      "source": "Kiowa County Press",
-      "published": "2026-11-28T12:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEVNbkstUVQ5Vm9oZUF1YTZhX3RoNE50R0VSOEJqbGkxZFFCNjkzTjRxd3FDNG9nTGMxQ1E1SnZ4c20yRi03dFZTMkJrUzQyd1lOeHVUalNOc0NsUkFMS0tNb0FuVEJkUjJIbjVtV1ZGejNuaU1ZOThXNExnTUhrQmdEaHozOTRqV1ZDWEJLMzFiNDV4RFE?oc=5",
+      "why": "Durable coalition change is not the same as one unusual election.",
+      "source": "FOX40",
+      "published": "2026-11-29T09:16:38Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZXNSY09QM25QVkpycGhFd3FONmswVk5vekg5NU9IUE90c3gtMXRaTEFrNGZHM2Z1WnVfOHk0SkNZaU11RkNOcldrNElwQ0xTOGg3OXZ4N2xRWXlrVGtheTRwY0tfX1E3WWl3Wm12V3NSMU9ySHlxb0lFc2lrOVJYR0tfc2c3aWFEdWJMcW5nY3BHSjFMRnZlbU0zZlJFWHlNQjhRcUxsTnkyQW8?oc=5",
       "concepts": [
-        "turnout"
+        "realignment"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Turnout versus persuasion",
-      "watch": "Turnout by county relative to 2022 and 2024; later, validated voter files."
-    },
-    {
-      "category": "Turnout",
-      "title": "Democrats see missed opportunities after Black turnout surge across the South",
-      "summary": "Open the source for the full story.",
-      "why": "Margins change when voters switch, or when a different electorate shows up.",
-      "source": "Livingston Parish News",
-      "published": "2026-11-28T10:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOEFVVkZMU183XzhndWpyRDh0b0xDaE1VT1BBSXpCWURHWVdXaGttWUR5TXFUZG93Mmc4VUllRnpZbV9VRXVnNG0tdlNyelRidDJBVVRJSTZ1MjFUdUtucDJOUWNhM2U4T05VSWJhMjhjcXhRRXE3RW1qdEdkbUVNekJHcjNRd3NIYmdqVDUzYjVmZnozaGRpV25hODgyZGF5YjVWOWJMeTVPY2thOXI0dHJlYlFoU2hjYnlKUndpb1VCdlhLTndQQQ?oc=5",
-      "concepts": [
-        "turnout"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Turnout versus persuasion",
-      "watch": "Turnout by county relative to 2022 and 2024; later, validated voter files."
+      "mechanism": "Realignment versus short-term swing",
+      "watch": "Whether the 2024 shift among Hispanic voters in Texas persists, reverses or deepens, office by office."
     }
   ]
 }
