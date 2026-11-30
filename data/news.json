@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-30T08:11:42Z",
+  "updated_at": "2026-11-30T21:23:36Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
       "category": "Redistricting",
-      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
+      "title": "Mississippi governor calls for Supreme Court redistricting special session",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T11:02:14Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
+      "source": "The Hill",
+      "published": "2026-11-30T21:01:00Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjJCeXp4cXBxbW5ZZUk2SVEtZERfOEc4ckNjcjVqb1hEbDI4ZGs0dDhPNDNVanBrbzdfYXlIU0NIbkFQajJINEpLNGxBNHNGYXVDX1FTMEJwQ1Rya2xINTRVNFk2c2ZKSjRuVUppd3J3QldJQnNjajU2QUVhaGlvTWRtZkZwRElkb19FNFV0TVRDVEJv0gGaAUFVX3lxTFBYcFJtTjZJT1dPRk1IZnZSOVlYWlB0NW96UmVhbG1TQjNfMkdaXzVOemg2RkxGRU5UQkI5LXZCVzdOWERoc0U1T214aHlzNUZHNHh3NWNoS2VMb1VLb2NQWTBsWjNFRlVMLVRqaDhkZVZjTm1kMllXVGYwb2Z1Q1pXNVZmRTUyNmZpNTluSEYyeUFDT21pNmRWX3c?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
@@ -24,22 +24,73 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
+      "category": "Redistricting",
+      "title": "Trump's redistricting wars are not over yet",
       "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T15:27:29Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Downballot",
+      "published": "2026-11-30T12:03:54Z",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CY2wwU3poYkRrTHd6bVJjZzNCVndIQ1JzNG1CQ281VFZ0RzNZYUZaNjZ6cVhGTWJmZmtacnJ0S2ZQWmVNTkg0aHRMT1JsSzdVNDRZWlBTTU95d1VVdVhlQUNTU2VQUmViY2hKNzlnTXhhWms?oc=5",
       "concepts": [
-        "party-coalitions"
+        "redistricting"
       ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Talarico Defeats Paxton in Texas Senate Race",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Wisevoter",
+      "published": "2026-11-30T13:18:24Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDc5NGtyelQ3U0Z6WVJJbG93cnBndG5DcGRybGZEVUc4empIbzd4WjdrTUJfeElzcGdEZ0JNNDlLY1NyTmxESG1EenV6bUhmdllTdXcwSm8tZ1R2M3BoZTgxanFBOVpyWDBkbFZUU0ltMXVnajNsdDhpVlJhbHluX1VXRm5IdW5DX3hkY2hYaw?oc=5",
+      "concepts": [],
       "cases": [
         "texas"
       ],
       "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
+      "mechanism": "",
       "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Senate",
+      "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "The Texas Tribune",
+      "published": "2026-11-30T11:01:43Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU14dXVnV0lOVEhQczFfMzZyVF85SUpVWDVTZkNHR3drdG1xNFVoS2hQTkQyQ2NvNmU3U2N3anIyXzJQVmVrb18tRTM2VjktdEhKSlBFRC1Kb2xJVFB3OWxfTDFLWS04bllmclJEN2U2bkhaVmlEZ08yQ2hjZEdTaUk0cWFzaWJLMFZNaUZLakJrb280czJkaUlsN0dpajBHVkR1WmdzQUQxRFU?oc=5",
+      "concepts": [],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-28T11:02:22Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "House",
@@ -74,65 +125,16 @@
       "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
-      "category": "Senate",
-      "title": "Democrats win South Carolina Senate race in rebuke to Trump",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Awani International",
-      "published": "2026-11-28T19:40:10Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmd6M2RYRXVPQUVQQU05SlN5S2hfVldHSDNYYmloTWo3eWR6SFg4VjdSaUFVX08xQkxNYTBlNDV4TFlPblJkenk4N08xdS1lOFBvT3B3WXhaT0prTlFPU2pBMUtLWDh6LVlIOXNpZ0gtLWREU0JzR1RBbnB4aVhkaHZiSUlIMm9wRWY4QTdFSlZVcmFuNmFia3NuWm03UmY1TFg2SGEzQQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Redistricting",
-      "title": "What Democrats’ Sweeping Midterm Wins Could Mean for the Redistricting Battle",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-11-27T08:30:16Z",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVV4Qnp1WjFzVGwyaW96LUo5TGM0d3VLU2ZtOWRXVXg0OUNhNnJVYll4dThXVE1MTmFIcjBTNE5aaXJfLWhfaXA1dGd4SWtsOGg2U08yQ3RGSnJfTUNCVlo2T0tVTXZHSlRIaE9iVF8wYkJoUkhhOFk5R0ZKVGloQmQ4WFhPVFMyVld3aHgyVjM3R1pZdGpqa2lrOHB2alRuemE4WUhhNE9acnRxSThwdmV1VkxwdndoRGFCUUtyR3ZkcldwZkRv?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Economy and war",
-      "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
-      "summary": "Kevin Hasset's remarks come as Jensen Huang is scheduled to appear for closed-door transcribed interviews with three House committees on Tuesday. On Thursday, he is scheduled to testify in a public hearing at the Senate Banking Committee.",
+      "title": "War on Women Report: Huge Election Wins, Some Abortion-Rights Losses; Federal Court Ends Pregnant Worker Protections; Another Member of Congress Accused of Sexual Harassment",
+      "summary": "Open the source for the full story.",
       "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "PBS News",
-      "published": "2026-11-29T21:40:21Z",
-      "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+      "source": "Ms. Magazine",
+      "published": "2026-11-30T20:55:15Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYzcyR1k5NVlqMW4xRy1EZDFRdEQwb3BIUWRTWEVVaXVBN1hUdU1ZdWE0c0dmSmQ4cWlkRnI3enZDSEpLbnJYaVFhd2lzUVJYOTl6U3JScVJFaVFTSVVQV3NMTlRSbHBqQ1R1VXB6cXg5SGE3MnIyd0hWbEE4cGxWRDkyQWQ1Yk9RN2NZajgxVXZFaWVXcG1Fa2dLRXQ1VTNhaHZLalA4V1Zmd0FBRnlRMzg1M3R3NUZTbjFJalgwU0dIV3dFajhBdjVPbW44TEJUX1Zj?oc=5",
       "concepts": [
-        "referendum"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
-    },
-    {
-      "category": "Economy and war",
-      "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop",
-      "summary": "Returning Alabama Rep.-elect Jerry Carl shares lessons from the Pelosi-era House minority, urges GOP unity under Jim Jordan and questions post-election gas prices.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Fox News",
-      "published": "2026-11-29T19:00:42Z",
-      "url": "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop",
-      "concepts": [
-        "referendum"
+        "referendum",
+        "federalism"
       ],
       "cases": [],
       "signal": 1,
