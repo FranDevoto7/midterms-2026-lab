@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:46:35Z",
+  "updated_at": "2026-11-30T00:07:26Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -25,19 +25,71 @@
     },
     {
       "category": "Senate",
-      "title": "Immigration enforcement becomes a flashpoint in Maine Senate race after fatal ICE shooting",
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
       "summary": "Open the source for the full story.",
-      "why": "",
+      "why": "Nominations reveal bargaining among a party’s factions.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-29T11:27:20Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUEQtY1YzWFdDd3BMZzZaT2RGVHVlSXJkQ2pMQnViM0RnRUQ3NHVfUk45OW9UcTlibUwtSUppTmczNkFOTGcyUm1MMGZmMC1Xb2tGV3Z0b2V3MmFER0RYdWR1VS1RSFdfR0k4elRRMkdUTHJsSUVGWUhOU0dVeTF4cW1YWFRnOUE1WGZwV2kyaUN2Wk1tWGdSMTZMbktzNWZxZk91NzlxTEJmbjdNMndMQ2VR0gG3AUFVX3lxTE0xUFJCYWhia1IxMC0wa2RmclhCVERGXzR3c1UyTVVzSExZNGxKSjRKZWxqYnRoZVZ3RzdFOG92SkR4TkxEWnVNVVIzRzk3dVlYLUJEUzZCT1UwVnEtdm8zR0NCSExrR3BBb2YwOHdFTmYzTDEwenBpUy0xLURKZmg2b0NOaXZGZUJRVEp1WEE2eDR5Vkp3b0wxTVlWVTBnYUprRUFwbkFzVWFMTnA0YUhOaHBiSnBPYw?oc=5",
+      "published": "2026-11-29T15:27:29Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "House",
+      "title": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
+      "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
+      "why": "",
+      "source": "CBS News",
+      "published": "2026-11-29T19:58:43Z",
+      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
       "concepts": [],
       "cases": [
-        "maine"
+        "pennsylvania"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
+      "watch": "Whether the four districts swing by similar amounts."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Federal judges block Alabama from using contested congressional map in 2026 elections",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WTVC",
+      "published": "2026-11-28T12:23:48Z",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQdXZHUVk2Z2xjS205UGpMRlpER2lVNmlPSjZQVi1iTElKdF9CSVFXX2dfTHRRS2VIVDRLSk5pSkdpTi1uczAwS0dBOHFZMHJJWWxrVEtHanVGRVNQUmc2bzY4aDhod0ZTR0Vzb2ZYNXVsSTBGeFRqTVN4UmZScXpRTG5tRXhzam9QamRmY0tpZHZMbEEyUmNjLUR0STlYLTU0bXNTQ0pmN000WXhkSHBHcE5JcENSOU8yNm9GNVo0Nk54YkJuR0lqcjEyME5DR09oR3BwaUE3cDhEWHdWX3o0VDRwR1BjOWdQY2hXRUNsOUpyZGd3cXRib1VLU0hzLXRoZW9ocTl1Ty1oT1h0Q2Z3U3h3LWxNbHdsTmxINlltTnZxVG85VmNkMzJOUUNTRVFHdHdVZHhSMVhqYkF6MW9LZ2VWMlVhUjduVmxLYW1Ddm5vQjd5UllvRmJ1ZkdJNVZTWk5sakVmOXk1WnB6dXEyc2FUZ3h0TUFCZE93V2VwWlN2RkE?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Democrats win South Carolina Senate race in rebuke to Trump",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Awani International",
+      "published": "2026-11-28T19:40:10Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmd6M2RYRXVPQUVQQU05SlN5S2hfVldHSDNYYmloTWo3eWR6SFg4VjdSaUFVX08xQkxNYTBlNDV4TFlPblJkenk4N08xdS1lOFBvT3B3WXhaT0prTlFPU2pBMUtLWDh6LVlIOXNpZ0gtLWREU0JzR1RBbnB4aVhkaHZiSUlIMm9wRWY4QTdFSlZVcmFuNmFia3NuWm03UmY1TFg2SGEzQQ?oc=5",
+      "concepts": [],
+      "cases": [
+        "reach"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
     },
     {
       "category": "Redistricting",
@@ -59,45 +111,12 @@
     },
     {
       "category": "Economy and war",
-      "title": "GOP lawmaker who defied blue wave reveals roadmap to win back Gen Z",
-      "summary": "Clay Fuller says the GOP lost its ability to reach young voters after Charlie Kirk's assassination, urging economic policies to restore the American dream.",
-      "why": "The president’s party usually loses House seats in midterms.",
-      "source": "Fox News",
-      "published": "2026-11-28T16:00:41Z",
-      "url": "https://www.foxnews.com/politics/gop-lawmaker-who-defied-blue-wave-reveals-roadmap-win-back-gen-z",
-      "concepts": [
-        "midterm-penalty",
-        "referendum"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Midterm penalty",
-      "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
-    },
-    {
-      "category": "U.S. politics",
-      "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
-      "summary": "The 2028 White House race is underway in the early primary states, where GOP strategist Jim Merrill says contenders don't wait for January 2027 to run.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "Fox News",
-      "published": "2026-11-29T15:00:17Z",
-      "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Whether primary losers’ supporters return in November, and how replacement nominees perform."
-    },
-    {
-      "category": "Economy and war",
-      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-      "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+      "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+      "summary": "Kevin Hasset's remarks come as Jensen Huang is scheduled to appear for closed-door transcribed interviews with three House committees on Tuesday. On Thursday, he is scheduled to testify in a public hearing at the Senate Banking Committee.",
       "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "NPR",
-      "published": "2026-11-29T13:06:18Z",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+      "source": "PBS News",
+      "published": "2026-11-29T21:40:21Z",
+      "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
       "concepts": [
         "referendum"
       ],
@@ -107,36 +126,20 @@
       "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     },
     {
-      "category": "U.S. politics",
-      "title": "Utah Democrats’ race to replace Mike Lee is on",
-      "summary": "This year’s blue wave gives Democrats in the ruby-red state hope they can oust a Trump ally. They already have ideas of who to recruit.",
-      "why": "The president’s party usually loses House seats in midterms.",
-      "source": "Politico",
-      "published": "2026-11-29T14:00:00Z",
-      "url": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
+      "category": "Economy and war",
+      "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop",
+      "summary": "Returning Alabama Rep.-elect Jerry Carl shares lessons from the Pelosi-era House minority, urges GOP unity under Jim Jordan and questions post-election gas prices.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "Fox News",
+      "published": "2026-11-29T19:00:42Z",
+      "url": "https://www.foxnews.com/politics/returning-house-republican-shares-minority-survival-playbook-questions-petro-friends-gas-drop",
       "concepts": [
-        "midterm-penalty"
+        "referendum"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Midterm penalty",
-      "watch": "Net House seat change, the national House vote, and whether losses concentrate in seats the president’s party won narrowly in 2024."
-    },
-    {
-      "category": "Governors",
-      "title": "Becerra wins governor race, first Latino elected to position in California",
-      "summary": "Open the source for the full story.",
-      "why": "Durable coalition change is not the same as one unusual election.",
-      "source": "FOX40",
-      "published": "2026-11-29T09:16:38Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZXNSY09QM25QVkpycGhFd3FONmswVk5vekg5NU9IUE90c3gtMXRaTEFrNGZHM2Z1WnVfOHk0SkNZaU11RkNOcldrNElwQ0xTOGg3OXZ4N2xRWXlrVGtheTRwY0tfX1E3WWl3Wm12V3NSMU9ySHlxb0lFc2lrOVJYR0tfc2c3aWFEdWJMcW5nY3BHSjFMRnZlbU0zZlJFWHlNQjhRcUxsTnkyQW8?oc=5",
-      "concepts": [
-        "realignment"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Realignment versus short-term swing",
-      "watch": "Whether the 2024 shift among Hispanic voters in Texas persists, reverses or deepens, office by office."
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
