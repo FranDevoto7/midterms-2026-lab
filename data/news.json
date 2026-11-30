@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:07:26Z",
+  "updated_at": "2026-11-30T08:11:42Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -58,22 +58,20 @@
       "watch": "Whether the four districts swing by similar amounts."
     },
     {
-      "category": "Redistricting",
-      "title": "Federal judges block Alabama from using contested congressional map in 2026 elections",
+      "category": "Senate",
+      "title": "FULL TAKEDOWN: 8 Minutes Of James Talarico Destroying Trump & MAGA In Texas | Midterms 2026",
       "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WTVC",
-      "published": "2026-11-28T12:23:48Z",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQdXZHUVk2Z2xjS205UGpMRlpER2lVNmlPSjZQVi1iTElKdF9CSVFXX2dfTHRRS2VIVDRLSk5pSkdpTi1uczAwS0dBOHFZMHJJWWxrVEtHanVGRVNQUmc2bzY4aDhod0ZTR0Vzb2ZYNXVsSTBGeFRqTVN4UmZScXpRTG5tRXhzam9QamRmY0tpZHZMbEEyUmNjLUR0STlYLTU0bXNTQ0pmN000WXhkSHBHcE5JcENSOU8yNm9GNVo0Nk54YkJuR0lqcjEyME5DR09oR3BwaUE3cDhEWHdWX3o0VDRwR1BjOWdQY2hXRUNsOUpyZGd3cXRib1VLU0hzLXRoZW9ocTl1Ty1oT1h0Q2Z3U3h3LWxNbHdsTmxINlltTnZxVG85VmNkMzJOUUNTRVFHdHdVZHhSMVhqYkF6MW9LZ2VWMlVhUjduVmxLYW1Ddm5vQjd5UllvRmJ1ZkdJNVZTWk5sakVmOXk1WnB6dXEyc2FUZ3h0TUFCZE93V2VwWlN2RkE?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
+      "why": "",
+      "source": "The Times of India",
+      "published": "2026-11-30T00:55:55Z",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUklUVDJEcldBZFRrT3hDemMyVGh3VjNGNFRKdXhzcDk0azQ0N1RrWkxVVHlKNzBYYzh5RHB4ZWlVTWpuS3BRWGt1RXZTeTB2SEMzQXdSQkI1TEVyb0VUblA0ZUxBUVhHYjBFSThaSHYyRU93LTRlaWRLQXBmbFBGVlBtT0pyeEFIU0IxZTdTVW03Y3kyVVo4ZWhZOUVnOHNuNkJzZWdxTHFESzJmLXc5MTc4QXdodjVKdkdBVmJiTnBzcjRZQUlLWE04bHBScURhb21vNHl5OF9qQnp6WGtZcWdlc2xGb2VHQkl2czdDSzl2d2gtUDFoaE1NWdIBgAJBVV95cUxQbUJWNUpxS2liaXYwaXF6bzJxRzBWUmRKZnFLMjJ0dF9kYU9ubFlFek5VUkEtU1hRSkxCdjVHNGg3LU5vWUNVektNNDV1bWVidU9fOFpkaGpXYUJwbFRlaFNVeE5KYWlzcGR1MC1CVVJRdmlWLTBuNXJRaG5ocEFrb2xyNG5YOXpWeDBJTU9MSFQ0NzFGdGxZeUx4VkducTJzOEtwTWhSUUV3M1NaODNsSVU0UG9SVjZFaFFQdG9leVlVblU3R1RNczM2bFdZVm9mUFJ2WFRrZWNiS19Icml3aHA3WmozTm5yd3RPMnpfMlV4M0ZNMVJQWkJ2M0JKaEN5?oc=5",
+      "concepts": [],
       "cases": [
-        "redistricting"
+        "texas"
       ],
       "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Senate",
@@ -96,9 +94,9 @@
       "title": "What Democrats’ Sweeping Midterm Wins Could Mean for the Redistricting Battle",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Time Magazine",
-      "published": "2026-11-27T08:00:55Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFhvWXAxQmhJQjUxWUNOWDRVdlRiYlc4X3dKTG9kTy1PSkZmd3dXYklrS2ZsX055cHN2MWpOZ0JQR3hrQ3E5YXBzWlRIQ3dTZTRMRUwxRzN4TEZZeGdBQkxYZUpmelN3WHZiN1diUl8tdXRFUGtSZlhDeFFIUVlRdS0yN1l3aXg2WlI4?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-11-27T08:30:16Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTVV4Qnp1WjFzVGwyaW96LUo5TGM0d3VLU2ZtOWRXVXg0OUNhNnJVYll4dThXVE1MTmFIcjBTNE5aaXJfLWhfaXA1dGd4SWtsOGg2U08yQ3RGSnJfTUNCVlo2T0tVTXZHSlRIaE9iVF8wYkJoUkhhOFk5R0ZKVGloQmQ4WFhPVFMyVld3aHgyVjM3R1pZdGpqa2lrOHB2alRuemE4WUhhNE9acnRxSThwdmV1VkxwdndoRGFCUUtyR3ZkcldwZkRv?oc=5",
       "concepts": [
         "redistricting"
       ],
