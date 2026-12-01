@@ -1,20 +1,58 @@
 {
-  "updated_at": "2026-11-30T21:23:36Z",
+  "updated_at": "2026-12-01T10:50:59Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 18,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
       "category": "Redistricting",
-      "title": "Mississippi governor calls for Supreme Court redistricting special session",
+      "title": "Mississippi governor calls special session on state Supreme Court redistricting",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Hill",
-      "published": "2026-11-30T21:01:00Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjJCeXp4cXBxbW5ZZUk2SVEtZERfOEc4ckNjcjVqb1hEbDI4ZGs0dDhPNDNVanBrbzdfYXlIU0NIbkFQajJINEpLNGxBNHNGYXVDX1FTMEJwQ1Rya2xINTRVNFk2c2ZKSjRuVUppd3J3QldJQnNjajU2QUVhaGlvTWRtZkZwRElkb19FNFV0TVRDVEJv0gGaAUFVX3lxTFBYcFJtTjZJT1dPRk1IZnZSOVlYWlB0NW96UmVhbG1TQjNfMkdaXzVOemg2RkxGRU5UQkI5LXZCVzdOWERoc0U1T214aHlzNUZHNHh3NWNoS2VMb1VLb2NQWTBsWjNFRlVMLVRqaDhkZVZjTm1kMllXVGYwb2Z1Q1pXNVZmRTUyNmZpNTluSEYyeUFDT21pNmRWX3c?oc=5",
+      "source": "Washington Examiner",
+      "published": "2026-12-01T01:47:55Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHozTzZIN1Rfb29jZktQVl9oZnIyN0hKQTVDbTV1MmpYT0NWa2dTTm1CaDVnNDZzbW9RTmdkLWlSeGw0M1c2Z3QtYXhHOGFZSU9CXzRYVzR2cWhycWc5QmpHSE00dk1MU21tWGg4X3pTMjhObzQyUERDczkxWEVzeXl1WTAxLXJkWWF3LU5ndEQ1YUQyS01HZ09CZTFrTDYzTGtKLWg2Ti1CQk9RTGNtSHRlZw?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "ACLU of Mississippi responds to governor’s redistricting plan",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WLBT",
+      "published": "2026-12-01T00:08:00Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0pfQ2ZTRmJlM3BvSkh2dVF5WjlkUjJfWnVVREJXUlQ2bHJvdVozRUgwMGYtbHhQOWVDV0JzRXpsdUtnTW9XVVczQzRSYVFaYjh5dzdNSEJkUmJMTWNvbTYtUjZyNWlySlBSZTlQT1IyT3E5bzdDeFZiQmQ2aWxaTFBRVk81OV9DeDNnZndqTTbSAaQBQVVfeXFMTlozajlJTlh5bmt5RjcySERLWldxMEZkQVpCTjRKTWhhVWFGQmJzTkEzV2x2dnlPQnd0b3FIX1Q2U1JWN0Rpd19yQ3ZNbmk0MTh3QTY3ZzJMb1NieU9lTzBoSElrZFUtbjlDWENuSWx0cU1sSUJXcDFOZVQtMWdQckQ3TUtiMWcwTTcxUElEa2xWS1Fyc19veGdSYVZqNnNOTzhGeTQ?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "NDRC Statement on Mississippi Governor Announcing Special Session for Mid-Decade Gerrymandering",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "National Democratic Redistricting Committee",
+      "published": "2026-11-30T21:29:01Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQam5Camp5OG9NLUo3eWVwR1o1LTJ5WUVlUzN1cHljOHE1Z2FReG5OOF9lTnRTZ2pIZFpXSGcxX0NELUE1dFZiSjRmTEVaaXB1SWxtYWpMbnBYZjJ2Mml2OW1YSmpvLS1LWFRNUWpRSWxIcVZfUVkzRDJwUm9fbXhmeTJaOGJJVS1aSzdQajlGNVFMdHR0WThEMWhZazRxRDRSbGpTZ2hrd3A1cEYyRkt3WEFzZFB2azh3UW1PRzA0czBaZ19UQXlEd3Rmci0?oc=5",
+      "concepts": [
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -40,6 +78,22 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Washington Examiner",
+      "published": "2026-11-30T23:37:46Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFdzWGlLM2c0Tm1USDlLSEVrRUpKXzl0LXZPTGp2dGxVZzJBZHMzSVU1a3M0RzF2Mmplb2x0dTRoR2hMVVBZZ3o4cHMxY0JHN2ZWVUlmZUoyMHMzRmM5WHRtd0txQXdFT1VjTFEzb0pwMnRXOHhkbXUxSkM5SHVlRDh5VlY5ZUYxeEhIZ1hoWWw0MS1pVXZmX0J2V2J4MzZLbDNlOHhLZnM5aGtfTzJqUFZicUJVaHpqc2RqMXF6aUc5UkRkajY1M004c2pVeEk?oc=5",
+      "concepts": [],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Senate",
@@ -74,72 +128,20 @@
       "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
-      "category": "Redistricting",
-      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-11-28T11:02:22Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "House",
-      "title": "Fitzpatrick warns of a \"dangerous place\" without AI guardrails",
-      "summary": "GOP Rep. Brian Fitzpatrick of Pennsylvania warned about the potential risks posed by AI without international guardrails, urging Congress to step in and work toward a global solution.",
-      "why": "",
-      "source": "CBS News",
-      "published": "2026-11-29T19:58:43Z",
-      "url": "https://www.cbsnews.com/news/brian-fitzpatrick-ai-guardrails-face-the-nation-interview/",
-      "concepts": [],
-      "cases": [
-        "pennsylvania"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Whether the four districts swing by similar amounts."
-    },
-    {
       "category": "Senate",
-      "title": "FULL TAKEDOWN: 8 Minutes Of James Talarico Destroying Trump & MAGA In Texas | Midterms 2026",
+      "title": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "The Times of India",
-      "published": "2026-11-30T00:55:55Z",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUklUVDJEcldBZFRrT3hDemMyVGh3VjNGNFRKdXhzcDk0azQ0N1RrWkxVVHlKNzBYYzh5RHB4ZWlVTWpuS3BRWGt1RXZTeTB2SEMzQXdSQkI1TEVyb0VUblA0ZUxBUVhHYjBFSThaSHYyRU93LTRlaWRLQXBmbFBGVlBtT0pyeEFIU0IxZTdTVW03Y3kyVVo4ZWhZOUVnOHNuNkJzZWdxTHFESzJmLXc5MTc4QXdodjVKdkdBVmJiTnBzcjRZQUlLWE04bHBScURhb21vNHl5OF9qQnp6WGtZcWdlc2xGb2VHQkl2czdDSzl2d2gtUDFoaE1NWdIBgAJBVV95cUxQbUJWNUpxS2liaXYwaXF6bzJxRzBWUmRKZnFLMjJ0dF9kYU9ubFlFek5VUkEtU1hRSkxCdjVHNGg3LU5vWUNVektNNDV1bWVidU9fOFpkaGpXYUJwbFRlaFNVeE5KYWlzcGR1MC1CVVJRdmlWLTBuNXJRaG5ocEFrb2xyNG5YOXpWeDBJTU9MSFQ0NzFGdGxZeUx4VkducTJzOEtwTWhSUUV3M1NaODNsSVU0UG9SVjZFaFFQdG9leVlVblU3R1RNczM2bFdZVm9mUFJ2WFRrZWNiS19Icml3aHA3WmozTm5yd3RPMnpfMlV4M0ZNMVJQWkJ2M0JKaEN5?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-11-30T09:59:20Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
       "concepts": [],
       "cases": [
-        "texas"
+        "alaska"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Economy and war",
-      "title": "War on Women Report: Huge Election Wins, Some Abortion-Rights Losses; Federal Court Ends Pregnant Worker Protections; Another Member of Congress Accused of Sexual Harassment",
-      "summary": "Open the source for the full story.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Ms. Magazine",
-      "published": "2026-11-30T20:55:15Z",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYzcyR1k5NVlqMW4xRy1EZDFRdEQwb3BIUWRTWEVVaXVBN1hUdU1ZdWE0c0dmSmQ4cWlkRnI3enZDSEpLbnJYaVFhd2lzUVJYOTl6U3JScVJFaVFTSVVQV3NMTlRSbHBqQ1R1VXB6cXg5SGE3MnIyd0hWbEE4cGxWRDkyQWQ1Yk9RN2NZajgxVXZFaWVXcG1Fa2dLRXQ1VTNhaHZLalA4V1Zmd0FBRnlRMzg1M3R3NUZTbjFJalgwU0dIV3dFajhBdjVPbW44TEJUX1Zj?oc=5",
-      "concepts": [
-        "referendum",
-        "federalism"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     }
   ]
 }
