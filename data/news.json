@@ -1,20 +1,95 @@
 {
-  "updated_at": "2026-12-03T11:29:06Z",
+  "updated_at": "2026-12-04T07:52:24Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
       "category": "Redistricting",
-      "title": "Liberal group asks Wisconsin Supreme Court to delay congressional maps ruling",
+      "title": "Mississippi Senate approves Supreme Court redistricting, sends HB 1 to governor",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Civic Media",
-      "published": "2026-12-03T03:02:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXFtUVNjcUF5dGJrZVBROFplSl84aVFkcVpEMUJrV3ZTWTVRNEprM3ozbzYyR0p4Ukg1ZU1yWklhaGJJd0t0VWt5QlB6UlVhb0htcS1zb2xkM1haVjEzckNfV0RUd25qaFB5RUVKZlNVZ1duOVJNbHhkZGM1N1Z0b2NReTFGS1JDNVBtYlJQTjEyNFdndkkwZzlEWldGcXprS1FSOWoyem9wM0RlVGlLQzlyc1dzZw?oc=5",
+      "source": "Tippah News",
+      "published": "2026-12-03T20:53:46Z",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT19mXzA1RnpZOXk0Y2tXYU92UXB1SGNYcFVJWi1JRjVDOFo1Q0FxWk5zSjE4d3RkRVJmRWxxME5oNkk1MlI2QUZ1MXpQcWNLWlBmckh0TXdKZG40MHpkMjM0a2FsdUxQaFVjTjRCcmlQY2RvTTBfOTZaX1J5ekdTV3NrUXVrMVdFYUU1aXBxSU9UYk9xdjBOVDc0QmVqdVg2dE9KbkVpZlhTcXA3aWhobnhuU2RabERKNnJB?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "MS Supreme Court redistricting plan passes. Democrats promise to fight map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Clarion-Ledger",
+      "published": "2026-12-03T20:44:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV9yN09fTFB0cGxMT0pfMldHemZOLW1KUUR1WEFvbFFIYk9wS3pGZDdubzZaVTBSbjQ4MUR6SDB1Vkl5TUlrTnBFcDNMVWJvY1gtZEZOSXFsUlgzUTlselRoZXpiUW9SdG5ZbFJMRGFvU0s5dXR6YXpDMXlRVGQtU0o3R2VYUmgyVWFLVmNDcW5VN2hKandkZmd6b1ZsYTRsLVI2S0dTQXc0TnJjWTRvWGhYdm95c2pWOTlQTEhxbU1yekdiNlBiQUdnM3FGSTRKMTE2TXpOUkI5dUEy?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-03T00:40:57Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "concepts": [
+        "elite-cues",
+        "party-coalitions"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-03T03:06:53Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
+      "concepts": [
+        "redistricting",
+        "direct-democracy"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Democrats Reassess Redistricting Plans for 2028",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Wisevoter",
+      "published": "2026-12-04T00:08:50Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOHBrdWF1VnNnRURtTEZlQzQ4X095S0FsZHNSR0FkT0txa2ZxSG40a3pMU0lXNUV4UWoxWkhNUGM0YVNLQ3J0QUFBSFBMSmQ2TUM0LXljMHVRSWFaSlVHTW12YnQtV0lBWEdrcDUzbjYwNm1FUzB5Z1FtUmpKWHB5MDMzb21pSkk3RHpEOWVn?oc=5",
+      "concepts": [
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -44,67 +119,12 @@
     },
     {
       "category": "Redistricting",
-      "title": "Wait on congressional map ruling, liberal law firm urges state Supreme Court",
+      "title": "Redistricting map clears Senate committee",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Wisconsin State Journal",
-      "published": "2026-12-02T21:54:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNJNnBHallzZjZpREZsMHpZQnBmZ0NsWHMwLTdEbk56Y2tsSnB6Y0xjYXpZVkFfUzBUc3JJRVJpd2cxMHRqRFVaWGJCTExSb2dHcF81SDVNS0Y4NXJ2NGNldjZSZFBfWUg4bHpEM2FaU291ZHR4WjVtYzNjdjRsMGswMUYzc3VRWGVHS1k2NlM0UGlVZXBZX0NnLWc1bFJhYkQzdHBaQV9VelBQWkE?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "After mid-decade redistricting backfires for Republicans, Democrats split on redrawing congressional maps",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-03T10:09:50Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTkVmeWh6bmZWNm53S1BwU090VnNiQUZmRnh4VmFBWEtRWGhjQXF5Q3ZsMC1tQ25tTVNIQ2d1V3lWVk1xV3BPMG9hTktnNm9ieU5iT1JXellvQzRPaWdlaDJrbkUwanFzeGRDYkpoZ3ZoTzlmbGRKV3VWcEhia0ZOYkxIYk50RzJiR3hNRHI2S1NiV0hCejBlTGtHWGpyOWRNaHJtclJSU1ZtM3NPcmJJSjFnVHVxaUHSAbwBQVVfeXFMT2NpU1Y5VmtnQUJfaU9IUlBzZFpOdzhjRzYzZ01UR2MzcHZJWlpTRmVqX1RGV2RVY2xTMFZ6RzRsX3M5WUFsR1E2b204WDg3dVFfY09zX2JYODJLcUpZTnBvSV9ybEFZNHNrWVl5MmstWGtvX0pLZTQyNy05a0w3VFRackxuY2FtczRmamVHcXVmeS1fWjJ2UEc3enBtRTJVLXZRaGZqWW5FMnBLUHp2dDNxMkYycHVvVjZ5Z2E?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Stevens says she's 'been sleeping like a baby' after El-Sayed fallout",
-      "summary": "Rep. Haley Stevens (D-Mich.) said Wednesday that she has been content in the wake of controversy surrounding her endorsing Sen.-elect Abdul El-Sayed’s (D-Mich.) Republican challenger, former Rep.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "The Hill",
-      "published": "2026-12-03T02:04:06Z",
-      "url": "https://thehill.com/homenews/campaign/6255735-stevens-defends-rogers-endorsement/",
-      "concepts": [
-        "elite-cues"
-      ],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Redistricting",
-      "title": "GOP's redistricting losses unlikely to end fight over congressional maps",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "mynbc15.com",
-      "published": "2026-12-03T01:07:41Z",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdTRhWVV5aEREOW9xMU9KNndOYTRjUlFWUHBpR19pWE4xRmI5WHhlLW5la29VVFU5Z3pXUGZsSzBOV0N5cDVlVlFqZWlyWGZzMm5VZmI1ekJnNHB4OEJuMEZxeW5fcEp6UXBPSFpmQzBOSXUwX2RHNFJnTWVpaUh5bnlPcTNuQXBZbksxNEczdlhyZUNxelRLRTBBNVBaX0JsWElNR2V5eUpsNHR4LXVxWEU0c2U0b2VpRjF4UWlfR01lSkU?oc=5",
+      "source": "WLOX",
+      "published": "2026-12-03T22:15:00Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVlaMU9MVHpSVFFYd0ZPaFhLRkdKcU95OGx4ZkVKU0dXcFZhcnFhQWYxUWxVZVY5TG82bDhUNF8yRDVKUHd5UFJUZHYyWWZTTi10WjIybUM1N1M0QU5KbV90ZDlXSUszcVZRZmt2eFo0VDBlVFV6OGt2Q1V1dkdybEcyUUU1UE0?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -117,30 +137,12 @@
     },
     {
       "category": "Redistricting",
-      "title": "Lawyers seek pause in redistricting case as Democrats take power",
+      "title": "BREAKING NEWS: Redistricting map passes Senate",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Milwaukee Journal Sentinel",
-      "published": "2026-12-02T19:57:00Z",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzNQd09GMkx3TnhreEhCQVBDM3ZMSnFYUjdfeVcyT090blZXMXZ3WU9tT1V0ZTFVUVlGeHdMTzg0TjdheHhlR1FrS0RtN21nUEJOdjFIZGNLSTd3VHp4N0N4THZNQmpHNXFyVTZKNEc5ZVl2aUcyZzk1X0tVRjlKZnNBcHVhZHlzRmQ1Vkw2VWN6R3dSNlBfc1MxWnZYcDBxTHAza3h3MDF2TDhTUmdmVVB3ZlJBSWUteTJsVjQzTWFwX0txbzdjWV9weElFUQ?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Wisconsin gerrymander foes ask top state court to delay congressional map decision",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Democracy Docket",
-      "published": "2026-12-02T16:44:34Z",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmIzWVk1aUF3S2J6OHAwZnJ1QVF5MHZOUE5GWk1UQ1lRTkNVNl8xQ3g1REVMSnk2VVlDQk9icUJpUnR4dm9aUHV5Y1JDU3FrSS0xd0JXRHBfSUFXQTRubWxma3VzNS12Q2YzRXhfdnNzVlgxTm9SQjQySk9oVFdEZFZUSExlNDVyWEoxVkt1dFNkMVpaZV81eDdVREFSUmxpV1ZEcVF2cTFCUDJvNjFlZnVBQXZCRUs0SnRuYWlMUmJyRmZUZ1E?oc=5",
+      "source": "WDAM-TV",
+      "published": "2026-12-03T21:12:58Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb3hpZU12dTBnd0xFMEhvaUV0VnJsOVZ2YU14RjZCcElyNUwyRi1rZHc2WVhld0lvNTNpcDFxM1Ffd28tUlYtRHhkX1R5dnY4QlI2NFNCTnVOTE81LV9rcDMyR3R5TTVYSFBOUWlPTmE2X1hJQ01Zb0MxcFE3T0RBRTVsYTdwcG5qc3BfMGhySTg4M2pzUGpyZ1daVUowMlNp?oc=5",
       "concepts": [
         "redistricting"
       ],
