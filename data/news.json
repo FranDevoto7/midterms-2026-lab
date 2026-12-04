@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:57:40Z",
+  "updated_at": "2026-12-04T23:53:19Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -24,35 +24,34 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "category": "Redistricting",
+      "title": "Alabama Republicans look to set new US House primaries if courts allow redistricting",
       "summary": "Open the source for the full story.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-04T09:39:47Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "WFAA",
+      "published": "2026-12-04T06:43:51Z",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOQkw3Y01FSHllVXZubTlfQ1FCYW1EQ3Zya2ROaFE2M2lOdTh3NnJTR0ZmYVBTajVHN0ZhOEZUV1dTR1pPbkhXVG4zNkFmdzFVWUNCUkc1TzRYSmxzMkpiZzR0NjM4aE1VUmZjZlR3dmFxaVZHMXhmM0U4VFZzWnRWTmY0RXRUWDk1cUltelM4cFg1emhkVWFVX0FMYkpSS2ZyeUhoNWpHSUVpLXdERHd3eGFtQTkzandqcUp0SXpGT2t1MHV1cFpBWEFQanVFNjl3YkVzdVRXcXVrTHVmeU4wWTExWXhBN1JJaWlkUW9QeE90TzJWTHk4T19hdVpwQUdLTTNuVkJxMm9BalV5V0Jj?oc=5",
       "concepts": [
-        "elite-cues",
-        "party-coalitions"
+        "party-coalitions",
+        "redistricting"
       ],
       "cases": [
-        "alaska"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
-      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
+      "title": "Governor Reeves hints at more redistricting in Mississippi",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-04T11:23:36Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
+      "source": "Action News 5",
+      "published": "2026-12-04T22:23:00Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUJoZ0dOZTVLNTBlVy1nbDNkcUxGOWluRjB1LUZSRTEtVE5SVnhpdDVjb2lyWVdkUTJMMGxySWRudjgwZGFGMGZJTS1WN2x3enNmdk9HRi1vZUpXalVCRG1nellSS3ZMdS1WeHVoMDIySS1zZFg3U2tYLVJ5d3M0TnFIWmhHRzZnUWx2UkpnT2NyM0h0bGxF0gGrAUFVX3lxTE5RMUJBVHhYZGpPQWdCNGZWaDRKNncyVGM1ckViODQ0ejRydXYzWXhrUFRqSDVVWXRXbk5MTkZ2ZXlnRXdkdFFqVjJhXzlpMU9IVV9lNG5fRFVaR25ldDdfSC1zMVltU3VHOXZDRGtzSk5lRWhsdk5WLUo1by1OYVRuTDRzTjFHeG4zbkQ0SDM1UmZlVm9VUDczQVpiUU92Z2NxM3UtUjlKeUNTaw?oc=5",
       "concepts": [
-        "redistricting",
-        "federalism"
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -101,6 +100,42 @@
     },
     {
       "category": "Senate",
+      "title": "Super PACs tied to Schumer spent $41M boosting Talarico in Texas' Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Money buys communication and organization, but it follows competitiveness.",
+      "source": "Houston Chronicle",
+      "published": "2026-12-04T17:39:50Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnRSUUlJa1ZxeVZndTQtRlY1RVVyTUNtNkpPN1VsVHpvUmtIZDNsR003UENVbDZ3YWJvcmNqYkd2SFlvNFFRY2ZIbEFPQ1pIam4xRFAwV3RYRDlzaG1rTlZxUDdZZTEzNFpUNkEtbDMtTDRIZEt3bmN5czAtZ2t0UklkbzU0TmZzdlU3WENrLU1YTXUwdFdFTXhvWWNjNWlWZVFkbVVpNA?oc=5",
+      "concepts": [
+        "campaign-finance"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Campaign finance and outside spending",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Redistricting",
+      "title": "GOP's redistricting losses unlikely to end fight over congressional maps",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The National Desk",
+      "published": "2026-12-04T19:36:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOXzVYMXZ5Y3B2YjVERjl6M0Naek1vbFFfcV8xREtZY1YxQWM5eXo1cjdhZkVBd2M4eFNqR1RlaUxqMlJlWTZZQlBYRE50UDRpRXlyMkE4X3g1czlPcDdoNmxRbnhfc3h4Z29mMWt3dlpsb2E1bGk0eXlLOGdyUlJaTDlXVkdhdnFaU3VMU09EdFcyU3pzUmhaMnZpWlJJTzdXUEt5MjFWeC1ta1NjS2pUYi1WYnhWb0dBNUVkT052NXJ3LTJHUEppeA?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
       "title": "After Annie Andrews, South Carolina looks different for Democratic primary candidates",
       "summary": "For years, Democrats with presidential ambitions have used a familiar playbook in South Carolina. They've beelined for Rep.",
       "why": "Nominations reveal bargaining among a party’s factions.",
@@ -116,43 +151,6 @@
       "signal": 2,
       "mechanism": "Party coalitions, primaries and nominations",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi House passes state Supreme Court redistricting map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Magnolia Tribune",
-      "published": "2026-12-02T22:47:52Z",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXRjd3pPdkJTYldPYzNkcWdxSXc5Um1fbEZyR1h1cWJYc19CelVXSTVralEyUXgtbGp0RWljX0diYTg4dkJ6bHkya3R1RGNlWDFuUzVsME13MExqd0E1a3FwUElMd2ZWTTdwUmFKSUxlYlVCWncwaVRsbnFGZHhjZ095bG5LdGRWaHczckdzMW55cS1Vd1czSjM5Q2Y5Y19pVDVZQg?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Redistricting map clears Senate committee",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WLOX",
-      "published": "2026-12-03T22:15:00Z",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVlaMU9MVHpSVFFYd0ZPaFhLRkdKcU95OGx4ZkVKU0dXcFZhcnFhQWYxUWxVZVY5TG82bDhUNF8yRDVKUHd5UFJUZHYyWWZTTi10WjIybUM1N1M0QU5KbV90ZDlXSUszcVZRZmt2eFo0VDBlVFV6OGt2Q1V1dkdybEcyUUU1UE0?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
 }
