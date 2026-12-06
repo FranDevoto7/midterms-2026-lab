@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:25:19Z",
+  "updated_at": "2026-12-06T21:50:22Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -25,6 +25,80 @@
     },
     {
       "category": "Redistricting",
+      "title": "Senate sends Supreme Court redistricting to Reeves",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Laurel Leader-Call",
+      "published": "2026-12-04T18:20:00Z",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHdjY2hoOFhJYlh0Ti12eG5Ham96Y3pMeURWdTdZVWJ6cVdGcUxMOEJ5U1V1WGV6em9QcDdRN2pQcGdvRVdEek5oUzBTcElFRDZHaHBma204T0tIQno5Q0M3WnRSTEF5TXNJVWdBamppbnA1VEhqY0d4djY4VlRMallVYkM2alJ2T2hXTTl3NU5JV1hkV1J3NUVPTUY2UVFXb2EyN1R4eDBXM1dXbkt0UTJYejFCSHIzSkMtME1ZdFJvQlAyNmlNeUt3MXRodw?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "‘We got what we deserved.’ NC Republican congressman on blue wave, redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "The president’s party usually loses House seats in midterms.",
+      "source": "Raleigh News & Observer",
+      "published": "2026-12-04T16:47:00Z",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2JSbFdveXZtTzRnV2lOZTM4aHJ6VmlDZ0N1Y2FsMEdEMFBkTDJpQWR4OTF1RGt5RjNaVVNyRFdhT0dNQzVPa0lVTUVQU1VqVFhjakF2bTg2RWlhRWMzaHJEUS1HQjdSZHQ4X1ZTSkJSRm5HQkVEMjl0eV9IWGVzSdIBgAFBVV95cUxOQ3dCYUxJYXNERzdjTl8yVFFoYW1yVFdwT1FHMVRDY3F2SnE4bEdUN0JBWGRVYWpIR05TMzA4RUl5MGZkZFphaUdlUG5neFhrT2prVFZoSlRmMHlxUUF3TzRNY2NnVFprTVZERTRhWWVSU1Q3WU0wVVlsci1qLWlyNg?oc=5",
+      "concepts": [
+        "midterm-penalty",
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Midterm penalty",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-05T14:07:44Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Senate",
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
+      "summary": "Open the source for the full story.",
+      "why": "Money buys communication and organization, but it follows competitiveness.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-05T13:35:56Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "concepts": [
+        "campaign-finance"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Campaign finance and outside spending",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Redistricting",
       "title": "Wait on congressional map ruling, liberal law firm urges state Supreme Court",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
@@ -45,7 +119,7 @@
     {
       "category": "Ballot questions",
       "title": "Democratic governors pick Hobbs to lead their campaign arm",
-      "summary": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the DGA with Gov.",
+      "summary": "Arizona Gov. Katie Hobbs will lead the Democratic Governors Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina on Saturday. Hobbs will chair the DGA with Massachusetts Gov.",
       "why": "",
       "source": "The Hill",
       "published": "2026-12-06T03:31:33Z",
@@ -75,80 +149,6 @@
       ],
       "signal": 2,
       "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-04T21:22:40Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Governor Reeves hints at more redistricting in Mississippi",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Action News 5",
-      "published": "2026-12-04T22:59:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQy1Jb3RwUi1wNUVJWE52NkIzMl9PN0Q0TWhmSXdBVzAxU1hnbzBVYVMxWm8yU2tKVDd1NjY4R1BjZVpKSXp4UlZxVUxlMlM5dDV4Sk95b1lIZ2N0cEc2ampWb19NaExzeUtHNjFPczlOZ2JRSFpjcWFjcHZ3eHE5amNwY2lLbEs2SDVYMVZacHpDWEtrQUdGNU1NTVhMNXM?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi Senate approves Supreme Court redistricting, sends HB 1 to governor",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Tippah News",
-      "published": "2026-12-03T20:53:46Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT19mXzA1RnpZOXk0Y2tXYU92UXB1SGNYcFVJWi1JRjVDOFo1Q0FxWk5zSjE4d3RkRVJmRWxxME5oNkk1MlI2QUZ1MXpQcWNLWlBmckh0TXdKZG40MHpkMjM0a2FsdUxQaFVjTjRCcmlQY2RvTTBfOTZaX1J5ekdTV3NrUXVrMVdFYUU1aXBxSU9UYk9xdjBOVDc0QmVqdVg2dE9KbkVpZlhTcXA3aWhobnhuU2RabERKNnJB?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "MS Supreme Court redistricting plan passes. Democrats promise to fight map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Clarion-Ledger",
-      "published": "2026-12-03T20:44:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV9yN09fTFB0cGxMT0pfMldHemZOLW1KUUR1WEFvbFFIYk9wS3pGZDdubzZaVTBSbjQ4MUR6SDB1Vkl5TUlrTnBFcDNMVWJvY1gtZEZOSXFsUlgzUTlselRoZXpiUW9SdG5ZbFJMRGFvU0s5dXR6YXpDMXlRVGQtU0o3R2VYUmgyVWFLVmNDcW5VN2hKandkZmd6b1ZsYTRsLVI2S0dTQXc0TnJjWTRvWGhYdm95c2pWOTlQTEhxbU1yekdiNlBiQUdnM3FGSTRKMTE2TXpOUkI5dUEy?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
