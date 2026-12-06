@@ -1,138 +1,26 @@
 {
-  "updated_at": "2026-12-05T23:14:17Z",
+  "updated_at": "2026-12-06T03:57:17Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 9,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
-      "category": "Redistricting",
-      "title": "Wait on congressional map ruling, liberal law firm urges state Supreme Court",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Wisconsin State Journal",
-      "published": "2026-12-04T13:16:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNJNnBHallzZjZpREZsMHpZQnBmZ0NsWHMwLTdEbk56Y2tsSnB6Y0xjYXpZVkFfUzBUc3JJRVJpd2cxMHRqRFVaWGJCTExSb2dHcF81SDVNS0Y4NXJ2NGNldjZSZFBfWUg4bHpEM2FaU291ZHR4WjVtYzNjdjRsMGswMUYzc3VRWGVHS1k2NlM0UGlVZXBZX0NnLWc1bFJhYkQzdHBaQV9VelBQWkE?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
+      "category": "Ballot questions",
+      "title": "Democratic governors pick Hobbs to lead their campaign arm",
+      "summary": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the DGA with Gov.",
+      "why": "",
+      "source": "The Hill",
+      "published": "2026-12-06T03:31:33Z",
+      "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+      "concepts": [],
       "cases": [
-        "redistricting"
+        "massachusetts"
       ],
       "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Alabama Republicans look to set new US House primaries if courts allow redistricting",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "WFAA",
-      "published": "2026-12-04T06:43:51Z",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOQkw3Y01FSHllVXZubTlfQ1FCYW1EQ3Zya2ROaFE2M2lOdTh3NnJTR0ZmYVBTajVHN0ZhOEZUV1dTR1pPbkhXVG4zNkFmdzFVWUNCUkc1TzRYSmxzMkpiZzR0NjM4aE1VUmZjZlR3dmFxaVZHMXhmM0U4VFZzWnRWTmY0RXRUWDk1cUltelM4cFg1emhkVWFVX0FMYkpSS2ZyeUhoNWpHSUVpLXdERHd3eGFtQTkzandqcUp0SXpGT2t1MHV1cFpBWEFQanVFNjl3YkVzdVRXcXVrTHVmeU4wWTExWXhBN1JJaWlkUW9QeE90TzJWTHk4T19hdVpwQUdLTTNuVkJxMm9BalV5V0Jj?oc=5",
-      "concepts": [
-        "party-coalitions",
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Governor Reeves hints at more redistricting in Mississippi",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Action News 5",
-      "published": "2026-12-05T00:10:28Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQy1Jb3RwUi1wNUVJWE52NkIzMl9PN0Q0TWhmSXdBVzAxU1hnbzBVYVMxWm8yU2tKVDd1NjY4R1BjZVpKSXp4UlZxVUxlMlM5dDV4Sk95b1lIZ2N0cEc2ampWb19NaExzeUtHNjFPczlOZ2JRSFpjcWFjcHZ3eHE5amNwY2lLbEs2SDVYMVZacHpDWEtrQUdGNU1NTVhMNXM?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-04T21:22:40Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi Senate approves Supreme Court redistricting, sends HB 1 to governor",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Tippah News",
-      "published": "2026-12-03T20:53:46Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT19mXzA1RnpZOXk0Y2tXYU92UXB1SGNYcFVJWi1JRjVDOFo1Q0FxWk5zSjE4d3RkRVJmRWxxME5oNkk1MlI2QUZ1MXpQcWNLWlBmckh0TXdKZG40MHpkMjM0a2FsdUxQaFVjTjRCcmlQY2RvTTBfOTZaX1J5ekdTV3NrUXVrMVdFYUU1aXBxSU9UYk9xdjBOVDc0QmVqdVg2dE9KbkVpZlhTcXA3aWhobnhuU2RabERKNnJB?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "MS Supreme Court redistricting plan passes. Democrats promise to fight map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Clarion-Ledger",
-      "published": "2026-12-03T20:44:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV9yN09fTFB0cGxMT0pfMldHemZOLW1KUUR1WEFvbFFIYk9wS3pGZDdubzZaVTBSbjQ4MUR6SDB1Vkl5TUlrTnBFcDNMVWJvY1gtZEZOSXFsUlgzUTlselRoZXpiUW9SdG5ZbFJMRGFvU0s5dXR6YXpDMXlRVGQtU0o3R2VYUmgyVWFLVmNDcW5VN2hKandkZmd6b1ZsYTRsLVI2S0dTQXc0TnJjWTRvWGhYdm95c2pWOTlQTEhxbU1yekdiNlBiQUdnM3FGSTRKMTE2TXpOUkI5dUEy?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Super PACs tied to Schumer spent $41M boosting Talarico in Texas' Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "Money buys communication and organization, but it follows competitiveness.",
-      "source": "Houston Chronicle",
-      "published": "2026-12-04T17:39:50Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnRSUUlJa1ZxeVZndTQtRlY1RVVyTUNtNkpPN1VsVHpvUmtIZDNsR003UENVbDZ3YWJvcmNqYkd2SFlvNFFRY2ZIbEFPQ1pIam4xRFAwV3RYRDlzaG1rTlZxUDdZZTEzNFpUNkEtbDMtTDRIZEt3bmN5czAtZ2t0UklkbzU0TmZzdlU3WENrLU1YTXUwdFdFTXhvWWNjNWlWZVFkbVVpNA?oc=5",
-      "concepts": [
-        "campaign-finance"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Campaign finance and outside spending",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
+      "mechanism": "",
+      "watch": "Whether Question 7 passes, and in which kinds of towns."
     },
     {
       "category": "Senate",
@@ -151,6 +39,105 @@
       "signal": 2,
       "mechanism": "Party coalitions, primaries and nominations",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+    },
+    {
+      "category": "Economy and war",
+      "title": "New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026",
+      "summary": "Democrats floated as potential future presidential candidates are building up their war chests, starting leadership PACs and giving to state parties in early primary states.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "Politico",
+      "published": "2026-12-04T18:41:18Z",
+      "url": "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+      "concepts": [
+        "referendum",
+        "party-coalitions",
+        "campaign-finance"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+    },
+    {
+      "category": "U.S. politics",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+      "why": "Experienced, scandal-free candidates tend to beat what partisanship predicts.",
+      "source": "NPR",
+      "published": "2026-12-05T22:01:00Z",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "concepts": [
+        "candidate-quality"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Candidate quality",
+      "watch": "Performance relative to co-partisans on the same ballot."
+    },
+    {
+      "category": "Courts and elections",
+      "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+      "summary": "U.S. District Judge Richard Stearns, who was nominated by former President Bill Clinton, granted six refugees and two groups serving refugees a partial summary judgment as well as class certification.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "PBS News",
+      "published": "2026-12-05T16:49:09Z",
+      "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally",
+      "concepts": [
+        "federalism"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Federalism and election administration",
+      "watch": "Litigation over ballots and certification (California, Alaska) and court rulings on maps."
+    },
+    {
+      "category": "Courts and elections",
+      "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
+      "summary": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "PBS News",
+      "published": "2026-12-04T23:31:15Z",
+      "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
+      "concepts": [
+        "federalism"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Federalism and election administration",
+      "watch": "Litigation over ballots and certification (California, Alaska) and court rulings on maps."
+    },
+    {
+      "category": "U.S. politics",
+      "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
+      "summary": "Sen. Tim Sheehy says the fight over a looming hemp ban and THC gummies could topple Congress' push to keep the government funded past Dec. 11.",
+      "why": "Each actor whose agreement is required makes policy change harder.",
+      "source": "Fox News",
+      "published": "2026-12-04T19:12:20Z",
+      "url": "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown",
+      "concepts": [
+        "veto-players"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Divided government and veto players",
+      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
+    },
+    {
+      "category": "Ballot questions",
+      "title": "New Hampshire voters decided 186 statewide measures since 1889: a look at the state ballot measure history",
+      "summary": "Since 1889, New Hampshire voters have decided on 186 state ballot measures. Of those, 90 (48.4%) were approved, and 96 (51.6%) were defeated. There are three different types of ballot measures in New Hampshire.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "Ballotpedia News",
+      "published": "2026-12-03T17:33:23Z",
+      "url": "https://news.ballotpedia.org/2026/12/03/new-hampshire-voters-decided-186-statewide-measures-since-1889-a-look-at-the-state-ballot-measure-history/",
+      "concepts": [
+        "party-coalitions",
+        "direct-democracy"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Whether primary losers’ supporters return in November, and how replacement nominees perform."
     }
   ]
 }
