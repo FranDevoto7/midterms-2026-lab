@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:26:37Z",
+  "updated_at": "2026-12-07T15:12:10Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -10,7 +10,7 @@
       "summary": "Open the source for the full story.",
       "why": "Trusted figures help voters infer which choice fits their values.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-06T00:37:28Z",
+      "published": "2026-12-07T11:52:02Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
       "concepts": [
         "elite-cues",
@@ -24,23 +24,22 @@
       "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
-      "category": "Redistricting",
-      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
+      "category": "Senate",
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
       "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "why": "Money buys communication and organization, but it follows competitiveness.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-05T21:35:53Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
+      "published": "2026-12-07T11:44:58Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
       "concepts": [
-        "redistricting",
-        "direct-democracy"
+        "campaign-finance"
       ],
       "cases": [
-        "redistricting"
+        "texas"
       ],
       "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "mechanism": "Campaign finance and outside spending",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Redistricting",
@@ -100,25 +99,6 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Wait on congressional map ruling, liberal law firm urges state Supreme Court",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Wisconsin State Journal",
-      "published": "2026-12-04T13:16:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGNJNnBHallzZjZpREZsMHpZQnBmZ0NsWHMwLTdEbk56Y2tsSnB6Y0xjYXpZVkFfUzBUc3JJRVJpd2cxMHRqRFVaWGJCTExSb2dHcF81SDVNS0Y4NXJ2NGNldjZSZFBfWUg4bHpEM2FaU291ZHR4WjVtYzNjdjRsMGswMUYzc3VRWGVHS1k2NlM0UGlVZXBZX0NnLWc1bFJhYkQzdHBaQV9VelBQWkE?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Ballot questions",
       "title": "Democratic governors pick Hobbs to lead their campaign arm",
       "summary": "Arizona Gov. Katie Hobbs will lead the Democratic Governors Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina on Saturday. Hobbs will chair the DGA with Massachusetts Gov.",
@@ -135,22 +115,38 @@
       "watch": "Whether Question 7 passes, and in which kinds of towns."
     },
     {
-      "category": "Redistricting",
-      "title": "Alabama Republicans look to set new US House primaries if courts allow redistricting",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "WFAA",
-      "published": "2026-12-04T06:43:51Z",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOQkw3Y01FSHllVXZubTlfQ1FCYW1EQ3Zya2ROaFE2M2lOdTh3NnJTR0ZmYVBTajVHN0ZhOEZUV1dTR1pPbkhXVG4zNkFmdzFVWUNCUkc1TzRYSmxzMkpiZzR0NjM4aE1VUmZjZlR3dmFxaVZHMXhmM0U4VFZzWnRWTmY0RXRUWDk1cUltelM4cFg1emhkVWFVX0FMYkpSS2ZyeUhoNWpHSUVpLXdERHd3eGFtQTkzandqcUp0SXpGT2t1MHV1cFpBWEFQanVFNjl3YkVzdVRXcXVrTHVmeU4wWTExWXhBN1JJaWlkUW9QeE90TzJWTHk4T19hdVpwQUdLTTNuVkJxMm9BalV5V0Jj?oc=5",
+      "category": "U.S. politics",
+      "title": "5 New York Democrats that could run to succeed Schumer in 2028",
+      "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the stage for a potentially crowded Democratic primary in…",
+      "why": "Officeholders can build support that outlasts party tides.",
+      "source": "The Hill",
+      "published": "2026-12-06T19:42:07Z",
+      "url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
       "concepts": [
-        "party-coalitions",
+        "incumbency",
+        "party-coalitions"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Incumbency and the personal vote",
+      "watch": "Incumbents’ margins relative to their party’s baseline on the same ballot."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Governor Reeves hints at more redistricting in Mississippi",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WLOX",
+      "published": "2026-12-05T00:10:28Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRkxEQnp3ZDVGeUxwS1g0aHRFb1d1UW0wSzd2NnV0d1E3NmNncUY0SGQ3eEZlVjdtc09lZkdDYkFEc2stVENSaGlNNnU2X2hZWGJsNTZLTU9QOUx3cHVCckp4cjVGTF94WUdpV1REMTBPWjJPZEFkbml5NFVJNUxxSEZoN3hxUFdRcDFsdDRETHlYWFc1cWc?oc=5",
+      "concepts": [
         "redistricting"
       ],
       "cases": [
         "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
+      "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
