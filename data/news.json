@@ -1,153 +1,152 @@
 {
-  "updated_at": "2026-12-07T15:12:10Z",
+  "updated_at": "2026-12-08T04:20:39Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
-      "category": "Senate",
-      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-07T11:52:02Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
-      "concepts": [
-        "elite-cues",
-        "party-coalitions"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Senate",
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
-      "summary": "Open the source for the full story.",
-      "why": "Money buys communication and organization, but it follows competitiveness.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-07T11:44:58Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
-      "concepts": [
-        "campaign-finance"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Campaign finance and outside spending",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
       "category": "Redistricting",
-      "title": "Mississippians protest mid-decade Supreme Court redistricting with march to state Capitol",
-      "summary": "Open the source for the full story.",
+      "title": "Mississippi governor calls special session for legislative redistricting",
+      "summary": "Mississippi Gov.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Mississippi Public Broadcasting",
-      "published": "2026-12-04T20:49:14Z",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWmRfUm9fMWJRUjc3UjlsMGR1MWtreUpPZURNcDJLSXNXWFduNWFPTlRPMkFaY2FpY2U2OXdnYk9SdTVWdlVxTHVCY3dUOEU0QzdEWm80THo3dDVjaHJLOXFXX2p5VV9ZaURaZk90dkZVZGtBS21TQkRsYU50bVhvTDFVX3NFLWZmbnhRV2ZrNTY1RWc3SUk0cGN3ckY0VFI5NjRMSHUxTHNSbUZ5YVJISG1hY0ZRTW5KbGxmV1EtN1phTU1T?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Senate sends Supreme Court redistricting to Reeves",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Laurel Leader-Call",
-      "published": "2026-12-04T18:20:00Z",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHdjY2hoOFhJYlh0Ti12eG5Ham96Y3pMeURWdTdZVWJ6cVdGcUxMOEJ5U1V1WGV6em9QcDdRN2pQcGdvRVdEek5oUzBTcElFRDZHaHBma204T0tIQno5Q0M3WnRSTEF5TXNJVWdBamppbnA1VEhqY0d4djY4VlRMallVYkM2alJ2T2hXTTl3NU5JV1hkV1J3NUVPTUY2UVFXb2EyN1R4eDBXM1dXbkt0UTJYejFCSHIzSkMtME1ZdFJvQlAyNmlNeUt3MXRodw?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "‘We got what we deserved.’ NC Republican congressman on blue wave, redistricting",
-      "summary": "Open the source for the full story.",
-      "why": "The president’s party usually loses House seats in midterms.",
-      "source": "Raleigh News & Observer",
-      "published": "2026-12-04T16:47:00Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2JSbFdveXZtTzRnV2lOZTM4aHJ6VmlDZ0N1Y2FsMEdEMFBkTDJpQWR4OTF1RGt5RjNaVVNyRFdhT0dNQzVPa0lVTUVQU1VqVFhjakF2bTg2RWlhRWMzaHJEUS1HQjdSZHQ4X1ZTSkJSRm5HQkVEMjl0eV9IWGVzSdIBgAFBVV95cUxOQ3dCYUxJYXNERzdjTl8yVFFoYW1yVFdwT1FHMVRDY3F2SnE4bEdUN0JBWGRVYWpIR05TMzA4RUl5MGZkZFphaUdlUG5neFhrT2prVFZoSlRmMHlxUUF3TzRNY2NnVFprTVZERTRhWWVSU1Q3WU0wVVlsci1qLWlyNg?oc=5",
-      "concepts": [
-        "midterm-penalty",
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Midterm penalty",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Ballot questions",
-      "title": "Democratic governors pick Hobbs to lead their campaign arm",
-      "summary": "Arizona Gov. Katie Hobbs will lead the Democratic Governors Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina on Saturday. Hobbs will chair the DGA with Massachusetts Gov.",
-      "why": "",
       "source": "The Hill",
-      "published": "2026-12-06T03:31:33Z",
-      "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/",
+      "published": "2026-12-07T19:44:50Z",
+      "url": "https://thehill.com/homenews/campaign/6264039-reeves-calls-legislative-redistricting-session/",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Mississippi Governor Asks Lawmakers to Draw New Maps",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Political Wire",
+      "published": "2026-12-07T22:21:47Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWRrTGVvVk5aNWNSYWRSb1EzTkVoY1lwQzJROGpWUEh5Rl9FMVZldWdNZGJ3c2UwajhkbHJxRzluRk1pZTVSN1VsYWZQaDY2aThmR0ZsYjhkQnhKRzRDdlN3M2NGdDNYS3JQbWZCaVN3c1NDSWpWWXIzcGx2SDBFQk03MEJNaTVvYjUyWEJLOU0wYmFr?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Governor calls lawmakers back for special session on legislative redistricting as potential maps leak",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Magnolia Tribune",
+      "published": "2026-12-07T20:55:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMzVYYTl1OGpma0VrT09WYnRlOXowUVB0b0dsdzg3UDZUMWhsdGVreVRyZHE4V3BtSUtDei1BOE9ueXZKOTJ3ZU9tTmExYzY1Y0hOZUY1X25lU29uaDkzSW9VcDN5eV9rempubmplTUFHWHd1NmxkWWN5TWpqM2QxTWtsQ0pBTm5jaXl4ZU9sdUg2al9MWFlyZVFiOXEwd3VqYWpYQjI5dXdoQl9xTER5MGZKOWp3SXJYYXdjeWpQOUtBb093cFJGUFdtLXIwN3FuWi1Jb0wyM2s?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Gov. Tate Reeves calls special session on state legislative redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "SuperTalk Mississippi Media",
+      "published": "2026-12-07T20:23:16Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0lnYUNONV9xS21Od3Q5Ylhvc3A3MDhHSjFkalhYcGFqX2YzWmNfMURqaUtNb0VFbEthRlNzZWRlSUUtSFNjYTlpTDliS2J6NXlGYUlZZVZMYkM1UWZIa0kxODBHT2NDTzdZTGE2UlJpb1lsTUUzbFZMdXRUYm9QUVRZWVJaZ2VBbS1fcnp0Z09paWktRjB2d0tYLWE1cDQ?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Governor calling special session for more redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WTVA",
+      "published": "2026-12-07T19:28:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjhJY3FydjF0YWppa1A1YTNuenNTYW1aMVNwM0tBRWRPeWw3dWRKbENMUVRBRURham1KRDljQnl1X1dBS1lkS29WN2hGYklXU29Fa3M4WW1MekRGYzRWSDFBdnhvVHJPQ3owUDJWVF9wOE52ZmUxWldQZlFSYWZWQmdNdHRPWEJlNU5RdNIBoAFBVV95cUxNNHdtbnJxbVVKeWY0RFlyN3dzY3VyeUp5OXZ1Y0g5d004TDhxcVdoNGI2TUpBQUNZS09KVHNIWnF2aEpTRE9sci1qMGM4dWhWbW1oY1N6c0FQekpFaWlCT1RDcGN1OHhmWUJIMUxYdWZTZXZ2RmxJdWpDNVlOcG44dlBucElNWnBEVW1Lc0xINjVXWjVZSlB6dDZUUi1DSVBa?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Governor calls special session to redraw legislative lines; not ruling out adding Congressional redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WLBT",
+      "published": "2026-12-07T19:28:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzNCaWpwTGU3a3pKZ2tDaWJGWThsX3lSdXhOWE1GWnFoMmZ1ZGU4ZmF1RzhiTV9EUVU2UGg4SXJ2NHVoOXlvRFpfNk5DN1cwSG1vd3FLRk1yYTNXQTJQalp0QzJ3Tm1DY0lRbmJJRzhWOVM5V2hRNmxJR3dGcDZkMndiNnBWWVc5SHNuXw?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T02:55:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
+      "concepts": [
+        "redistricting",
+        "direct-democracy"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Mary Kramer, former Iowa Senate president and ambassador, dies at 91",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "The Des Moines Register",
+      "published": "2026-12-07T22:46:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHdFTTNGOV9kUlAtMUJjZDVNOWhLWXIyMHVwWHNPYWFTWUhNY2o5RVRNUElqbjlla0pNU3NZbTFJT3REOUlicFpHdTJ4TWJHNHptTDEtT1otYnFTYkZzYWNfcHhhZVJSNWhmbzFySkdyLVp2WVZRZ3A3bFVIUkVHbkdwQW52MmgtZnd3ZFEtenFRZUdFX1NTcVQzeklLdUlqZ0hFRW1PNXE1amROVUk1TGY3alYtaG1OVzd6enREZFZDRU1EOGhabTQ0Uk4zOVppNWZ1a0VB?oc=5",
       "concepts": [],
       "cases": [
-        "massachusetts"
+        "reach"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Whether Question 7 passes, and in which kinds of towns."
-    },
-    {
-      "category": "U.S. politics",
-      "title": "5 New York Democrats that could run to succeed Schumer in 2028",
-      "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the stage for a potentially crowded Democratic primary in…",
-      "why": "Officeholders can build support that outlasts party tides.",
-      "source": "The Hill",
-      "published": "2026-12-06T19:42:07Z",
-      "url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/",
-      "concepts": [
-        "incumbency",
-        "party-coalitions"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Incumbency and the personal vote",
-      "watch": "Incumbents’ margins relative to their party’s baseline on the same ballot."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Governor Reeves hints at more redistricting in Mississippi",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WLOX",
-      "published": "2026-12-05T00:10:28Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRkxEQnp3ZDVGeUxwS1g0aHRFb1d1UW0wSzd2NnV0d1E3NmNncUY0SGQ3eEZlVjdtc09lZkdDYkFEc2stVENSaGlNNnU2X2hZWGJsNTZLTU9QOUx3cHVCckp4cjVGTF94WUdpV1REMTBPWjJPZEFkbml5NFVJNUxxSEZoN3hxUFdRcDFsdDRETHlYWFc1cWc?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
     }
   ]
 }
