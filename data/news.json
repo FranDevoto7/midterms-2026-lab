@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T04:20:39Z",
+  "updated_at": "2026-12-08T16:39:22Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -15,24 +15,6 @@
       "concepts": [
         "redistricting",
         "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi Governor Asks Lawmakers to Draw New Maps",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Political Wire",
-      "published": "2026-12-07T22:21:47Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTWRrTGVvVk5aNWNSYWRSb1EzTkVoY1lwQzJROGpWUEh5Rl9FMVZldWdNZGJ3c2UwajhkbHJxRzluRk1pZTVSN1VsYWZQaDY2aThmR0ZsYjhkQnhKRzRDdlN3M2NGdDNYS3JQbWZCaVN3c1NDSWpWWXIzcGx2SDBFQk03MEJNaTVvYjUyWEJLOU0wYmFr?oc=5",
-      "concepts": [
-        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -82,9 +64,9 @@
       "title": "Governor calling special session for more redistricting",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WTVA",
-      "published": "2026-12-07T19:28:00Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjhJY3FydjF0YWppa1A1YTNuenNTYW1aMVNwM0tBRWRPeWw3dWRKbENMUVRBRURham1KRDljQnl1X1dBS1lkS29WN2hGYklXU29Fa3M4WW1MekRGYzRWSDFBdnhvVHJPQ3owUDJWVF9wOE52ZmUxWldQZlFSYWZWQmdNdHRPWEJlNU5RdNIBoAFBVV95cUxNNHdtbnJxbVVKeWY0RFlyN3dzY3VyeUp5OXZ1Y0g5d004TDhxcVdoNGI2TUpBQUNZS09KVHNIWnF2aEpTRE9sci1qMGM4dWhWbW1oY1N6c0FQekpFaWlCT1RDcGN1OHhmWUJIMUxYdWZTZXZ2RmxJdWpDNVlOcG44dlBucElNWnBEVW1Lc0xINjVXWjVZSlB6dDZUUi1DSVBa?oc=5",
+      "source": "WLOX",
+      "published": "2026-12-07T19:37:35Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNWI4LXJnS1dNV0twNlQ0d19JUlN4Y0wwdjhXcFRjek0zXzFCaVJ2NzNucVF5RkRJTDlVb2VNdXRiRVA0LTlmaVV6OWp6QWw5LVJGQXRHTk15OW5QRkJUOGdqdG9Pb3dGWUl6QzhITFJReEc3NE80THNhVlJkNndndEUwTHk3Z1M5dHJSaGNIaHZNOEtneFNCSUI4R3ZwbVpn0gGgAUFVX3lxTE01YjgtcmdLV01XS3A2VDR3X0lSU3hjTDB2OFdwVGN6TTNfMUJpUnY3M25xUXlGRElMOVVvZU11dGJFUDQtOWZpVXo5anpBbDktUkZBdEdOTXk5blBGQlQ4Z2p0b09vd0ZZSXpDOEhMUlF4Rzc0TzRMc2FWUmQ2d2d0RTBMeTdnUzl0clJoY0hodk04S2d4U0JJQjhHdnBtWmc?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -114,6 +96,25 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-06T11:41:20Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "concepts": [
+        "elite-cues",
+        "party-coalitions"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
       "category": "Redistricting",
       "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
       "summary": "Open the source for the full story.",
@@ -133,20 +134,21 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Mary Kramer, former Iowa Senate president and ambassador, dies at 91",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "The Des Moines Register",
-      "published": "2026-12-07T22:46:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSHdFTTNGOV9kUlAtMUJjZDVNOWhLWXIyMHVwWHNPYWFTWUhNY2o5RVRNUElqbjlla0pNU3NZbTFJT3REOUlicFpHdTJ4TWJHNHptTDEtT1otYnFTYkZzYWNfcHhhZVJSNWhmbzFySkdyLVp2WVZRZ3A3bFVIUkVHbkdwQW52MmgtZnd3ZFEtenFRZUdFX1NTcVQzeklLdUlqZ0hFRW1PNXE1amROVUk1TGY3alYtaG1OVzd6enREZFZDRU1EOGhabTQ0Uk4zOVppNWZ1a0VB?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
+      "category": "U.S. politics",
+      "title": "Ocasio-Cortez leaves big opening in Democratic presidential race: Join the live discussion",
+      "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced Tuesday that she will run for the Senate, a decision that leaves a huge opening in the upcoming Democratic presidential race.",
+      "why": "Officeholders can build support that outlasts party tides.",
+      "source": "The Hill",
+      "published": "2026-12-08T14:59:33Z",
+      "url": "https://thehill.com/homenews/campaign/fight-for-2028/6265472-alexandria-ocasio-cortez-2028-senate-bid-impact-live-discussion/",
+      "concepts": [
+        "incumbency",
+        "party-coalitions"
       ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Incumbency and the personal vote",
+      "watch": "Incumbents’ margins relative to their party’s baseline on the same ballot."
     }
   ]
 }
