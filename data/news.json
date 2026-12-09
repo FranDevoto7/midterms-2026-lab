@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:34:10Z",
+  "updated_at": "2026-12-09T16:33:16Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -96,57 +96,52 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-06T02:55:22Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
+      "category": "U.S. politics",
+      "title": "House and Senate push ahead with different plans to avoid shutdown",
+      "summary": "The House and Senate are expected to move forward with different plans to keep the government funded past Friday night's deadline.",
+      "why": "Each actor whose agreement is required makes policy change harder.",
+      "source": "CBS News",
+      "published": "2026-12-09T14:17:00Z",
+      "url": "https://www.cbsnews.com/news/government-shutdown-house-senate-bills/",
       "concepts": [
-        "redistricting",
-        "direct-democracy"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Economy and war",
-      "title": "GOP civil war brewing as Senate, House clash while shutdown deadline looms",
-      "summary": "House Republicans in Washington, D.C., plan a slim continuing resolution until March 19 to dodge a shutdown, bucking the Senate's packed funding agenda.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Fox News",
-      "published": "2026-12-08T18:15:14Z",
-      "url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
-      "concepts": [
-        "referendum",
         "veto-players"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+      "mechanism": "Divided government and veto players",
+      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
     },
     {
       "category": "U.S. politics",
-      "title": "Ocasio-Cortez leaves big opening in Democratic presidential race",
-      "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced Tuesday that she will run for the Senate, a decision that leaves a huge opening in the upcoming Democratic presidential race.",
-      "why": "Officeholders can build support that outlasts party tides.",
-      "source": "The Hill",
-      "published": "2026-12-08T14:59:33Z",
-      "url": "https://thehill.com/homenews/campaign/fight-for-2028/6265472-alexandria-ocasio-cortez-2028-senate-bid-impact-live-discussion/",
+      "title": "Shutdown Looms in Washington Amid Democratic Shakeup",
+      "summary": "A potential government shutdown is now just 48 hours away with lawmakers on both sides of the aisle working to strike a deal to avoid it.",
+      "why": "Each actor whose agreement is required makes policy change harder.",
+      "source": "NBC News",
+      "published": "2026-12-09T12:21:10Z",
+      "url": "https://www.today.com/video/lawmakers-rush-to-strike-deal-to-avoid-government-shutdown-274933317857",
       "concepts": [
-        "incumbency",
+        "veto-players"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Divided government and veto players",
+      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
+    },
+    {
+      "category": "U.S. politics",
+      "title": "AOC's Senate run could set up a progressive vs. moderate primary in New York",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "The Poughkeepsie Journal",
+      "published": "2026-12-09T10:10:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcGItS0kyR3c3VmZPQ1M1NGJfc1RMOFBmOGNxcXFCSEVZR0MxYWlUMzhUS1hZeEhfSTN3SGpPMHhZZmxFQzhhLTlpUG5MZDU4RE1PRThBRW9Qa2ZicDBEUE9qMjBBVkJrM240M3BEU3ltMTVOSldnYzRZNmN5cGVVOHJjcWVEQnVxSG1kb2RXMmVRY215dDBIQ2VjMXpUN05rTXE3NHd3NEdUTFBMaGY1eF9EMDdUbzVXb3NhenpXelJtcjZ1QTNQaEJSM0lGR3N5Mm5mTGlLRHVaVEhxYklpMl9HTFcyQQ?oc=5",
+      "concepts": [
         "party-coalitions"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Incumbency and the personal vote",
-      "watch": "Incumbents’ margins relative to their party’s baseline on the same ballot."
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Whether primary losers’ supporters return in November, and how replacement nominees perform."
     }
   ]
 }
