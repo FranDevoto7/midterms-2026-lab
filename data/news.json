@@ -1,29 +1,117 @@
 {
-  "updated_at": "2026-12-10T06:51:03Z",
+  "updated_at": "2026-12-11T00:04:56Z",
   "mode": "automatic-rss",
-  "feeds_ok": 17,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
     {
-      "category": "Senate",
-      "title": "Hamilton says Democrats need to nominate a centrist in 2028",
-      "summary": "Sen.-elect Adam Hamilton (D-Kan.) on Wednesday pitched a centrist plan for Democrats as the party looks to replicate the midterm blue wave in the 2028 presidential election.",
-      "why": "The president’s party usually loses House seats in midterms.",
-      "source": "The Hill",
-      "published": "2026-12-09T17:17:50Z",
-      "url": "https://thehill.com/homenews/campaign/6269116-hamilton-pitches-democratic-centrist-plan/",
+      "category": "Redistricting",
+      "title": "Democrats mull congressional redistricting war of their own",
+      "summary": "Open the source for the full story.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "San Luis Obispo Tribune",
+      "published": "2026-12-10T10:08:00Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXFrNHljZEpQZ0dBemhka1FlWU9LWmFtSXFDUUhFMUw3RmtXVjBlS0ZHZEpwdXlzdWhzcWVQMF8wQjVJNXlMcmRNNUtGSUlwT0FlLWdIZy1VRkxkWktpU0FhXzMtZ3hGLTdTRU44cDFkOG5BSGpfalJxSzRMeDVwaFJVdUQ?oc=5",
       "concepts": [
-        "midterm-penalty",
-        "party-coalitions"
+        "referendum",
+        "redistricting"
       ],
       "cases": [
-        "reach"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Midterm penalty",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Mississippi Senate Passes Joint Resolution 201 Redistricting Plan in 28-18 Vote: 7 outlets compared",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "NewsCord",
+      "published": "2026-12-10T23:22:52Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWUUxcEpfM2lhT3Z6XzZxcWJMVXNPamdUU2p2YzJMQUFGdTJDemlFek14RE5ObTAyLTVNRmJBR3p2eEVuamo1dGs0b2pEUE5tdUlURVM3NWswbDVOWTFRZEZpMklSdDc5aTNfcXlZRnRHYmFCbnliSEtCYXhQSWZNMXptVWh2Wm93NjExNU9ZbE5OQm05RGpRc3Z1Y2pNVnhMMlJabWh6akNYdjI5bnZFeEZVQVBYc1BuMzMtUGhDaDdJLW13TUItZmtNUTM5Qk9ZNkZrYnl4NWFZZ3dkeWZTdUJzVm8yVGoy?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Mississippi Senate passes new legislative redistricting map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "SuperTalk Mississippi Media",
+      "published": "2026-12-10T21:49:26Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGhuZjByU3I5Y3VlX0JLRzdTandITnpLUUFrME9BYW42YTNCYlRnRTNFUnJ3VGJhSS16aVc5LXZma3hTQ3dGNVp5UHpYWGJralo1WHMwRU1QZDlQTXZTVGx5QkdITmhWMFd2SFFQbjNnUFpjb1FsTGR1cUJoQ0RELThWVzExWEJTTGJQc0NB?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "MS Senate passes redistricting plan in favor of GOP candidates",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Clarion-Ledger",
+      "published": "2026-12-10T21:32:00Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdU82OVd2bUdfSXp4Q2VCd2xtRWlOdW9BekdYM05lWl83b2FhaEFMaTU1Y2dEWUg2VDh1bDhwOHg0R2hnejNTUGJVazhCZW50VnE1SUJKNUt3Yll5UDZCTkVVUlNaVmlPVl84eXcweGxLX2lsbGFleTdGeDlsUlVkcFNUaTlGWlpxNDlQZEJ3VzV6R2QzWW4yd2I2aEZqbUY4TlYtc3VvUmg4UXNMZVVVbWdCZHc3UE5lNERfY3JJcUpOSW85MFFUUHA0M2E?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Mississippi Senate passes governor’s redistricting map in special session",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WAPT",
+      "published": "2026-12-10T21:20:16Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVVJY0hfSzRCanNGbG00ZDBMS1ZnTTRGMEV6S3kyNUpLWjNGZ1h4MnhWR0FXWFkzd1NiYzRTbVFZd2dJUXZHUWtzcHU0N3FTa3lVXzdrYnE3STJSZHlkT1c5RmZYRy1ES2V1V1NQc3gyNlhiaEx5MVNTYWxKdmlHMmxyX1pCTENGS1EzbzFZcFN0c25m?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Redistricting plan passes in Mississippi Senate",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Magnolia Tribune",
+      "published": "2026-12-10T19:58:18Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzNIdUx0dnIyMUNvV192VTNocS00SnJjOW5nZV8yTlFrOW54LUthSkxlbjNoZzVIMk9EYjVJUFl3dFBvbzhQTmFJdi1ZX2VReVI1U2RLeGs1dk9oZE90YlJYejkyRG9yTEdrUkg1MXJldm5BVFBQMkhUYlgxWkhqbzlYSDR0RkM3M2IwUGpHWEM?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -46,12 +134,12 @@
     },
     {
       "category": "Redistricting",
-      "title": "House passes redistricting maps as Democrats warn GOP margin could grow",
+      "title": "Despite Democrats’ big win, mid-decade redistricting still benefited Republicans in the 2026 election",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WAPT",
-      "published": "2026-12-10T02:05:01Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHlVWkNjbnA5cHB5RmU3N0MwZXVPdE9ER2EtOVZtell6ajk4SnpJQ0M3R0V2ZmdiZTJmYmY0OU9aWGxOSmFWdzloS3JkRVYtMlM3MVM5Z3dKeWc4TFN1LTZLSU1qc1FqTGJEaXVnNzBiZ1puYWpabFlhM2gyaW1HcnJUX0N1cXFzQ2FGVG44V3laR29fUEZzbHZiTE0ybGExYnlHZjBzdDJ5dkM1SVE?oc=5",
+      "source": "Newsbug.info",
+      "published": "2026-12-10T17:46:31Z",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPZi16NEJveW5FYnhDVVJLS18xZXZuVkZUN2dJTnhrVkVZdGtxWk9UQlctbzA0MzdHUGZuVnV1a0ExMnlHUE9JYTg5Z2xWWmJmSDRuTUtRc0p3VVk3amZOemJmVnduZTdKNWUweV8yb2pWRnZndGZiRDFDeTZSeW1BRjFIMGJ1ZXRMajlDVWNGZ3ZQYTRMOVAyNEc4al84TnBDVTgxUFFKb2lPbUlOb1JXRmVWaFdxbDJpUktVOFMyRHZENm10ZHQzY3dsRlNvdDlXVnlkX3hMY2k1NUFLRl9JNnNVV3g3VmJUYkR3YmN0MTdNTkxjSlN3NjM5SGZHcDhHZzk4NFpiUS1oeTNEc21rd0pMNzZ6TTJSZy1ZdkRub1Z5Mm5fbnAwemYyOHhDNzhPUVo1Tzl4ZXhMY1M1NlFpYzVBak9WSGFRUFFlTi02enhGN0t1SXZreTFPenYyd09xMmZSa1BHZ1JZYjVXbVlYLWJaLTFKS0tNS3hITDJkLUxUUWZkVElwR29vTVBIODVnUEtFa2NJSmpEV3lPWkp3?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -60,97 +148,6 @@
       ],
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "House approves GOP gerrymandered redistricting plan. Democrats delay Senate vote",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Mississippi Today",
-      "published": "2026-12-10T01:17:01Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTU42cFpUdzc2UEQ3dEVRMzdTSG5RUFhoUXVNMDJIYXV6N1VJMEFkREpYNHpBdVNINFFUTk1tVkx6Tzl2MDV2bjNmOU5JX2lWbEdYRi1VbGNxM3ZQbGR3WkxTaE9FOEhiUEhPVUQ5TjBodmVzVk9jSzRJZm1pX0h2NUl2S24xVG50TnNjMA?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Senate Democrats delay Mississippi redistricting debate, raise concerns about voter representation",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WLBT",
-      "published": "2026-12-10T00:54:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZzh5czBNSHFvZWlUdTRPY2g4TmhGYVVZQlpWa0lYbElzVUhIdjF6Q0VpT2otdmpnM0RaYmRwdkg4WnpYbUkwd2FSY19McFpHcEpkeW9BbUtaUWNRdU5BNXZ4cjdLQ3Nwd2ZzQmdlWGNNbVp2REFHSEo5cU5tSlZBeC1aY2hOTDBDbFlpWjVTc2J4OFZvX040RWRBUGlBUmdWVHNHdXoxSXVJUVUtTExCNlV3LU5rODljTGRhdFFlZ1NZdlBRQV92bzl30gHeAUFVX3lxTFBBUkQxSVFhb0huRlFFcTJjd0xwZzdqTXQyc1lTeXhZWE9fUlBaYWdaVWMtXzg2TG1IRzlFeHBDb2pjbWRFSlBiQkdZRHdoaDVxRW9yNk5WUlNHNXJ6ZkpTMnFZWkxyX2ZrcE9HRWo3aHRod0Jhb2MyTTR4SUJSbTctNURaYjBKcXQ3Y2prdTJJeFc5dGw4RmFQVlpkSl9vTV9zQUVuRGl6azk5X1FQdDd2cVFWTjZyZm1CaUFQSzdTUFZfMDNsNC02UExDbzVDbFRNMVNFRmZ6WGliUjhCQQ?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "MS legislative redistricting map passes House, stalls in Senate",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Clarion-Ledger",
-      "published": "2026-12-10T00:32:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWc4eVdlbjdVM3gwaVJtbGUzM1BXZDRib0lpYmppWGd4dmZJeS0yOHRWOWE5aGltbzRrNHRKV1hmS1gwNWdiUndreFFzWWhTM3haQmJZVXRES0loN2RQM00zSHI2NXZVSS1pTy1FQ3dGd3d6T3NoY3dYNmdOdVQwbWxiOGJWUFlsbk4xQkVaTEJsVkd2MGRYT0pqV2dDTGdDQlNoYXRmbXUtTEZra05CMnZDNjZtVEZWOWRuRnpsUFpVRmNmQkZ1UU5pVnZvbzdCbkFNX0laOA?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi Senate and House redistricting special session. See photos",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Clarion-Ledger",
-      "published": "2026-12-09T22:10:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNktLQUlaMkFsTGIyZjF2Ry02RndpYWxGY1FQTTJESmRxcDluaUVJVTlUbDNUZU50dXRHTjR2LVZjcG9FTHc1RUJsNVkxTkplclFrazUxalc3SmZyTVRoZ2trcExNOGd5cWJJMERkbkx1WTk1OGhJWEFzT0liNktmTlR3WU9NMWREcVhNMkFDQ3ViUTFwX29mNzZMQ0wxem85WjVIN0tvaDNzejlrVDBQOHV0bVVESHhYUDNsbHJnT2tZei1LQko0eXhCVlQzdE1oMXN1ZC1FZ3dFaW1OMkdscmp0bmZlalU?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Democrats cool to redistricting arms race after riding blue wave to power",
-      "summary": "Open the source for the full story.",
-      "why": "The president’s party usually loses House seats in midterms.",
-      "source": "Democracy Docket",
-      "published": "2026-12-08T11:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOckQ4TE4yOEwyelFmZHZpTW1vRWRTY25MTFpPeEJ2SW1KZW41cGNVZ3BQZ183SGNBekNaeWRyOEpFQV81SUxTazNTZGQwRGpXZDhzZm5xUHZvT1VHSlRPVTlBSGJpOEVtRl9fU1VqYmxfQ3U2VjcyWWI2SlhMQThUTWlFTGFuRWFoMEszR25mUlpqeU5PREVRcU5wYVNMVmZmejdaUGRGSzNVM3NjYzdsc3dEdEg1dw?oc=5",
-      "concepts": [
-        "midterm-penalty",
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Midterm penalty",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
