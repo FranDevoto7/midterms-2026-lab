@@ -1,9 +1,84 @@
 {
-  "updated_at": "2026-12-13T00:02:32Z",
+  "updated_at": "2026-12-13T13:22:30Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 9,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Louisiana's Fields wins state Senate seat after declining House reelection bid",
+      "summary": "Rep. Cleo Fields (D-La.) has won a seat in the Louisiana state Senate after he forewent a reelection bid for his redistricted U.S. House seat, Decision Desk HQ projects.",
+      "why": "Officeholders can build support that outlasts party tides.",
+      "source": "The Hill",
+      "published": "2026-12-13T02:13:37Z",
+      "url": "https://thehill.com/homenews/campaign/6275713-fields-wins-louisiana-state-senate-election/",
+      "concepts": [
+        "incumbency",
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Incumbency and the personal vote",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Did GOP efforts to redistrict the House turn into a dummymander?",
+      "summary": "Republicans undertook a historic effort to redraw several states' congressional districts mid-decade in an attempt to maintain control of the House.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "CBS News",
+      "published": "2026-12-13T12:03:46Z",
+      "url": "https://www.cbsnews.com/news/dummymander-republican-redistricting-congress-trump/",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Republicans win two House runoffs in Louisiana",
+      "summary": "Republicans won a pair of House runoffs in Louisiana Saturday, NBC News projects, flipping a seat they redrew earlier this year in redistricting and staving off any potential upset after a disappointing midterm cycle.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "NBC News",
+      "published": "2026-12-13T02:53:32Z",
+      "url": "https://www.nbcnews.com/politics/2026-election/republicans-win-two-house-runoffs-louisiana-rcna613304",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Republican wins Fields's redistricted House seat in Louisiana",
+      "summary": "Republican Blake Miguez is projected to win a House runoff in Louisiana, successfully flipping the 6th District after redistricting made it redder, according to Decision Desk HQ.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Hill",
+      "published": "2026-12-13T02:46:09Z",
+      "url": "https://thehill.com/homenews/house/6272844-miguez-wins-louisiana-house-runoff/",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Redistricting",
       "title": "Mississippi approves new state House and Senate maps to boost Republican seats",
@@ -12,96 +87,6 @@
       "source": "PBS News",
       "published": "2026-12-12T16:30:44Z",
       "url": "https://www.pbs.org/newshour/politics/mississippi-approves-new-state-house-and-senate-maps-to-boost-republican-seats",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi redistricting plan passes, boosting Republican chances",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "شبكة تواصل الإخبارية",
-      "published": "2026-12-12T19:02:38Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52NjdSUVhuZXRDTUNFVktGUWZ4X2llN2JmeDk0Yk5aNWVYc2JQU0NIZFh0UjF0WTF6Z0x2MENYeEQ5MERJU21paTFmR3pQZWdlaHpz?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions?",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "CNN",
-      "published": "2026-12-12T11:00:22Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycWFHZDdpanh1RFpNczZfcWhLbUVBbmZPYWN1cEs2VjlYWVBTazFiY3g3WU0wbXNlY2d0UXlhY1luOWYxWG5ndjAyMnRMVjNIQkhkVUl1ODFWZXRMRWdPUkFBaWYtOVU4eEdnN3Nod20?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "James Talarico calls for eliminating the Senate filibuster",
-      "summary": "Open the source for the full story.",
-      "why": "Each actor whose agreement is required makes policy change harder.",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-12T07:03:22Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3JVT3p1XzZIYVJUUnJ5TnFXZE44R0lfenh3aGVPakx3XzZ6UWdxQ3premk0LVFmUFNfbXlqeVhKdlgxM05VX1B0d2kwZXM2MHdmUno0SDcxTjlLbFk2NWNQWEowczJIWWFIaWJQWHdEb05CUGRvNzVRVFhVWHRLcko3elJNWWZGWExPRTRnY003ODRxNVZmUmdHSndkeXpVeU1GNG1XSTBsMHdJTlJN?oc=5",
-      "concepts": [
-        "veto-players"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Divided government and veto players",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi greenlights new GOP-backed state Legislature maps",
-      "summary": "Mississippi lawmakers on Friday greenlighted new redistricting plans that aim to give Republicans an edge in the state Legislature.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Hill",
-      "published": "2026-12-11T21:24:22Z",
-      "url": "https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting/",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Georgia Democrats hope to make new redistricting maps less partisan",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Yahoo",
-      "published": "2026-12-12T03:04:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTg0NUZkYlhzUF9NdVdCc2lZVjNZY1l2WVRVSFRVUUZTVkdFZThjZmlXWktHYkgzMXZuNi1PUXoyb3lMWE9kMkxGU1RhRzdWVXFNek53LWgxU2J6czMtbDJJZWZxazZVX190bWFHUWNMSjRXbU1fSnU4UGJ0WjdoSDZBSXZnOURsMk1vNVU0N0Q3SVNZSWVaelR5UUE4LUV3VEFz?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -131,23 +116,38 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Democrats mull congressional redistricting war of their own",
-      "summary": "Open the source for the full story.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Tri-City Herald",
-      "published": "2026-12-10T20:14:32Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObjI3MnlTSERIVjl3SkxOWHlfMGJxdFA2dV93UmI3djFZTHI0SGdzelFRYVVkWS15dmg2X2diZFhwdklXWkR6a3E4YmtpZUZxUkJMVkZyOUNwdW1xR2dwZG43am1MQ1A5NFZzV2VUWFp1NXJEZVRMd0xYZUpyRFlOWHdVNzlQdw?oc=5",
+      "category": "Courts and elections",
+      "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
+      "summary": "Voting rights groups including Mi Familia Vota say the GOP targets Latino voters as the Supreme Court weighs Arizona's proof of citizenship laws.",
+      "why": "Durable coalition change is not the same as one unusual election.",
+      "source": "Fox News",
+      "published": "2026-12-13T09:00:43Z",
+      "url": "https://www.foxnews.com/politics/voting-rights-groups-allege-hidden-motive-gop-bid-end-noncitizen-voting-state-made-artificial-barrier",
       "concepts": [
-        "referendum",
-        "redistricting"
+        "realignment",
+        "federalism"
       ],
-      "cases": [
-        "redistricting"
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Realignment versus short-term swing",
+      "watch": "Whether the 2024 shift among Hispanic voters in Texas persists, reverses or deepens, office by office."
+    },
+    {
+      "category": "U.S. politics",
+      "title": "Watch: Far-left 2028 hopeful backs Congress stock ban, faces questions on shady trade allegations",
+      "summary": "Progressive Rep. Ro Khanna backs a stock trading ban for officials while defending his family trust's trades flagged in a Georgetown University analysis.",
+      "why": "Experienced, scandal-free candidates tend to beat what partisanship predicts.",
+      "source": "Fox News",
+      "published": "2026-12-12T12:00:27Z",
+      "url": "https://www.foxnews.com/politics/watch-far-left-2028-hopeful-backs-congress-stock-ban-faces-questions-shady-trade-allegations",
+      "concepts": [
+        "candidate-quality",
+        "party-coalitions"
       ],
-      "signal": 2,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Candidate quality",
+      "watch": "Performance relative to co-partisans on the same ballot."
     }
   ]
 }

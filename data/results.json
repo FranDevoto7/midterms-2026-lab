@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T07:52:31Z",
-  "house_net_change_presidents_party": -47,
+  "updated_at": "2026-12-13T13:23:52Z",
+  "house_net_change_presidents_party": -45,
   "cases": {},
   "senate": {
     "GA": {
@@ -510,8 +510,8 @@
   },
   "house_auto": {
     "source": "Wikipedia",
-    "called": 433,
+    "called": 435,
     "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections",
-    "at": "2026-12-04T07:52:31Z"
+    "at": "2026-12-13T13:23:52Z"
   }
 }
