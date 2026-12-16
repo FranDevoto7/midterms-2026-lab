@@ -1,137 +1,146 @@
 {
-  "updated_at": "2026-12-16T08:01:45Z",
+  "updated_at": "2026-12-16T18:55:12Z",
   "mode": "automatic-rss",
-  "feeds_ok": 15,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
     {
-      "category": "Senate",
-      "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-      "summary": "Sherrod Brown, who represented Ohio in the Senate for almost two decades until he lost reelection in 2024, was sworn in early to return to the Senate.",
-      "why": "Officeholders can build support that outlasts party tides.",
+      "category": "Redistricting",
+      "title": "Supreme Court tosses finding that Alabama map was discriminatory",
+      "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "CBS News",
-      "published": "2026-12-15T16:20:27Z",
-      "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/",
+      "published": "2026-12-16T17:05:29Z",
+      "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
       "concepts": [
-        "incumbency"
+        "redistricting",
+        "federalism"
       ],
       "cases": [
-        "reach"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Incumbency and the personal vote",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
+      "category": "Redistricting",
+      "title": "Supreme Court formally ends bitter Alabama redistricting fight",
+      "summary": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "NBC News",
+      "published": "2026-12-16T14:56:53Z",
+      "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Supreme Court Dismisses Alabama’s Appeal Seeking to Uphold Discriminatory Congressional Redistricting Map",
       "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Legal Defense Fund",
+      "published": "2026-12-16T17:19:21Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcG5pVUo5OHZpaXBGQld0ZHpvak9JODQwaDh4MGI0QS13ZVFJVU92THFXd0JtODR4cEpreTdlT0Z2Q29VR2l0cHhQLUlwemh2bzVHNjAtQ1NRWDZrcFNhVnpUdEQ1MjFoYkVMWjdzXzZsRExvZHdCWThsNHp2UTZFaXVBQ1poQXAwVXp1QjJEckdOT0Zwd1V4cGxPMUdFc0J4cW9HYnI3T1E3cXZBSXJ3QWR5WVNFV2dMZHc3Mm9NYjZ4eERDa0VuRVVKSnh2eC1sYnNuRjRoaDFsc3lG?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Supreme Court tosses lower court ruling that found Alabama congressional map discriminatory",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "CBS News",
+      "published": "2026-12-16T17:04:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHljekdDUURfWVh2UzYxNHU4NzhzdzVjZG5pZFV4RHJjS0dUVXNGSkNSSldwLTJWOFpMWHMtZ2RGLTE5UXc0R3UyOVBTT3pDSF9LRW53M3pabmV3RV95Mldfc1VGR3hBRVpXMGhIQWJldGQwb1dUQ05kamh6WGtTN0Q5eEdyUkVxTDFmMQ?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "High Court Tosses Ruling Against Ala. GOP in Redistricting Fight",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Newsmax",
+      "published": "2026-12-16T15:55:20Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFNUTTJEdmNnUWZKSUpfTUZFQ0FBUDRxOU1pa3oyXzRRclR0Nks4YWJFLTRXUXhmVGNlekIxdThkbExubEZ6MURKOElPUWFfZE5VcV9Ob2JFbk1sbVR1c2tkYlpERWNhZ3VmaEl4b0lLc0VuUGpXbHZlOXFXVmREdGtrZ0V3Z3BUMGdZRHdB?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-15T10:49:27Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "published": "2026-12-15T11:33:17Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
       "concepts": [
-        "party-coalitions"
+        "redistricting",
+        "direct-democracy"
       ],
       "cases": [
-        "texas"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Senate",
-      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects",
-      "summary": "Open the source for the full story.",
-      "why": "Officeholders can build support that outlasts party tides.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-15T12:13:18Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
-      "concepts": [
-        "incumbency"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Incumbency and the personal vote",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Senate",
-      "title": "Susan Collins gives farewell speech",
-      "summary": "Sen. Susan Collins (R-Maine) will deliver her farewell address Tuesday afternoon, marking an end to a nearly 30-year career in the upper chamber.",
-      "why": "",
-      "source": "The Hill",
-      "published": "2026-12-15T19:27:00Z",
-      "url": "https://thehill.com/homenews/senate/6282342-watch-live-susan-collins-farewell-speech-senate-gop/",
-      "concepts": [],
-      "cases": [
-        "maine"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
-    },
-    {
-      "category": "Senate",
-      "title": "Democratic socialists 'campaign one way and then they lurch to the left': Meadows",
-      "summary": "Former White House chief of staff Mark Meadows accused Democrats of using affordability to win over voters on the campaign trail before pursuing a more left-wing agenda once in office.",
-      "why": "",
-      "source": "The Hill",
-      "published": "2026-12-15T19:13:49Z",
-      "url": "https://thehill.com/homenews/administration/6282412-mark-meadows-democrats-learch-left-affordabiity/",
-      "concepts": [],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Senate",
-      "title": "WATCH: 'Welcome back.' Ohio's Sherrod Brown sworn in as senator after winning back a seat",
-      "summary": "Brown's swearing-in Tuesday cuts into Republicans' already narrow majority as they labor to pass key legislation in their final weeks in control of the chamber.",
-      "why": "",
-      "source": "PBS News",
-      "published": "2026-12-15T16:01:27Z",
-      "url": "https://www.pbs.org/newshour/politics/watch-welcome-back-ohios-sherrod-brown-sworn-in-as-senator-after-winning-back-a-seat",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
-      "title": "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
-      "summary": "Sherrod Brown's early Senate swearing-in trims the GOP majority to 52 seats, giving Chuck Schumer and Senate Democrats an extra vote on key agenda items.",
-      "why": "",
-      "source": "Fox News",
-      "published": "2026-12-15T15:14:17Z",
-      "url": "https://www.foxnews.com/politics/schumer-gets-early-christmas-gift-gops-senate-majority-shrinks",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
-      "title": "Sherrod Brown Returns to Senate as Race to Lead Agricultural Policy in 2027 Intensifies",
+      "title": "‘No evidence’ of criminal wrongdoing in Alaska Senate race that included a second Dan Sullivan, state finds",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "AgroLatam",
-      "published": "2026-12-15T23:36:19Z",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdEM5LUpucTQ3NzlmMUY0dHAtRXFpY28wMnJzQmZTUGFqOTFGT29JU2tDdl9QVkduN25wOThhdGQ4UmFlc0UtaFdRWXNBSF9qbWlSaDhpNnZqZGxrcHROZEJBam1pdkhwTThwbTItbV9kdml4dWdsNXJYcGdra0dsSFF0UUdmREMzY1ZUZkd4TmNYS3c3aEo2VHg3djdqOVdRLVFaSEJnZF9BODV3cFZTdmpncV9WZ20wVUVtR2RUM2w?oc=5",
+      "source": "Clinton Herald",
+      "published": "2026-12-16T18:35:21Z",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUUdUWEtZdmk5Zk14WkctSHh6Zk5NTUNURm9TaTBCd0RQeUxRdmxlVi1USmkycHdva0FlNkV5R1R2RFVBSzlHbjhPRE52TGYzTXdWYkhIUEJwNEF6YTBiQzFHTG1Jb2JSTzVsVnV5NmdvQUFJNmhtVWdBbTdvLS1jSWVmSU9nc0tiREQyWFBBWWJObEp5V1ZZdGlHRTZpbnhVdE9XVUhkWHh3YUFFM3hMbXVpNXJmdW92Q19zbXVobmU5ajd6VnNYTlFqUzlrZkRTT2pVemVLLWg5M3JFczJXRjhLcXF6Z0tKUlQ1Z1F2VnJNUHMyZzBGME9KYnhpd3hvYS13U1JJVmxlVGhoV3I0NmQtaGI4SWk2QmJv?oc=5",
+      "concepts": [],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
+      "category": "Senate",
+      "title": "Sherrod Brown wins Senate Agriculture Committee chairmanship",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Cleveland.com",
+      "published": "2026-12-16T18:29:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2lvYVY1SU1CZzY3eFFaVlFQenAtWVJGaWt0Y2dOYTA1OHc2TVk2U0taemlXdXBzYWhic1k1WnhiWmVnd0JJVS1ZNUgtTkI3T191YXNEXzJabWRYRUZZRDlra19TMW9kZlp2TnhTOU16TWlJWTNDRnZiWEUzczZYMGFDQUItcUhLOVhQSXN2NVlGWDY4a0wtV3NzejBWdnl4dFkzRDFfUdIBuwFBVV95cUxOcTdxelpoSXU2M21fYlhKVXprZFNkMmo4enkyX0dCWk82MHlRQ1B2Tm5XRDFsSGZGdTFKTnpCTVNwSHlWTUxWV056bkl6N1NUcm5LcGxvWUJsODg0WEM1VjhNRVdKNV9UdWZJaWJaaDNHZHZlMExQNW5DaDdKajBDRHV6WVVfV1BVVGJ2N3Y3bWMxOUpuamZONFBGcGNlOG8ycmxqek5GTUFSTlAzT3dFWnFqUUFQcnB2MnU4?oc=5",
       "concepts": [],
       "cases": [
         "reach"
