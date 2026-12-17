@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:55:12Z",
+  "updated_at": "2026-12-17T00:55:12Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -31,6 +31,25 @@
       "source": "NBC News",
       "published": "2026-12-16T14:56:53Z",
       "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Supreme Court tosses ruling against Alabama Republicans in redistricting fight",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The San Joaquin Valley Sun",
+      "published": "2026-12-16T20:04:49Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWlKNUQ0NmJ0dElteTRvTmhQVzRVVlZxODV3YUE1bHVyUk5rNzA3MDQ5MFcwUS1jUC0xRUV4WV8zSmRGYzMwaHZBNTBIWEltZEJJS1V3aFFhM1ZBR2laSlNHYkh6Tk5WRk93bXNRNzl2emM4QURyT1pEdGM5NmVNbVNDTkpMbTNZZVVkdGhYNTZRZkFKOHNuTUFRMk11VXZuQUVjNA?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
@@ -82,6 +101,24 @@
     },
     {
       "category": "Redistricting",
+      "title": "Redistricting maps reshape Madison County House and Senate d...",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Madison County Journal",
+      "published": "2026-12-16T23:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVW96aHNCTFIzREZJRHZrZFpxRWJObWN3UGZjYVAybGlhREx1SVVwbDdkX3BGcV9QTi1tZjh2ZHZQZkNYdWs2N0xaam9BNkNuUE1IcmJNbm5iYUx0MVJRRTEwNzB4WW1PUldxNmg2SGFtM0RZNWZKMXRETGpWVmUwNDlYZHQ1ZGJOa29SMk1lNUxuYXF0dGtOdkRJQXVlbG9DOXlOX3h5bnNQLUN3SDloUGkybld4RWR5V05Sc3hlZ2ljcFBDVGxpQkQ2RkZSYXZnMWZkdkNiMV9GZk5sZDJqbDZ3?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
       "title": "High Court Tosses Ruling Against Ala. GOP in Redistricting Fight",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
@@ -116,38 +153,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "‘No evidence’ of criminal wrongdoing in Alaska Senate race that included a second Dan Sullivan, state finds",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Clinton Herald",
-      "published": "2026-12-16T18:35:21Z",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUUdUWEtZdmk5Zk14WkctSHh6Zk5NTUNURm9TaTBCd0RQeUxRdmxlVi1USmkycHdva0FlNkV5R1R2RFVBSzlHbjhPRE52TGYzTXdWYkhIUEJwNEF6YTBiQzFHTG1Jb2JSTzVsVnV5NmdvQUFJNmhtVWdBbTdvLS1jSWVmSU9nc0tiREQyWFBBWWJObEp5V1ZZdGlHRTZpbnhVdE9XVUhkWHh3YUFFM3hMbXVpNXJmdW92Q19zbXVobmU5ajd6VnNYTlFqUzlrZkRTT2pVemVLLWg5M3JFczJXRjhLcXF6Z0tKUlQ1Z1F2VnJNUHMyZzBGME9KYnhpd3hvYS13U1JJVmxlVGhoV3I0NmQtaGI4SWk2QmJv?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Senate",
-      "title": "Sherrod Brown wins Senate Agriculture Committee chairmanship",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Cleveland.com",
-      "published": "2026-12-16T18:29:00Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ2lvYVY1SU1CZzY3eFFaVlFQenAtWVJGaWt0Y2dOYTA1OHc2TVk2U0taemlXdXBzYWhic1k1WnhiWmVnd0JJVS1ZNUgtTkI3T191YXNEXzJabWRYRUZZRDlra19TMW9kZlp2TnhTOU16TWlJWTNDRnZiWEUzczZYMGFDQUItcUhLOVhQSXN2NVlGWDY4a0wtV3NzejBWdnl4dFkzRDFfUdIBuwFBVV95cUxOcTdxelpoSXU2M21fYlhKVXprZFNkMmo4enkyX0dCWk82MHlRQ1B2Tm5XRDFsSGZGdTFKTnpCTVNwSHlWTUxWV056bkl6N1NUcm5LcGxvWUJsODg0WEM1VjhNRVdKNV9UdWZJaWJaaDNHZHZlMExQNW5DaDdKajBDRHV6WVVfV1BVVGJ2N3Y3bWMxOUpuamZONFBGcGNlOG8ycmxqek5GTUFSTlAzT3dFWnFqUUFQcnB2MnU4?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
     }
   ]
 }
