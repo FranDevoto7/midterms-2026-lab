@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-12-17T14:22:11Z",
+  "updated_at": "2026-12-17T19:43:05Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Supreme Court vacates ruling on Alabama congressional map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Montgomery Advertiser",
+      "published": "2026-12-17T19:16:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2JXRi10RklKdHhVNEdJQkM0TlVSTnZPWE5WakE3NHRCVDd0NTVGckRYY29tZE1SQ1hBcFQybEtBZ0tBLXkyS0ltTy1PQm1iLXEwZ1JFOHNKS21UQ0I5clNNUDRrcE9OcE5CT2Z6dFY1Q2FkcjNPQWIydDdRTGtaLVhwSXpJQ3VaMUlqUG0zek5vdlF3aUhSR05UNTY5TXJBb2hLT0tWUVBhdElGYzMydlowWUR0YV9JNG9XWDFLLThYZjJSUzAyS1lBanJhWGllY0c1RQ?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Redistricting",
       "title": "SCOTUS vacates federal court order that claimed Alabama’s congressional map was discriminatory",
@@ -31,25 +50,6 @@
       "source": "The Tennessee Tribune",
       "published": "2026-12-17T04:04:21Z",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEVUMC0wb211ZTB5S2xZU05LWnRBb2ZCOHFWcHllMVNKcDd6RlJEMktmZHMtZE9KTkxJc1ZSWW8teW9iUGhVLUM1MmV6alFZUFE5NUJBdEZLbTVCVjFYUVo0N3ZXTThvM1o4ZnFpdnB2WEtzU295Y2E4SkZKQmROUWFGTG1PRmZLRTlFdXhQMllnUHlaVDVaUFJNTmpIaVNZYngwV1NWZVZuUHd1bnNDRlVYUmw?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Supreme Court tosses finding that Alabama map was discriminatory",
-      "summary": "The Supreme Court tossed out a lower court decision that found an Alabama congressional map​ redrawn in 2023 was intentionally discriminatory against Black voters.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "CBS News",
-      "published": "2026-12-16T17:05:29Z",
-      "url": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
       "concepts": [
         "redistricting",
         "federalism"
@@ -138,22 +138,22 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Democrats scramble after assault allegation upends key Maine Senate race",
+      "category": "Redistricting",
+      "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
       "summary": "Open the source for the full story.",
-      "why": "Experienced, scandal-free candidates tend to beat what partisanship predicts.",
-      "source": "myfox28columbus.com",
-      "published": "2026-12-17T03:45:07Z",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbHFNY2tBLVEzMTBlRW8yR0hRclJMMHFES0VQR1NGMldzd1J3eUlKQmNBelVndnFKODI1bHNxQUdHZ2dGRGJvWTA5bEdfYTVGYzZTREN2blhqX2laZ21BNWRoV21MTnBFZHJHUUJwUlVpWlE1N19TcW1rLWRLZnpySVJJTE1MY1JFS0JURlBtSUtCTGtQdVZacm1ReFJDV2xyTXNGM2lZTS1hYUlHS0hIa2c0ZlZ6NGlsX3U4bTNkNHBXNGRjN01Jcm9FTm1qekFGV0hvSDdSVkJScEw3ZWkySm56NTRyY2hLbEgxY0hFTjd2UlRZaFA4ZVVRblhtOWdlZjlfNDBMeEhiU19nWk1RWnB4OTNmR0M4T3RVOVBmYTZTSEJJ?oc=5",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Heartland Post",
+      "published": "2026-12-17T15:29:35Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFBTU2NPX296RF9HNm1jLTNwUXR1RjR6RGFjYVdPTUdNRmk3X2VZNktIQ3hLbllVQUFIWVZ2cG92RDMxUkNsXzQ0TGs1cjF2NUs3blA2Z1lJeVpPWHRfRjhKZF9NanRaYld3RTVRUmRKd0F6XzlicXRhb3BKVmJzV0wtaXZ2MnFUTjlFUmpGT25YUG0zNXo1UzFlU1Q?oc=5",
       "concepts": [
-        "candidate-quality"
+        "redistricting"
       ],
       "cases": [
-        "maine"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Candidate quality",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
 }
