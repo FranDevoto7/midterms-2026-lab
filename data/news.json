@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-12-17T00:55:12Z",
+  "updated_at": "2026-12-17T07:14:18Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Tennessee Supreme Court Rejects State Constitutional Challenges to Redistricting Statutes",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Tennessee Tribune",
+      "published": "2026-12-17T04:04:21Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEVUMC0wb211ZTB5S2xZU05LWnRBb2ZCOHFWcHllMVNKcDd6RlJEMktmZHMtZE9KTkxJc1ZSWW8teW9iUGhVLUM1MmV6alFZUFE5NUJBdEZLbTVCVjFYUVo0N3ZXTThvM1o4ZnFpdnB2WEtzU295Y2E4SkZKQmROUWFGTG1PRmZLRTlFdXhQMllnUHlaVDVaUFJNTmpIaVNZYngwV1NWZVZuUHd1bnNDRlVYUmw?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Redistricting",
       "title": "Supreme Court tosses finding that Alabama map was discriminatory",
@@ -48,7 +67,7 @@
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "The San Joaquin Valley Sun",
-      "published": "2026-12-16T20:04:49Z",
+      "published": "2026-12-17T00:42:39Z",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWlKNUQ0NmJ0dElteTRvTmhQVzRVVlZxODV3YUE1bHVyUk5rNzA3MDQ5MFcwUS1jUC0xRUV4WV8zSmRGYzMwaHZBNTBIWEltZEJJS1V3aFFhM1ZBR2laSlNHYkh6Tk5WRk93bXNRNzl2emM4QURyT1pEdGM5NmVNbVNDTkpMbTNZZVVkdGhYNTZRZkFKOHNuTUFRMk11VXZuQUVjNA?oc=5",
       "concepts": [
         "redistricting",
@@ -100,6 +119,25 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-16T03:38:05Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "concepts": [
+        "elite-cues",
+        "party-coalitions"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
       "category": "Redistricting",
       "title": "Redistricting maps reshape Madison County House and Senate d...",
       "summary": "Open the source for the full story.",
@@ -109,43 +147,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVW96aHNCTFIzREZJRHZrZFpxRWJObWN3UGZjYVAybGlhREx1SVVwbDdkX3BGcV9QTi1tZjh2ZHZQZkNYdWs2N0xaam9BNkNuUE1IcmJNbm5iYUx0MVJRRTEwNzB4WW1PUldxNmg2SGFtM0RZNWZKMXRETGpWVmUwNDlYZHQ1ZGJOa29SMk1lNUxuYXF0dGtOdkRJQXVlbG9DOXlOX3h5bnNQLUN3SDloUGkybld4RWR5V05Sc3hlZ2ljcFBDVGxpQkQ2RkZSYXZnMWZkdkNiMV9GZk5sZDJqbDZ3?oc=5",
       "concepts": [
         "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "High Court Tosses Ruling Against Ala. GOP in Redistricting Fight",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Newsmax",
-      "published": "2026-12-16T15:55:20Z",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVFNUTTJEdmNnUWZKSUpfTUZFQ0FBUDRxOU1pa3oyXzRRclR0Nks4YWJFLTRXUXhmVGNlekIxdThkbExubEZ6MURKOElPUWFfZE5VcV9Ob2JFbk1sbVR1c2tkYlpERWNhZ3VmaEl4b0lLc0VuUGpXbHZlOXFXVmREdGtrZ0V3Z3BUMGdZRHdB?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-15T11:33:17Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
-      "concepts": [
-        "redistricting",
-        "direct-democracy"
       ],
       "cases": [
         "redistricting"
