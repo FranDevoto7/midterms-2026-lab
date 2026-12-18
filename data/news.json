@@ -1,17 +1,19 @@
 {
-  "updated_at": "2026-12-17T23:36:31Z",
+  "updated_at": "2026-12-18T17:41:32Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 17,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
       "category": "Redistricting",
-      "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-      "summary": "The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute.",
+      "title": "Supreme Court Wipes Out Ruling Against Alabama’s Congressional Map",
+      "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "PBS News",
-      "published": "2026-12-17T20:06:56Z",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+      "source": "The Well News",
+      "published": "2026-12-18T16:30:37Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT205NUw5WlhaZ2RsYjRTQ1psaXc0M3FxS0pjNDRuN1p4MnJXTkxSNko0RmpFNG9BVlI5RXJOUllzLXQ3UFljc0s0YlNJQThVelF5YTM3dGc3WWN0M0dQaUZsckdLMkdvb0wtNUpTZy00MmtwRlVIN3NMem56YW1iWG5CZnU1VGQwSVg3Vld4UW5ESnpZeEVGbmowaUFleDg?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
@@ -25,12 +27,12 @@
     },
     {
       "category": "Redistricting",
-      "title": "Supreme Court vacates ruling on Alabama congressional map",
-      "summary": "Open the source for the full story.",
+      "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+      "summary": "The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Montgomery Advertiser",
-      "published": "2026-12-17T19:16:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2JXRi10RklKdHhVNEdJQkM0TlVSTnZPWE5WakE3NHRCVDd0NTVGckRYY29tZE1SQ1hBcFQybEtBZ0tBLXkyS0ltTy1PQm1iLXEwZ1JFOHNKS21UQ0I5clNNUDRrcE9OcE5CT2Z6dFY1Q2FkcjNPQWIydDdRTGtaLVhwSXpJQ3VaMUlqUG0zek5vdlF3aUhSR05UNTY5TXJBb2hLT0tWUVBhdElGYzMydlowWUR0YV9JNG9XWDFLLThYZjJSUzAyS1lBanJhWGllY0c1RQ?oc=5",
+      "source": "PBS News",
+      "published": "2026-12-17T20:06:56Z",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
       "concepts": [
         "redistricting",
         "federalism"
