@@ -1,10 +1,8 @@
 {
-  "updated_at": "2026-12-18T17:41:32Z",
+  "updated_at": "2026-12-18T21:55:29Z",
   "mode": "automatic-rss",
-  "feeds_ok": 17,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
     {
       "category": "Redistricting",
@@ -14,25 +12,6 @@
       "source": "The Well News",
       "published": "2026-12-18T16:30:37Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT205NUw5WlhaZ2RsYjRTQ1psaXc0M3FxS0pjNDRuN1p4MnJXTkxSNko0RmpFNG9BVlI5RXJOUllzLXQ3UFljc0s0YlNJQThVelF5YTM3dGc3WWN0M0dQaUZsckdLMkdvb0wtNUpTZy00MmtwRlVIN3NMem56YW1iWG5CZnU1VGQwSVg3Vld4UW5ESnpZeEVGbmowaUFleDg?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
-      "summary": "The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "PBS News",
-      "published": "2026-12-17T20:06:56Z",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
       "concepts": [
         "redistricting",
         "federalism"
@@ -112,6 +91,24 @@
       "concepts": [
         "redistricting",
         "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Indiana House passes bill redrawing state's Congressional map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "KFOX",
+      "published": "2026-12-17T22:22:31Z",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbUlrbkd1MkZ6aHJSa3pNaHpfSHkzd0Y3U3ljNzlpVy02M1BVSEtkNmRwVVJvR3lzb1A2ZTREcDNzdkZZNE13WDBZYnlFZmFrdy1Tdmw5cTlLREVOc2loajhWLWQ1UVJtcTZhUkhGODVLRTlTdlpUTmRvSjM5VWFVX2dMOUY5NVlZZWtKay1xY2EzMjBva3hSZGlhSWlHY1M3Vmgxd2t3MVZLUnRKUTlCTXpybW5iMlFKREZrWnlGdk8xdVI4bmFDUFBqRUliZHl3aTFzOU05SXRjN1pOS0lOTWJsNGxjNnl5NTJwZEhxd0pETGNodGR0Q0FGSENzUFh0MG93Ml9Za3pYT1I5QXotWkJKcDJVTUg3Z0JyNlR3Yy1DRTQ?oc=5",
+      "concepts": [
+        "redistricting"
       ],
       "cases": [
         "redistricting"
