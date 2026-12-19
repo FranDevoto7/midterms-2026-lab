@@ -1,9 +1,28 @@
 {
-  "updated_at": "2026-12-19T16:59:23Z",
+  "updated_at": "2026-12-19T20:14:38Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Virginia Supreme Court hears GOP bid to block voter-approved redistricting map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "fox23.com",
+      "published": "2026-12-18T18:00:55Z",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTVRtUG1BcDRKZnI2MWNxMkRmYTh5WmpLanQ2eURIZUFoOUhDTlg4U05rbzNrU0ZMRm5SNHBHZjlrOUlOdHd3VVpTVy1wUkF3WXIwOXNucWd5RmNPbUR1OTBMRnV1TGpWa0FaeC1RbW14N0hiZjFqbG9VY1FyRzM0TDM1S0pJdFktXzVYRnlYLVlNN21iTFJXVmRFYXV5bS1aemdGbFpRM0liU2J0cFA5T3RxSGtqdTE3a1gyMEYwU3NkQzUxaXVwSnZoOTdPOGV6Snd1UGltam5DYTBYMEZVM05rWVNxMG40aXNGUjhldElaX0U3NTdEWUt2R28wdWhqcXViZVhON2RlNTNCQmpvVjFOeE1la18wM3Q3SkRSSUN3N3NicTdtZXdUaExVOEJBa05FdkQwY3JIcm5ILS04?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Redistricting",
       "title": "Supreme Court Wipes Out Ruling Against Alabama’s Congressional Map",
@@ -24,6 +43,25 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-18T15:33:18Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "concepts": [
+        "elite-cues",
+        "party-coalitions"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
       "category": "Redistricting",
       "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
       "summary": "Open the source for the full story.",
@@ -42,22 +80,22 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
+      "category": "Redistricting",
+      "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
       "summary": "Open the source for the full story.",
-      "why": "Money buys communication and organization, but it follows competitiveness.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T08:30:44Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Heartland Post",
+      "published": "2026-12-18T18:14:25Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFBTU2NPX296RF9HNm1jLTNwUXR1RjR6RGFjYVdPTUdNRmk3X2VZNktIQ3hLbllVQUFIWVZ2cG92RDMxUkNsXzQ0TGs1cjF2NUs3blA2Z1lJeVpPWHRfRjhKZF9NanRaYld3RTVRUmRKd0F6XzlicXRhb3BKVmJzV0wtaXZ2MnFUTjlFUmpGT25YUG0zNXo1UzFlU1Q?oc=5",
       "concepts": [
-        "campaign-finance"
+        "redistricting"
       ],
       "cases": [
-        "texas"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Campaign finance and outside spending",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -96,15 +134,14 @@
     },
     {
       "category": "Redistricting",
-      "title": "Tennessee Supreme Court Rejects State Constitutional Challenges to Redistricting Statutes",
+      "title": "Marc Veasey on redistricting, Fort Worth and leaving Congress",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Tennessee Tribune",
-      "published": "2026-12-17T04:04:21Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEVUMC0wb211ZTB5S2xZU05LWnRBb2ZCOHFWcHllMVNKcDd6RlJEMktmZHMtZE9KTkxJc1ZSWW8teW9iUGhVLUM1MmV6alFZUFE5NUJBdEZLbTVCVjFYUVo0N3ZXTThvM1o4ZnFpdnB2WEtzU295Y2E4SkZKQmROUWFGTG1PRmZLRTlFdXhQMllnUHlaVDVaUFJNTmpIaVNZYngwV1NWZVZuUHd1bnNDRlVYUmw?oc=5",
+      "source": "The Texas Tribune",
+      "published": "2026-12-18T11:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUW9ZR25MUXRlNWloMHRSVHBsMG5qQkM5elVtNW45SlpTZ2VTaUpreWdVYTMtT3lhRy10VkdfSVNmMlBqQUhaZjJxNVZMVEtTQnd2SWRSX1otV010aE9fb2h4Y3FUSEoxRnJBX29oTGNMZVFGeFItNWxJTmphNFd0aFVsRHJvOEVLazFPZWJfNWdLbm5FcEhZdjdjbHExY2xIUHBHNjdFa01mNGM?oc=5",
       "concepts": [
-        "redistricting",
-        "federalism"
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -112,41 +149,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Supreme Court tosses ruling against Alabama Republicans in redistricting fight",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The San Joaquin Valley Sun",
-      "published": "2026-12-17T00:42:39Z",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWlKNUQ0NmJ0dElteTRvTmhQVzRVVlZxODV3YUE1bHVyUk5rNzA3MDQ5MFcwUS1jUC0xRUV4WV8zSmRGYzMwaHZBNTBIWEltZEJJS1V3aFFhM1ZBR2laSlNHYkh6Tk5WRk93bXNRNzl2emM4QURyT1pEdGM5NmVNbVNDTkpMbTNZZVVkdGhYNTZRZkFKOHNuTUFRMk11VXZuQUVjNA?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Troy Jackson hopes Maine voters will want change in close Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "WGME",
-      "published": "2026-12-18T21:00:52Z",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeHp5Q2swZkhELUI0N19wd1ptQUlvRUNRTjFacTlwd2JDSXBXaDdGWHNXN0dqM0FoUUJyNjBmcHhXUkFMVDRWemIxNW1MbkNlNEJadjEwdGF5d0dDSU5GbFo5UDZjNGxWVTVPT1NnR2pzNFh5WFBoQmhTc2FLRmtuckxVbEZLM1RuQkxxUzFibXl2bkdQN2x0WDBXUUdGZUloQTRDcVhCd3U2d0dVb2pCUTZzTTBqTWYweHVvakVSX3NqQXFNanFCWXpEUm5KLVUzUWE5YlNRcWhjZURuRGlnakJYZXowaXBNaFJZ?oc=5",
-      "concepts": [],
-      "cases": [
-        "maine"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
     }
   ]
 }
