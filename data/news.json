@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:55:29Z",
+  "updated_at": "2026-12-19T01:15:18Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -63,25 +63,6 @@
     },
     {
       "category": "Redistricting",
-      "title": "Supreme Court formally ends bitter Alabama redistricting fight",
-      "summary": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "NBC News",
-      "published": "2026-12-16T14:56:53Z",
-      "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
       "title": "Supreme Court tosses ruling against Alabama Republicans in redistricting fight",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
@@ -91,24 +72,6 @@
       "concepts": [
         "redistricting",
         "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Indiana House passes bill redrawing state's Congressional map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "KFOX",
-      "published": "2026-12-17T22:22:31Z",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbUlrbkd1MkZ6aHJSa3pNaHpfSHkzd0Y3U3ljNzlpVy02M1BVSEtkNmRwVVJvR3lzb1A2ZTREcDNzdkZZNE13WDBZYnlFZmFrdy1Tdmw5cTlLREVOc2loajhWLWQ1UVJtcTZhUkhGODVLRTlTdlpUTmRvSjM5VWFVX2dMOUY5NVlZZWtKay1xY2EzMjBva3hSZGlhSWlHY1M3Vmgxd2t3MVZLUnRKUTlCTXpybW5iMlFKREZrWnlGdk8xdVI4bmFDUFBqRUliZHl3aTFzOU05SXRjN1pOS0lOTWJsNGxjNnl5NTJwZEhxd0pETGNodGR0Q0FGSENzUFh0MG93Ml9Za3pYT1I5QXotWkJKcDJVTUg3Z0JyNlR3Yy1DRTQ?oc=5",
-      "concepts": [
-        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -154,6 +117,38 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Alaska Senate race still uncalled. See where things stand",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Akron Beacon Journal",
+      "published": "2026-12-18T12:23:54Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RS1NqSmlSSmplaVBIUmR5R2lHbFU2bVB6dkxpcW55eEVWeFMtUlVqVjJtSnFDd1Jmc2tab0VvbW5Qb2xMZlEySjZLcDFJcHNSdWdkZjVUZW5uSlR0UGhwbHRtZXY?oc=5",
+      "concepts": [],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
+      "category": "Senate",
+      "title": "Timeline: Ken Paxton’s 35 years, from lawyer to attorney general and Senate loss",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Houston Chronicle",
+      "published": "2026-12-18T10:22:33Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jUXJaQXZtcU8xVFkwdElFSUFCWlUyV1BnWTJvamF0MEtaNnFocUZINUpkM0Z3bEpwR1BwWnR4OEw3dUpLa2J6OG1xUFA2OEhLcE05UEpPWDBMV2FSb195OG9QV1lqZnZ6aGVlVXRYUWE0YnY1MkhJ?oc=5",
+      "concepts": [],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     }
   ]
 }
