@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:18:28Z",
+  "updated_at": "2026-12-20T23:29:51Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -58,24 +58,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "ABC7 Los Angeles",
-      "published": "2026-12-19T16:12:29Z",
-      "url": "https://news.google.com/rss/articles/CBMijwhBVV95cUxNOWphX1VtSThTRDVOR25zOW1veEpnNTFXT1VvdE9qTFpxUWhfNlp0UVRUdmduY0F6UndsajRZQzhwZW9Kcjg2WWZQT3N4dkZnN3ppcEFXV0FXcXpKMFJHSGdXOXFINGlMYnBiaFJERlNMc05DLWVibXRCRENnUDdQQmxXcUtQZkhzSHV3aU1yUVNleTBaYjBfWGFhLWtuOVdHYTBjR2ZFeDNrbzBydFFtb09QTGxveEVUZTJnOW1teEZyN3p2Qm1xLXNrRkZjbmhTUGh4MW01cC1naVp6eWZuYUhyUERYLWZaamRYMHI3eWFrRzVWMGxmWmNTcGE1NVh2QnVlVm16TkE1dS1VYUhEMGJtSGpNTjVPcVh5TUhpRElrb1hkY1BVeHdEb08tTDYzMTRseVhVUEhtUTg2Rkh2U3lpMXplYjB3UHg3Rkl6dkpOanZ0M3Z1WGtZS3JycnZRMWx4ZDJsbnJ1eDRMRUltMWVuQWx3N0ZYOVBxVDlkYm9HaVNmTVVvQlVHWW1OSE1VQ20xdDJISVE1VGprRmJUTWFoVGZLcE9KcUdzN09KQWVjcmZCVWIySEt3UERaNC1DX1VZVXJMeGw4aFU4MEpkdTZ2b3JZNS05Ui04VGhRcVdJa2NxUjE2QUx5Q1YwSlRjaE1aSUxOckNFUVpQT0gybnFXTU9KMHJBTC1WSVpBdExRMVg5ZmJtWGd5ZW9SanBZdjFDOUZtQlpQeGphNWxidGw5RDY1VVh4T1NScXRVcVBkOXhVaDQxWkVxTUhYVjYxX0tFTUVRUlE1LW1BbDM3eEJiT3daUmJMbHJfaEJMU3VySHUxU3Z4UktQTnBrMkY0dlRtU0xQbk1uMXRna2RxM0R4dFFYZUUtY29NQVdkb25ITWxKaTZMMW0yYkthdGNsdk5Xd2swUFNIeHkzR2t5bUxqVTU2QWtrbWVua25hdEs1VE9SZ0tLV0FITEtLd01ZZWQ2TjVBelBUY3ZBdFMwMXMyQ0FkZ2dGTlJubTkyZ0JpVGxNc09UQ1JzX1hfNkZmNVZXYi1XcnduWnhwUXlsb3YzZzJrZ2ctQjBXamRDWGdVR3ZqLVpUUzhrVG9xT2FZaGs5RGtqOTNqU3laZTNzRTBhTFZ0eFA0UkwwS2FLZ28zbUxWenlidXM3ZV8yNFRpX1ViTWxqYUNUVUt2QWJOeW51ak5qWEMyS0Q2MUMxT3hLa09nTm5QZjI0QUNmU3ZYSC1EeTJNNnpyeU1OTmNfX21GNjRwTGFSMzMwWUpNMnk4Z1lYVUIwR1Ytd1lXaUpna0o0TjR3d2tCQjFoMGoxQ0F0SDJoM29JOGQxeVF2VXFMT2l5MkRaYmF5NHczdG5rRFdCSmQ5eHBDMW1iRlRj?oc=5",
-      "concepts": [
-        "party-coalitions"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Redistricting",
@@ -143,6 +125,23 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Economy and war",
+      "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
+      "summary": "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "The Hill",
+      "published": "2026-12-20T20:10:18Z",
+      "url": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/",
+      "concepts": [
+        "referendum",
+        "party-coalitions"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
