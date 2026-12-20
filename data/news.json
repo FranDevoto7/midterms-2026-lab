@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:29:42Z",
+  "updated_at": "2026-12-20T19:18:28Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -60,6 +60,24 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "ABC7 Los Angeles",
+      "published": "2026-12-19T16:12:29Z",
+      "url": "https://news.google.com/rss/articles/CBMijwhBVV95cUxNOWphX1VtSThTRDVOR25zOW1veEpnNTFXT1VvdE9qTFpxUWhfNlp0UVRUdmduY0F6UndsajRZQzhwZW9Kcjg2WWZQT3N4dkZnN3ppcEFXV0FXcXpKMFJHSGdXOXFINGlMYnBiaFJERlNMc05DLWVibXRCRENnUDdQQmxXcUtQZkhzSHV3aU1yUVNleTBaYjBfWGFhLWtuOVdHYTBjR2ZFeDNrbzBydFFtb09QTGxveEVUZTJnOW1teEZyN3p2Qm1xLXNrRkZjbmhTUGh4MW01cC1naVp6eWZuYUhyUERYLWZaamRYMHI3eWFrRzVWMGxmWmNTcGE1NVh2QnVlVm16TkE1dS1VYUhEMGJtSGpNTjVPcVh5TUhpRElrb1hkY1BVeHdEb08tTDYzMTRseVhVUEhtUTg2Rkh2U3lpMXplYjB3UHg3Rkl6dkpOanZ0M3Z1WGtZS3JycnZRMWx4ZDJsbnJ1eDRMRUltMWVuQWx3N0ZYOVBxVDlkYm9HaVNmTVVvQlVHWW1OSE1VQ20xdDJISVE1VGprRmJUTWFoVGZLcE9KcUdzN09KQWVjcmZCVWIySEt3UERaNC1DX1VZVXJMeGw4aFU4MEpkdTZ2b3JZNS05Ui04VGhRcVdJa2NxUjE2QUx5Q1YwSlRjaE1aSUxOckNFUVpQT0gybnFXTU9KMHJBTC1WSVpBdExRMVg5ZmJtWGd5ZW9SanBZdjFDOUZtQlpQeGphNWxidGw5RDY1VVh4T1NScXRVcVBkOXhVaDQxWkVxTUhYVjYxX0tFTUVRUlE1LW1BbDM3eEJiT3daUmJMbHJfaEJMU3VySHUxU3Z4UktQTnBrMkY0dlRtU0xQbk1uMXRna2RxM0R4dFFYZUUtY29NQVdkb25ITWxKaTZMMW0yYkthdGNsdk5Xd2swUFNIeHkzR2t5bUxqVTU2QWtrbWVua25hdEs1VE9SZ0tLV0FITEtLd01ZZWQ2TjVBelBUY3ZBdFMwMXMyQ0FkZ2dGTlJubTkyZ0JpVGxNc09UQ1JzX1hfNkZmNVZXYi1XcnduWnhwUXlsb3YzZzJrZ2ctQjBXamRDWGdVR3ZqLVpUUzhrVG9xT2FZaGs5RGtqOTNqU3laZTNzRTBhTFZ0eFA0UkwwS2FLZ28zbUxWenlidXM3ZV8yNFRpX1ViTWxqYUNUVUt2QWJOeW51ak5qWEMyS0Q2MUMxT3hLa09nTm5QZjI0QUNmU3ZYSC1EeTJNNnpyeU1OTmNfX21GNjRwTGFSMzMwWUpNMnk4Z1lYVUIwR1Ytd1lXaUpna0o0TjR3d2tCQjFoMGoxQ0F0SDJoM29JOGQxeVF2VXFMT2l5MkRaYmF5NHczdG5rRFdCSmQ5eHBDMW1iRlRj?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
       "category": "Redistricting",
       "title": "Supreme Court Wipes Out Ruling Against Alabama’s Congressional Map",
       "summary": "Open the source for the full story.",
@@ -80,6 +98,38 @@
     },
     {
       "category": "Senate",
+      "title": "Watch Abdul El-Sayed wins Michigan senate race - LiveNow",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "FOX One",
+      "published": "2026-12-20T15:39:01Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2JESjVGYkxIV3l3TlcwQllaX1J2VzByM3l4ZzRoNlNvWnM1ZG1YdzlOQWZkZFgxb2RpTEFUdkVJTWdaYWNod1ZJV2NtbDFJZVVIeWRUZGFvYkpwbmhlUlFrUW1WXy1YbUJOZVZXZ19hdzIxSGFPT21SNkthQU0wX0pWZjRmWnBnUFRpZ0FXTDJ4UlBFaEZB?oc=5",
+      "concepts": [],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Senate",
+      "title": "Democrat Annie Andrews notches upset win in South Carolina Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "KTVH",
+      "published": "2026-12-20T05:04:50Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1QUzRSWXhwMHN5ai1jN0lhLUNMQ2N0TXh1LXdwZkI4VXhKcFVLYVZ6S0d3Y3k2S3VzY2MxdnN6Z1hreDBIV0M2VG42bE0xdGJkdXZuMm9lSEhsSUlZZDJWWGZ6R3cwUEN2SnZHd1Nid2ZyeG1mYjVZWDMtNlBNZW9GZnR5NGs1YXc1OS12aGRibDZZeTlIUlBoS3plVzhJbk9FQkVTbw?oc=5",
+      "concepts": [],
+      "cases": [
+        "reach"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+    },
+    {
+      "category": "Senate",
       "title": "Abdul El-Sayed Makes History as First Muslim Elected to US Senate, Celebrates Michigan Win #shorts #shortvideo",
       "summary": "Open the source for the full story.",
       "why": "",
@@ -93,57 +143,6 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "U.S. politics",
-      "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-      "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more…",
-      "why": "Each actor whose agreement is required makes policy change harder.",
-      "source": "NBC News",
-      "published": "2026-12-20T14:16:40Z",
-      "url": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
-      "concepts": [
-        "veto-players",
-        "party-coalitions"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Divided government and veto players",
-      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Heartland Post",
-      "published": "2026-12-18T18:14:25Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFBTU2NPX296RF9HNm1jLTNwUXR1RjR6RGFjYVdPTUdNRmk3X2VZNktIQ3hLbllVQUFIWVZ2cG92RDMxUkNsXzQ0TGs1cjF2NUs3blA2Z1lJeVpPWHRfRjhKZF9NanRaYld3RTVRUmRKd0F6XzlicXRhb3BKVmJzV0wtaXZ2MnFUTjlFUmpGT25YUG0zNXo1UzFlU1Q?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Alaska Senate race remains uncalled. See live results",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "AOL.co.uk",
-      "published": "2026-12-19T09:37:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ19EX0QtT2x6Nl9vdC1rbzFPQkJmTDZnQmFiLUVSZ0M0SXg1YktXWWI5LWppRWxRUVdtSk82WUkwUnRINk42UlNmdm96bTZDN0FINkpUQ0NRY0luUXNxRVZsU1d3Q1UxeUxqMGVib1FVRFFHckl3T1VKamJYTzJhdU15OHdVaks2?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     }
   ]
 }
