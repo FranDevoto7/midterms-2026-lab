@@ -1,27 +1,44 @@
 {
-  "updated_at": "2026-12-20T08:03:31Z",
+  "updated_at": "2026-12-20T14:29:42Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
-      "category": "Senate",
-      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "category": "Redistricting",
+      "title": "Trump-backed candidates beat at least 5 of 7 Indiana GOP senators who defied him on redistricting, AP projects",
       "summary": "Open the source for the full story.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T03:03:14Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
+      "published": "2026-12-20T11:57:34Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSHBFYlFuTFl1aUF1bEUyQ1dpNVpIUGdyNmtKS0ZwV29BeHZUUG5zbVNFX1p5ZnIza1A3bzV4VnpCMWJNc1hwRm5nV0NlMEJyUldKSS11M1VoZjIySHBVWkNfYlR2dTdrbFctdFl5YTRFUEcxRG9mQ0tucnUtaHBJZkdiR25BR1NHeWNxSjVqdnZLbjRhM3I0SGRxWEtmOFhNOTZxUWRQZnFoQWJQNHNzN19ib9IBuAFBVV95cUxQd0pQcUREZUpUY2dITkp3MUwwSkJUZlEyenVNS3hGSXF4RWRhemk4Ym5zZW42UTR4cTlLc3RJeGZHMEsxeXc3UUFSaGw2M3p5eFNjQ05pa2RnZTVDNjJBTW9tZXdqdDRzbXotSXZvRGdWTmlTNzQwZUZ5aEZaQmU1V05SRkpwams1MUxjOGdueWd5dmRnMHAtUXpRN3VXb09fd3JfSGFaemg5TXprMEo3a2VrNDZ2MG1V?oc=5",
       "concepts": [
-        "elite-cues",
-        "party-coalitions"
+        "redistricting"
       ],
       "cases": [
-        "alaska"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects",
+      "summary": "Open the source for the full story.",
+      "why": "Officeholders can build support that outlasts party tides.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-20T11:52:19Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "concepts": [
+        "incumbency"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Incumbency and the personal vote",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Redistricting",
@@ -62,31 +79,13 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-19T11:44:19Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHlPeDNnZGpjNE9wbzNCRnlJZEVtei1zMXUzU25DWFA4aVZmVUN0Y056X3FuaFBfYmx6UGltbE5QdG13QmJaYkd1TVlCckxiTGVzSkFFSWdmc3pZNWhsZmNYT0Rmb09UOXhEWVZQQU83aGphOTdiSHBKNTB3ZkdzbjhscEwwZDlKNU5lYTV4WXFRQmJqdlQxd3NDNFBqcjjSAaQBQVVfeXFMTjZuWnR2MDNFdGk1Q3ZnMElLeUJJd19SXzVWY2VpakkzVUxmdENOTEN2YnI2STRkNDd2cFJETlhHQTQ5X0NqWTZUc2Y1aXB0WHJpWFhqNEEyMkJVbmVYd2tXTlM4R3N1Yy1NbXFkN281TTV3V3JWXzFsLVBaU08yU0tQUnhTVlB5Mlg1MkptdGhhRExlNjlUR28tQV9QSzEyNDRkQ0o?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Senate",
-      "title": "Haley Stevens stuns Michigan Senate race by backing GOP’s Mike Rogers over El-Sayed",
+      "title": "Abdul El-Sayed Makes History as First Muslim Elected to US Senate, Celebrates Michigan Win #shorts #shortvideo",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "The National News Desk",
-      "published": "2026-12-19T20:56:53Z",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQczRfb0RsZ0Y0VjRPOU9WOGZCV09qYWo5dGR3WnJRMFk2ZjBSeXk3dGRoNkdVaGc3QU5MTjBwYjQ2LXM3OHktLVdZX2FzMlhfcm9nSW1Xd01wR05ZbE1DQmxhYzN5NURkVzQtVE5sQjlEbFNLUmNybnhrX01uNUg4dmlKMllpUzZ6Qkx6eWRiN1dXN1RCNjE5RkRjalFna0F1WXhTMEVUcnVCZVhWTWFuVzFCb1ZXcGQzNGxCQ0R6ekVjVDJMWVVpTlFON3M5X0VXSnp6UlJPMUhCUy1CSmpubDJkZE5mSkk3N2dTMGxn?oc=5",
+      "source": "Hindustan",
+      "published": "2026-12-20T07:01:49Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Nb3NvS2x0NXNMM2s1SzA0U1ZoZG1yQ3ZMbHY0TmZ2WURBNGVycGxwWDVDUUJ6Q0xXYUo2YzdpM3VtVmFQQWpRLW05Wkg5ZGsyWm53X3JsMW5sYi04VlNKNklLazk?oc=5",
       "concepts": [],
       "cases": [
         "michigan"
@@ -94,6 +93,23 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "U.S. politics",
+      "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+      "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish we made even more…",
+      "why": "Each actor whose agreement is required makes policy change harder.",
+      "source": "NBC News",
+      "published": "2026-12-20T14:16:40Z",
+      "url": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
+      "concepts": [
+        "veto-players",
+        "party-coalitions"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Divided government and veto players",
+      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
     },
     {
       "category": "Redistricting",
@@ -114,42 +130,20 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Supreme Court tosses lower court ruling, permits Alabama GOP congressional map",
+      "category": "Senate",
+      "title": "Alaska Senate race remains uncalled. See live results",
       "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WOAI",
-      "published": "2026-12-17T11:56:09Z",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNU2h6aDFBT3RXZ1Y4Sy1JR01xREh2TmlvR0VkQ3M3UlhDalZ6MWU4SzZicGRGNVBGOEFJc3N6ZzlmRVJnWC10b1lQd2pJSTB2S1NVREFSUU1jZUhjaHk5MW5xeEU3eU5WMW01WE9La0NCQ3Z1VmpnN18zSGRNVlpNbGxrX3ZkajR6cnh6RC0yVkwxRVpkenNWckJ3MnB6U1NsN1hOVmRMbDMyaC0xdDVNQ2JDMWJPMGE5N3c0eVVtMmszWC14YjE1c0Z5WjV3eVZHRlFFZnhoZ2VTMjRJbGxPdDRsRDQ1S0s5WklPTWxVVlhkWGdHWTdSQ2l2RjJpb3RXcWZZcjdEdVdqVTYyLU5ybnhoY2JnaEp2Y3RjNWtfdV8?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
+      "why": "",
+      "source": "AOL.co.uk",
+      "published": "2026-12-19T09:37:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ19EX0QtT2x6Nl9vdC1rbzFPQkJmTDZnQmFiLUVSZ0M0SXg1YktXWWI5LWppRWxRUVdtSk82WUkwUnRINk42UlNmdm96bTZDN0FINkpUQ0NRY0luUXNxRVZsU1d3Q1UxeUxqMGVib1FVRFFHckl3T1VKamJYTzJhdU15OHdVaks2?oc=5",
+      "concepts": [],
       "cases": [
-        "redistricting"
+        "alaska"
       ],
       "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "SCOTUS vacates federal court order that claimed Alabama’s congressional map was discriminatory",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "1819 News",
-      "published": "2026-12-17T11:06:35Z",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFBVFU0Q040NVZ5TThZOGxjLXQ4NFFld0h2TGJwVVdhajhyajk1cVY2ZzZDZHhLTm9ZcnBUY0RqOThKWi1KMmtUWjRlbmR2SkVFQ0FWWW9odTRudjZDZFpNR1RJQy1OQ0EtYXNjY0laYVB5ellLcWR0UUsydnUzSGQ2eks5dnR3aW9heTkyNmlTdXd4TEk2VWNESWtBYXREaFlvbXhzMkoxWnUxLTZKRUhnaU1HUXYweVFrTDg3d1JBdw?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     }
   ]
 }
