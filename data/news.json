@@ -1,9 +1,47 @@
 {
-  "updated_at": "2026-12-20T23:29:51Z",
+  "updated_at": "2026-12-21T05:31:45Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Federal court blocks Texas from using new congressional map in 2026 elections",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WPEC",
+      "published": "2026-12-21T01:43:17Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTFFSZ0RGWDVJd1IzZFQwNE1CRHZyOUFwa3ZEd3RhWGYxV2EtYmVseTdua29IZUp0SDhQRzFmLXRQV1FvZU9LeTQ5aUhlR1NjT1I2Z290VzNTbUUteERPbW5ISDZTNFFVaXJMOWlsOUNmOVdSbTBYbXdKamVsU2NkNGxGbWRiaDJ6LUxrRm1sZnNHZjZVb2I2djc2Z0w1MV9rdEdxTEJncmNQSHhaTEM2ajFVSmhVel92ZUFPNUliZXZBR240emtGMFdmaFFlSUZTMDdsZ21pT2NJbEVyLUZHNEx0RXJTeG52OHlhX2JVeFItblpVbjJIQ29aZDhrZTFzNjZXdzE2Q2t5UWxfbXBoWEhWXzhNTEhqbHZZNEk0aTJUc2pZSHU1c0JpZVBVZ0N3dDZmTVRVSng1Ni04dWhsU3VyeVA4NG1MUFJQZUloZXNrWWg1clNXenU4OVBnZmtOdnc?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Virginia Supreme Court strikes down gerrymandered redistricting plan; Democrats appealing",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "WJLA",
+      "published": "2026-12-20T05:06:51Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQanVmeXFwTGFIRGYyazhzdFhyN2NlemNNRjIwb29oQnRnYVZXQUVDZEhia1JERU9IRm1XZGlWa0RBUnFsV0k0THkybXotMThVak41UFFnWXVPYVZUcExRQ0lKdW1BMmc5amVQS3IxVzBEUlktWTNBTUFqYzR0VEtVWTlFa2l5OHhWS0kta1BJdUQ4VjZwOXVyWUl5dGNWcTJXTU04Z2hwZHQ5M3ZkcjQtMEI0ZHFJQzZxc0tyNGVQWlRtZzAtR0o4ajNkOFluUEdWZ2dWeHNnLTQ1bElsd1hzSlkwWkdVbER0?oc=5",
+      "concepts": [
+        "redistricting",
+        "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Redistricting",
       "title": "Trump-backed candidates beat at least 5 of 7 Indiana GOP senators who defied him on redistricting, AP projects",
@@ -23,22 +61,22 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects",
+      "category": "Redistricting",
+      "title": "Tennessee passes new congressional map that splits state's only majority-Black district",
       "summary": "Open the source for the full story.",
-      "why": "Officeholders can build support that outlasts party tides.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-20T11:52:19Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "published": "2026-12-20T11:12:47Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelJ5TTFfaXFiVUg1Z3p6Q0h0eXdSU3BFTHMzajNGQkdSR3hROG90al83STNkam83X2hBR3R0cnNLaUtTUEZSNzJjN0FuMHFUM2pwdHpzS3hmUXRxemI3VEFkYndERzU1ZXVlUUFycDRBRFNGVEZERzhvZ1VLeE83czN6b3BsNnRqcG0tNmpnYnRZQWxMZ1o5UEJYY2lJcWFQeVU3RzN6R21YdWk1cXfSAbMBQVVfeXFMT0ZwRlYtN0E0OHBoWnFLNG02Qlg4UXUxZU5mZEFFcjRMdDliN0U5aHJHek9Rd25zRE1VQ0VWNlJaRkZlSkJOc3BEZE5xdHlubWRZWE0zVmdPX0kzSmh0NE5QX214eEFYQ1hUZTZDNldQUWdlMFl2N1N1RlFJTWNMR3RJTTdKNU1DNzhDRWl4MFhubDIwc1RmbWZENWw2MXRDUjN4aU1GVXlVcEw2eFZMZVZRRms?oc=5",
       "concepts": [
-        "incumbency"
+        "redistricting"
       ],
       "cases": [
-        "texas"
+        "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Incumbency and the personal vote",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -109,39 +147,6 @@
       "signal": 2,
       "mechanism": "",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
-      "title": "Abdul El-Sayed Makes History as First Muslim Elected to US Senate, Celebrates Michigan Win #shorts #shortvideo",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Hindustan",
-      "published": "2026-12-20T07:01:49Z",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Nb3NvS2x0NXNMM2s1SzA0U1ZoZG1yQ3ZMbHY0TmZ2WURBNGVycGxwWDVDUUJ6Q0xXYUo2YzdpM3VtVmFQQWpRLW05Wkg5ZGsyWm53X3JsMW5sYi04VlNKNklLazk?oc=5",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Economy and war",
-      "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
-      "summary": "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "The Hill",
-      "published": "2026-12-20T20:10:18Z",
-      "url": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/",
-      "concepts": [
-        "referendum",
-        "party-coalitions"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
