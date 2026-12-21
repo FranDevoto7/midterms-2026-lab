@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-21T05:31:45Z",
+  "updated_at": "2026-12-21T15:06:16Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 18,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
       "category": "Redistricting",
@@ -15,6 +17,43 @@
       "concepts": [
         "redistricting",
         "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Who won the redistricting war? So far, it looks like Democrats",
+      "summary": "Open the source for the full story.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "ABC7 Los Angeles",
+      "published": "2026-12-20T16:36:28Z",
+      "url": "https://news.google.com/rss/articles/CBMihwlBVV95cUxPSFY0WTlsNmRyVG9aNjlLMEZpakc1dmkxQ2hiTXRBU0V4NW4wMXhCOWVYdUZDWEhqaWpqemxQekljTUxHNml6eE1aWnZQblRIQ291clpRaXg1RnBKY0p4LVFMY1BlbDRnTXhqYllidE5ENVFJUFNUUFdDY21LZjZJWVNZRFI5QUlNUldBMFE1U2VEandmSldGcng1aGpPNnA0ZWhkbkxlX18wMVp2c3lXZ0IxeFBYQjR6WFRpa3JzamNwQ1VtcW42bDBUMXJDMFJDZXozdzZtWXJCWXVHRVNKUUI5eGR2VDFCTWxuNXZWUUVJREVZemtCRjFpUGRDYU1UVG5nX2NJQkllWDBrdElfMVBmejlRSV9lMFY5RnNDQTJlc19nYzNKUVFWZHdYamsyeWNCMU9ma1V1SXo1OWxxNG90dDhUMFZpdW9ONlRYdEVFWm11eUJlVFBJSUx1aTJIYlpSdnFWX0ROS081d0JORDQ4U0xEVmZMRGZvM2ExT3FHSzFPWmFIY1NJT0IweV9aNU9mekdCWF9HVVVSZ1Z0MVZrUjljZ3pSN05QMWNfTmY2OTgtOWlBNXd2V1ZZY3ZzU2RkNVEtcFFUcXFpTVdWd2hfQ3FMSGJjb3FJSnVLd0htXy1Jb2c2dXVudjBmVjdVdExJbVBCMUJ4NV9JdW1keVgxTURMaFQ1TWdaNjlnREVQNTNQRXQyQkdiVzhLZTZGYmp2VDFEXzBIZWJHdEk1amxQVDJ3TzlGR05vbU5sQ29iclV2Ti1rSnFXM1hVckN2UklENmlPdUtDdmx5cmk2V1FqcjFSYkM0REpURDNuSHNPZUltTXdLQ2ZGT1JUUlpQZE5qOFllajFUU3pVSENvZ1A3bGEwSGo1eTM4M29KWmhSMG1fRWVCWldtQjF5MHJaUjZzWjdxcWxWaGowaUlwSE9lNGsyZlUwdzRvR3hPR2YtZjhOX1VkWGltQmV6SWVUaXh5QzFveGVlXzY2YXo1UmtnUVZxT0FNUzc0cHZ5NERJUVBnOExqTjRnTWJRU3VFTHJZdXEtSkR2b3hHOFE5a0lmTGdVbVRUVlNvdVdqX3U5RzRmQ3RBRDJqT0J6RGVSNjMxQ1VoVXRUMVRRLXZBQ2JXWTVDYTNLTGFQNFdGNXExTzRfRFN6SjNZSEZ1blV3NkVfR2JTT2dDUGwtNkFRSVBUQmoxRldiUlBzSWlEb1JCQmEtWkR0U2NpRlhHWEllY0tFR2JVdjFXQWQyQU1ySDhOclQ4ZFFyMG9vQkxTR3ZaSGhoYkNSMjhZRnM3cmJ1dTN1Qkdubjg5eXdrM1Y1dmRfT2lFQ1Vmb0tEMmEwcUxiMC03eDNOS1FVTGNnWk4tc3c2MVFQcUxPRkZnVFZSQkU0Q2NFN0JzOHo1bGZmdVJ2cVJfZmlXTnNDcmRYS0ZwdW9QanZoSHhZZ3VsaG9vY2ZHdWdlVjRZTWRkR3dBT1B4ZnJqc0ZqWnY1T2pacEtrWFBqSlNEa1JQYnJxdk0xQ3NpUk0wdWsycUh6S3BaQXotRlltWGpn?oc=5",
+      "concepts": [
+        "referendum",
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Republican gerrymanders were more successful than the election results suggest",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Vox",
+      "published": "2026-12-21T11:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUEtWTUlIbXNiQ01FaklLNzg3enc3YVBYcWhQVUxlc3c2SGQ1NGh3ak9OSDlMOVZyQTVqaE14Mlh3TTBxNXgtbnVtWjcwUmtEZDdGdE1mTWhsbnA4dzIwVS1GM0s2NUt3OXl2QklpaC1JeWt3cXlOcXc5MG5kdFdvZDBLSmRfM05QYjdqc2V4cThlYmZSc1ZlNWhVUzIwYlNqZ244NFRDLU56R29NWHctaUtxbjNLRmhCSndWTWRDeFBFWkJGSTQxXw?oc=5",
+      "concepts": [
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -44,14 +83,15 @@
     },
     {
       "category": "Redistricting",
-      "title": "Trump-backed candidates beat at least 5 of 7 Indiana GOP senators who defied him on redistricting, AP projects",
+      "title": "Virginia approves referendum to redraw its congressional map to favor Democrats, AP projects",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-20T11:57:34Z",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSHBFYlFuTFl1aUF1bEUyQ1dpNVpIUGdyNmtKS0ZwV29BeHZUUG5zbVNFX1p5ZnIza1A3bzV4VnpCMWJNc1hwRm5nV0NlMEJyUldKSS11M1VoZjIySHBVWkNfYlR2dTdrbFctdFl5YTRFUEcxRG9mQ0tucnUtaHBJZkdiR25BR1NHeWNxSjVqdnZLbjRhM3I0SGRxWEtmOFhNOTZxUWRQZnFoQWJQNHNzN19ib9IBuAFBVV95cUxQd0pQcUREZUpUY2dITkp3MUwwSkJUZlEyenVNS3hGSXF4RWRhemk4Ym5zZW42UTR4cTlLc3RJeGZHMEsxeXc3UUFSaGw2M3p5eFNjQ05pa2RnZTVDNjJBTW9tZXdqdDRzbXotSXZvRGdWTmlTNzQwZUZ5aEZaQmU1V05SRkpwams1MUxjOGdueWd5dmRnMHAtUXpRN3VXb09fd3JfSGFaemg5TXprMEo3a2VrNDZ2MG1V?oc=5",
+      "published": "2026-12-19T19:37:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPME80aURQTWhIck9BRU0wMzBXZVRQay1zeEFiajJqOFlvUTBlYkg0dlA4ZXFVUjQ4OHFDQ1g4V25kX05wYi1xbF8wSkxUUWcyUmFDMXdNQUhpUFJwbG5yekFoOWFvY2FCbTNlanZXTUNHaXpLaGhCelI0QnVTc1dwOG85WDh3ZVVEOHRWa0tnS09ZWF9KRlVZcmlMT2U1Y1ljRkhRVjQ0VXZBUdIBrwFBVV95cUxObmNsWE1vOGJPc3RqbkhRdkRYbTU1X28wTV9YcDZYcmNUYUVpcEI2eDZrQjU5dnM5ZnhkM2Yzc0hnUWZsbkI2ZkIyREhaU3RyUW1LMXJnSjRHT2RnNXVCLXBOWkhSZHRmcmZ3MGVZMVl2XzJiTWpQTl9YeWxLenhFMHBFblgwVEdaLTlqMjI5bnZHeG5UNno5UTBxbE9IUFpvYkt6bW9QUXU1WFhlTFNB?oc=5",
       "concepts": [
-        "redistricting"
+        "redistricting",
+        "direct-democracy"
       ],
       "cases": [
         "redistricting"
@@ -59,6 +99,22 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Britannica",
+      "published": "2026-12-21T12:11:57Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
+      "concepts": [],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
       "category": "Redistricting",
@@ -79,74 +135,20 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Virginia Supreme Court hears GOP bid to block voter-approved redistricting map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "fox23.com",
-      "published": "2026-12-18T18:00:55Z",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPTVRtUG1BcDRKZnI2MWNxMkRmYTh5WmpLanQ2eURIZUFoOUhDTlg4U05rbzNrU0ZMRm5SNHBHZjlrOUlOdHd3VVpTVy1wUkF3WXIwOXNucWd5RmNPbUR1OTBMRnV1TGpWa0FaeC1RbW14N0hiZjFqbG9VY1FyRzM0TDM1S0pJdFktXzVYRnlYLVlNN21iTFJXVmRFYXV5bS1aemdGbFpRM0liU2J0cFA5T3RxSGtqdTE3a1gyMEYwU3NkQzUxaXVwSnZoOTdPOGV6Snd1UGltam5DYTBYMEZVM05rWVNxMG40aXNGUjhldElaX0U3NTdEWUt2R28wdWhqcXViZVhON2RlNTNCQmpvVjFOeE1la18wM3Q3SkRSSUN3N3NicTdtZXdUaExVOEJBa05FdkQwY3JIcm5ILS04?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Supreme Court Wipes Out Ruling Against Alabama’s Congressional Map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Well News",
-      "published": "2026-12-18T16:30:37Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT205NUw5WlhaZ2RsYjRTQ1psaXc0M3FxS0pjNDRuN1p4MnJXTkxSNko0RmpFNG9BVlI5RXJOUllzLXQ3UFljc0s0YlNJQThVelF5YTM3dGc3WWN0M0dQaUZsckdLMkdvb0wtNUpTZy00MmtwRlVIN3NMem56YW1iWG5CZnU1VGQwSVg3Vld4UW5ESnpZeEVGbmowaUFleDg?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Senate",
-      "title": "Watch Abdul El-Sayed wins Michigan senate race - LiveNow",
+      "title": "EXCLUSIVE: James Talarico talks Texas Senate race in one-on-one interview",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "FOX One",
-      "published": "2026-12-20T15:39:01Z",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2JESjVGYkxIV3l3TlcwQllaX1J2VzByM3l4ZzRoNlNvWnM1ZG1YdzlOQWZkZFgxb2RpTEFUdkVJTWdaYWNod1ZJV2NtbDFJZVVIeWRUZGFvYkpwbmhlUlFrUW1WXy1YbUJOZVZXZ19hdzIxSGFPT21SNkthQU0wX0pWZjRmWnBnUFRpZ0FXTDJ4UlBFaEZB?oc=5",
+      "source": "KABB",
+      "published": "2026-12-21T03:19:22Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeENKUFBmd1d5MjhlZW9Wb3hsaWVJbktDd0FVRmpsb3pQZFU3WTBXb19wYzRnVWpCU2k4VXI5NWh3Ynhvd2RWUzQ0cUxFSUZVZ0wtZXBIZjluQlMzN0NEeWM2Xzc2Y2E3c0FFUDQ3eENzV0xPNmh0cWV1X0RGUkFTSTE0UjVybHlfNGhPMERaNHpkSjlUeWRGdFpDdTVPSXF3LV9hRlRiVjQ0RFhYQXJrU1NsMjBlTTlyOXlVd0tQTVRnMlpDOF9RdGNSdFk5ZWI5Z1BF?oc=5",
       "concepts": [],
       "cases": [
-        "michigan"
+        "texas"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Senate",
-      "title": "Democrat Annie Andrews notches upset win in South Carolina Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "KTVH",
-      "published": "2026-12-20T05:04:50Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm1QUzRSWXhwMHN5ai1jN0lhLUNMQ2N0TXh1LXdwZkI4VXhKcFVLYVZ6S0d3Y3k2S3VzY2MxdnN6Z1hreDBIV0M2VG42bE0xdGJkdXZuMm9lSEhsSUlZZDJWWGZ6R3cwUEN2SnZHd1Nid2ZyeG1mYjVZWDMtNlBNZW9GZnR5NGs1YXc1OS12aGRibDZZeTlIUlBoS3plVzhJbk9FQkVTbw?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     }
   ]
 }
