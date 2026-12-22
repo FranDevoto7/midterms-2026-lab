@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T11:30:22Z",
+  "updated_at": "2026-12-22T19:16:21Z",
   "mode": "automatic-rss",
-  "feeds_ok": 17,
+  "feeds_ok": 18,
   "feeds_failed": [
     "Google News"
   ],
@@ -11,7 +11,7 @@
       "title": "Mississippi House passes state Supreme Court redistricting map",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Charleston Sun-Sentinel",
+      "source": "tallahatchienews.ms",
       "published": "2026-12-21T18:08:30Z",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckJVSUhXd1dpcmMzWjlyV2p3TkxPRHVIbEpDdjFySHFQWUFOSnpDRzFuc3JVOVF2WDgzM2RzbkpCRXFfT1pfZ194R2dxeEk1QkN5S3FhMkVzY2hhVWdBMGEzdWQ0d2taOURSazBfd2F4SXdndlJmdXVmM18tWUpBcVIzdHNFNlZJZm9XNHVuTEJuRzVqZy1sMlBEWkxwWHRFSmszdkMtNEZXMk52?oc=5",
       "concepts": [
@@ -30,9 +30,9 @@
       "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
       "summary": "Open the source for the full story.",
       "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "kiiitv.com",
-      "published": "2026-12-22T10:27:18Z",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSERXYnZfc1hYUWdRY1k0N01mYXh4N0I4Y2p5S2VFUVFVblZ6cEJZOXNpckZTX0RpeFJKMW5FeUhMNExCT2xIU2hPaGxjMXByOThsOWs0VFc0U3dabG5MSmQwem00Q1Fqei01WEhGd1RBdi1MZVNua0owQjR4bUxmbmNNUm1LM0dpWU5YbXJJbFZMOWUtYlAtaWY4TGtGSTVDaW40eGUtSlpSN0ttMWQ1YUk1V2Fzb1N4X1lMSlU0WWtmWVJVM3hSa3VzV3lKcFVDRHo2a2xDaktSdVo5cFE?oc=5",
+      "source": "Pasadena Star News",
+      "published": "2026-12-22T16:25:53Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT0ZkQWVzSDBxWXhmaG5INXAzd3FEamFvdWJKNjIyU2h6b19wSm0xNE1fUWJUWmlzUWlkXzd5UlpaQlprMkdVNTZ5N21wWV9Qa1ZqN0UtbExqeXAtRzFzV2lUUHFZNGlWV2hhRFhfcHNLNVNZWExkNzVxQUphU1VrWE9VYkYwMEFsQm5BWTN5V18xMExLRzJPTlpDdExUc1NzaFhF?oc=5",
       "concepts": [
         "federalism"
       ],
@@ -42,6 +42,24 @@
       "signal": 2,
       "mechanism": "Federalism and election administration",
       "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
+      "category": "Redistricting",
+      "title": "In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The New York Times",
+      "published": "2026-12-22T15:09:04Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFRfUlN6MnJpQ0R6ODB6N01oMVNWa3hkaXE3MUI0cjlBem9SQTA5MFZoZXB4a0p0cjVIRTM2UjF2YmRxVjRYVEljUGZsUzc5OEp1c3M4dUdXd1cwQzZRX2dQb29qcGI3YzM5ZFVhLXNSN3hLam56VVFpc2hyUnpCR0g5bmswcElBeXdaUXNnU2xsTTBKTHFKUmlwTFg?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -63,6 +81,22 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Appeals court dismisses Trump administration’s challenge to Alaska Senate election",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Baltimore Sun",
+      "published": "2026-12-22T19:06:35Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2VCNXdzNmlTS19Yb0JkMUVpTW42WDEwdDJXbmVNeDk1cGFYVzZpMW42THYyMHg0LVEzdncyaDIwc2p4QTRDUVU5MnlqTHNJSlJCSlNTTFZiMVNOZ2k4a2NlVFpFTF8zV1BkYk9LZm5TRDIwSHd1Q2lta2hqd1M3ZlYycFVXSGxVUmtmR3F5eTJOQi1IM2NyMHBLV19IMmVXbW9KbUFlZE9pSVg3LW9KQ2RIU0Zhd0M2ZTFvVzlMWQ?oc=5",
+      "concepts": [],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
       "category": "Redistricting",
       "title": "Virginia Supreme Court hears GOP bid to block voter-approved redistricting map",
       "summary": "Open the source for the full story.",
@@ -73,6 +107,24 @@
       "concepts": [
         "redistricting",
         "federalism"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Tennessee passes new congressional map that splits state's only majority-Black district",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-21T18:24:51Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelJ5TTFfaXFiVUg1Z3p6Q0h0eXdSU3BFTHMzajNGQkdSR3hROG90al83STNkam83X2hBR3R0cnNLaUtTUEZSNzJjN0FuMHFUM2pwdHpzS3hmUXRxemI3VEFkYndERzU1ZXVlUUFycDRBRFNGVEZERzhvZ1VLeE83czN6b3BsNnRqcG0tNmpnYnRZQWxMZ1o5UEJYY2lJcWFQeVU3RzN6R21YdWk1cXfSAbMBQVVfeXFMT0ZwRlYtN0E0OHBoWnFLNG02Qlg4UXUxZU5mZEFFcjRMdDliN0U5aHJHek9Rd25zRE1VQ0VWNlJaRkZlSkJOc3BEZE5xdHlubWRZWE0zVmdPX0kzSmh0NE5QX214eEFYQ1hUZTZDNldQUWdlMFl2N1N1RlFJTWNMR3RJTTdKNU1DNzhDRWl4MFhubDIwc1RmbWZENWw2MXRDUjN4aU1GVXlVcEw2eFZMZVZRRms?oc=5",
+      "concepts": [
+        "redistricting"
       ],
       "cases": [
         "redistricting"
@@ -98,59 +150,6 @@
       ],
       "signal": 2,
       "mechanism": "Referendum and retrospective voting",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Republican gerrymanders were more successful than the election results suggest",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Vox",
-      "published": "2026-12-21T11:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUEtWTUlIbXNiQ01FaklLNzg3enc3YVBYcWhQVUxlc3c2SGQ1NGh3ak9OSDlMOVZyQTVqaE14Mlh3TTBxNXgtbnVtWjcwUmtEZDdGdE1mTWhsbnA4dzIwVS1GM0s2NUt3OXl2QklpaC1JeWt3cXlOcXc5MG5kdFdvZDBLSmRfM05QYjdqc2V4cThlYmZSc1ZlNWhVUzIwYlNqZ244NFRDLU56R29NWHctaUtxbjNLRmhCSndWTWRDeFBFWkJGSTQxXw?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Michigan Senate Odds: Abdul El-Sayed vs. Mike Rogers Odds",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "VegasInsider",
-      "published": "2026-12-22T09:49:37Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm1zWi1waVRTOGtLRkVxcmg4Y3VHak94a3ZybjVtck9mVVhSOEs0bUtBbGhvcHcyU0FhNzdjci1aWldBVFhrV3A1NXdjUE51RWZJRm1qU3hoaTRqUlA1R1d3UG1tZEtWelRWSzk5X1RKbEJITEx2RTJUYTdtMjhpUzZjcnNyc0dUdnZYU0NJQWFlUQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Virginia Supreme Court strikes down gerrymandered redistricting plan; Democrats appealing",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WJLA",
-      "published": "2026-12-20T05:06:51Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQanVmeXFwTGFIRGYyazhzdFhyN2NlemNNRjIwb29oQnRnYVZXQUVDZEhia1JERU9IRm1XZGlWa0RBUnFsV0k0THkybXotMThVak41UFFnWXVPYVZUcExRQ0lKdW1BMmc5amVQS3IxVzBEUlktWTNBTUFqYzR0VEtVWTlFa2l5OHhWS0kta1BJdUQ4VjZwOXVyWUl5dGNWcTJXTU04Z2hwZHQ5M3ZkcjQtMEI0ZHFJQzZxc0tyNGVQWlRtZzAtR0o4ajNkOFluUEdWZ2dWeHNnLTQ1bElsd1hzSlkwWkdVbER0?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
