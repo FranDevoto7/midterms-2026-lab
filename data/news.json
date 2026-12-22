@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-22T03:54:18Z",
+  "updated_at": "2026-12-22T11:30:22Z",
   "mode": "automatic-rss",
-  "feeds_ok": 19,
-  "feeds_failed": [],
+  "feeds_ok": 17,
+  "feeds_failed": [
+    "Google News"
+  ],
   "stories": [
     {
       "category": "Redistricting",
@@ -28,9 +30,9 @@
       "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
       "summary": "Open the source for the full story.",
       "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "The Herald Journal",
-      "published": "2026-12-22T01:42:56Z",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSldJRENjWFYza0Rkbk90eHZudVZ5UHFtei1IdF9EYmFaWUtwVlZBZ1AtYmJWbFhNR0p5bTZmdl9wZjZ4a3VHajdvN3FwZzdGSGY0QzExWkRkczV3MzNsYWtOS0UwT3dmVGZTRW1qa3ptVnZQczJjZWU3dHhzTmJnazBXSXpFSGlnbXE1U3RSd3J3YnBTdy1PeFJlWlVyeHJVZGZJclpsQ2k1TEpkeFRGNU5Za05CbGdUd2ZJOWZyRGEzRGNiemV5UjY0Zi04QVQ2NmxvQmF3M0FJaUtfc1ZmQlF3dDhVYjFXVkltbXlFZ0doWldGdkdtV3hOOXVwd3RSOU9CVm5ONnBVMU9ZMFEw?oc=5",
+      "source": "kiiitv.com",
+      "published": "2026-12-22T10:27:18Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSERXYnZfc1hYUWdRY1k0N01mYXh4N0I4Y2p5S2VFUVFVblZ6cEJZOXNpckZTX0RpeFJKMW5FeUhMNExCT2xIU2hPaGxjMXByOThsOWs0VFc0U3dabG5MSmQwem00Q1Fqei01WEhGd1RBdi1MZVNua0owQjR4bUxmbmNNUm1LM0dpWU5YbXJJbFZMOWUtYlAtaWY4TGtGSTVDaW40eGUtSlpSN0ttMWQ1YUk1V2Fzb1N4X1lMSlU0WWtmWVJVM3hSa3VzV3lKcFVDRHo2a2xDaktSdVo5cFE?oc=5",
       "concepts": [
         "federalism"
       ],
@@ -117,6 +119,22 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Michigan Senate Odds: Abdul El-Sayed vs. Mike Rogers Odds",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "VegasInsider",
+      "published": "2026-12-22T09:49:37Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm1zWi1waVRTOGtLRkVxcmg4Y3VHak94a3ZybjVtck9mVVhSOEs0bUtBbGhvcHcyU0FhNzdjci1aWldBVFhrV3A1NXdjUE51RWZJRm1qU3hoaTRqUlA1R1d3UG1tZEtWelRWSzk5X1RKbEJITEx2RTJUYTdtMjhpUzZjcnNyc0dUdnZYU0NJQWFlUQ?oc=5",
+      "concepts": [],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
       "category": "Redistricting",
       "title": "Virginia Supreme Court strikes down gerrymandered redistricting plan; Democrats appealing",
       "summary": "Open the source for the full story.",
@@ -134,22 +152,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Ninth Circuit dismisses DOJ appeal in Alaska Senate election case as moot",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Washington Examiner",
-      "published": "2026-12-22T00:44:08Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZpY0x2N1FjNndlVkhuWDFUTE5OYzdHUEFNTkxha1l6QjRKZEZmT0c4Y1cwQ0FXMnVQdndCUHprMlFOYW9vZldIWk1oNFpXejgyV0JmS21ycGRHZURlSjRDVmFHa3ZQUHFsdlBSUVlBemtRSHhtTzdzMnBVaFZVeVNxdVpWeHp3OE5ZUXh5c0k3T0w3U1NqM3FSdkY4cnFYMEdpNXVR?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     }
   ]
 }
