@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-23T13:42:00Z",
+  "updated_at": "2026-12-23T19:56:39Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Jerry Carl: Alabama GOP must learn from election losses, not redistrict",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "AL.com",
+      "published": "2026-12-23T14:04:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1B0UFBBc2JUdVlub2R3RWsxeHZIYlc1Q0hOMFU4RUpQX1M0RXBRZTRWWkxaUldZR1U3MGI3eHNSSDk0ei01cVhmRkFuZEh4RkhPNGNSazZPbWs0aE1VSU9kNVpqTDhnbVhPLXpJZ1A3dTZJSHo0SWZlZGplc0dGNTdrWnl3NzdPdXVLMDZ1bUE2R2NBMXNuZ3RxSGRSRjdPLVhHSERrSERiYlBSVDVZ?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Senate",
       "title": "Mary Peltola Wins as Court Tosses Alaska Senate Lawsuit",
@@ -60,6 +78,38 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "After midterm defeat, Jon Husted files to run for US Senate in 2028",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "FOX19 | Cincinnati",
+      "published": "2026-12-23T16:50:00Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFltdnMxTnhMSXMzS20zUng5RTllVUVtMTFRc21hbldHSTdsczVQS3c5YWVMOE9tTHRNN0U4OHpac3B5SjQ2bDFwNGwwNFJKUmNaSE9EN1hhT0ljYU5EMmw2NWhqUDZHN2l5Z1VTMWQ4dnRPdWF6Y2tSRkVwUUlid3RLT01HYnM1a0NmSG5ISlREZkhu0gGoAUFVX3lxTFB3WDlYQlhGdDVQREZSbTFrWFM3ZWRSX1BLNW1pUHNCN0syTTdhR2NITGJ1STZidzRsbTNsNUlWM1lnNkF5Njg2SjliVlVZQnZselAtYXh6MXNoY2tmTmdCczFjSU1OM2s5c29KV184T0Q1a1NjTXRLZWo4OXp6eEtwVEEyWVdIeU1oWW9USmotaVVpWk0xV0N2X21WUTJ2TnNMbzdGZTBPRw?oc=5",
+      "concepts": [],
+      "cases": [
+        "reach"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+    },
+    {
+      "category": "Senate",
+      "title": "Jon Husted Files Paperwork Keeping 2028 Ohio Senate Run Open",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Legis1",
+      "published": "2026-12-23T16:00:09Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04M2FvbkEzRi1JeUMwMTNqTWRXUUY3UmdmdDliWU1Wck9HME1oSE5KaTBYUXFZYlBBY1VBX2JCNFZMeFctMzEtelJlWVJNdWpHczkyUUlFTFNSOEJ6R1dXeURsUE9LU1p6OFJxbk9jV0x0V0xfWVk0?oc=5",
+      "concepts": [],
+      "cases": [
+        "reach"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+    },
+    {
       "category": "Redistricting",
       "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
       "summary": "Open the source for the full story.",
@@ -78,66 +128,13 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The New York Times",
-      "published": "2026-12-22T15:09:04Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSFRfUlN6MnJpQ0R6ODB6N01oMVNWa3hkaXE3MUI0cjlBem9SQTA5MFZoZXB4a0p0cjVIRTM2UjF2YmRxVjRYVEljUGZsUzc5OEp1c3M4dUdXd1cwQzZRX2dQb29qcGI3YzM5ZFVhLXNSN3hLam56VVFpc2hyUnpCR0g5bmswcElBeXdaUXNnU2xsTTBKTHFKUmlwTFg?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Redistricting",
-      "title": "Federal court blocks Texas from using new congressional map in 2026 elections",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WPEC",
-      "published": "2026-12-21T01:43:17Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNTFFSZ0RGWDVJd1IzZFQwNE1CRHZyOUFwa3ZEd3RhWGYxV2EtYmVseTdua29IZUp0SDhQRzFmLXRQV1FvZU9LeTQ5aUhlR1NjT1I2Z290VzNTbUUteERPbW5ISDZTNFFVaXJMOWlsOUNmOVdSbTBYbXdKamVsU2NkNGxGbWRiaDJ6LUxrRm1sZnNHZjZVb2I2djc2Z0w1MV9rdEdxTEJncmNQSHhaTEM2ajFVSmhVel92ZUFPNUliZXZBR240emtGMFdmaFFlSUZTMDdsZ21pT2NJbEVyLUZHNEx0RXJTeG52OHlhX2JVeFItblpVbjJIQ29aZDhrZTFzNjZXdzE2Q2t5UWxfbXBoWEhWXzhNTEhqbHZZNEk0aTJUc2pZSHU1c0JpZVBVZ0N3dDZmTVRVSng1Ni04dWhsU3VyeVA4NG1MUFJQZUloZXNrWWg1clNXenU4OVBnZmtOdnc?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Senate",
-      "title": "Appeals court dismisses Trump administration’s challenge to Alaska Senate election",
+      "title": "Jon Husted files to run for Senate in 2028, not a formal declaration that he'll run",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "Baltimore Sun",
-      "published": "2026-12-22T19:06:35Z",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd2VCNXdzNmlTS19Yb0JkMUVpTW42WDEwdDJXbmVNeDk1cGFYVzZpMW42THYyMHg0LVEzdncyaDIwc2p4QTRDUVU5MnlqTHNJSlJCSlNTTFZiMVNOZ2k4a2NlVFpFTF8zV1BkYk9LZm5TRDIwSHd1Q2lta2hqd1M3ZlYycFVXSGxVUmtmR3F5eTJOQi1IM2NyMHBLV19IMmVXbW9KbUFlZE9pSVg3LW9KQ2RIU0Zhd0M2ZTFvVzlMWQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Senate",
-      "title": "Ohio Republican Jon Husted files for possible return to U.S. Senate in 2028",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "NBC4 WCMH-TV",
-      "published": "2026-12-22T18:47:21Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVdRWFM0SXhIMEtmTldaeXRtTnA1Q2lNNTJoRVlOSDlnTjR5el9YOWVSOVJXbUQtam9Wck0zdkNfMFJfd3libThodzBwMm9NTTlTZHpnWFo0akRwYlhDQ2dQQzY1TDViaVIwSlh0aXBsOV9fSG94OWs0bG5VWUVLa2tLeWw2Uk02eExrcGRPY1p4emgzSjV4M05IMGdoOEtxbEJ5SHZxX1VSano5RjhQR3hKb05Vd9IBuwFBVV95cUxQSTliUDJTeW5ZT0lTVkxWVXJLeml0NHUzTk9ZZXNPQXdvSlU5MXRsdDlZNkpQX0tMX0p1aTBCQmVoU3JsTE84VnJQWWhCRUJnRllzT2lHTi1jb3dtM24zTUdWTDhjeTlPSlF2RzRsUzZtVWVsSXNmajRBWV9iOGs1UDQwYlFqVUIzM19vOFFsdlM5M0FISTY5VWJBNENjd1pDWlByTUdzN0lvcFhvR1FWNDY5bHlndzEySVJZ?oc=5",
+      "source": "WLWT",
+      "published": "2026-12-23T15:42:00Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXVVejh4czZSZ1VjbURSREJCZkhfVDd2Mzk5UVowUHFsZGdXNFVaRHJqdmNyM090RWxnWGVSdEdUbi12bWMwQ2g2bU5UaURnVmVMMEg3WDRRdjBWZTJoaGV3Wk9sdUtCOHFrRDJHcmVxNHhIbmwxMTR5VENkeHlmZEJ6bVpvdkoyaWFxQg?oc=5",
       "concepts": [],
       "cases": [
         "reach"
