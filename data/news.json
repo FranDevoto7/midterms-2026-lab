@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-22T23:51:32Z",
+  "updated_at": "2026-12-23T05:56:01Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Senate",
+      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "Macomb Daily",
+      "published": "2026-12-22T22:16:58Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGxxOS1taHhBaGx6Yk5tdVNiMGVzd2ppcDdoVjJwNUVUNl9FTzRmZHNQY1hYa3NpMTJZSVRveC1WeEpzazVSb3pheG1rY1hjaklsbGc2bHFBZS04Y1pNZU5XM2NoNlZFNlh6a3pnY1dGM213a1lhNEl1eGNOcGRuUFZ6SUp4Z1N2d2htZVhIYWV2VTZBaVIzYkZOY00?oc=5",
+      "concepts": [
+        "federalism"
+      ],
+      "cases": [
+        "alaska"
+      ],
+      "signal": 2,
+      "mechanism": "Federalism and election administration",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
     {
       "category": "Redistricting",
       "title": "Mississippi House passes state Supreme Court redistricting map",
@@ -22,24 +40,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "Pasadena Star News",
-      "published": "2026-12-22T16:25:53Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT0ZkQWVzSDBxWXhmaG5INXAzd3FEamFvdWJKNjIyU2h6b19wSm0xNE1fUWJUWmlzUWlkXzd5UlpaQlprMkdVNTZ5N21wWV9Qa1ZqN0UtbExqeXAtRzFzV2lUUHFZNGlWV2hhRFhfcHNLNVNZWExkNzVxQUphU1VrWE9VYkYwMEFsQm5BWTN5V18xMExLRzJPTlpDdExUc1NzaFhF?oc=5",
-      "concepts": [
-        "federalism"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Federalism and election administration",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
       "category": "Redistricting",
@@ -98,22 +98,6 @@
     },
     {
       "category": "Senate",
-      "title": "Ohio Republican Jon Husted files for possible return to U.S. Senate in 2028",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "WKBN.com",
-      "published": "2026-12-22T20:28:34Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHZzUk5RNzFlY29XWnlHM0JBdXJiSFpZeVBqOGFDX243MWl0cWlhTmxTVmMzMHgwVXNtbWhZTkduNzFsQWJVeGNkTkV6RmdkZlJ3Z1hKS0VUTjhmVUtKc01tc2NRSF9ZOWY1emdKS3lPRkRzV2RGd2dWdU5lSGloeEJVamlGQjgtdTZ6d2s1YU4xMDhyN3dtdTdtdFNGRlptcmpVT2x2Z3BDbU1MUkpicdIBtgFBVV95cUxOWE5JeER6UHY1QmllQzE1Y0ExZFBqN3l0RTU3ZUlXd01CSFhjN1VXQkc4NzUtMWkzWnN4Z0dYbGlGRVZqeXpjajBScFI3dURTTUlNeUJNRTBSN3ZfVUpQdDk5cExIVHltOFE4UE5hZDZCVFVyck9XWlVDS0ZvMk13UHJuX1hoenFXQTVBVWlPNjlRRGRGNWs1MGU0U0Y2aEsxTV9MbjUtR0NjcGNNR1lLNWhTc25IQQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
       "title": "Appeals court dismisses Trump administration’s challenge to Alaska Senate election",
       "summary": "Open the source for the full story.",
       "why": "",
@@ -127,6 +111,22 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
+    },
+    {
+      "category": "Senate",
+      "title": "Ohio Republican Jon Husted files for possible return to U.S. Senate in 2028",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "NBC4 WCMH-TV",
+      "published": "2026-12-22T18:47:21Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWVdRWFM0SXhIMEtmTldaeXRtTnA1Q2lNNTJoRVlOSDlnTjR5el9YOWVSOVJXbUQtam9Wck0zdkNfMFJfd3libThodzBwMm9NTTlTZHpnWFo0akRwYlhDQ2dQQzY1TDViaVIwSlh0aXBsOV9fSG94OWs0bG5VWUVLa2tLeWw2Uk02eExrcGRPY1p4emgzSjV4M05IMGdoOEtxbEJ5SHZxX1VSano5RjhQR3hKb05Vd9IBuwFBVV95cUxQSTliUDJTeW5ZT0lTVkxWVXJLeml0NHUzTk9ZZXNPQXdvSlU5MXRsdDlZNkpQX0tMX0p1aTBCQmVoU3JsTE84VnJQWWhCRUJnRllzT2lHTi1jb3dtM24zTUdWTDhjeTlPSlF2RzRsUzZtVWVsSXNmajRBWV9iOGs1UDQwYlFqVUIzM19vOFFsdlM5M0FISTY5VWJBNENjd1pDWlByTUdzN0lvcFhvR1FWNDY5bHlndzEySVJZ?oc=5",
+      "concepts": [],
+      "cases": [
+        "reach"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
     },
     {
       "category": "Redistricting",
