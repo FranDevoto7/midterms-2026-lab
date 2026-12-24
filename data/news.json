@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:40:30Z",
+  "updated_at": "2026-12-24T21:16:44Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -23,6 +23,60 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "Ken Paxton Drops Lawsuit Blocking $1.3M in Legal Aid for Immigrants After Losing Senate Race",
+      "summary": "Open the source for the full story.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "International Business Times UK",
+      "published": "2026-12-24T16:37:14Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVpDU194VjdGWVNxb25zRzVkbENldEZRbm9HcUU3U2FCa19BTnhlZGR4V2FCYjFCU2VaLWF5ckM1LUlSbkdoUG9ZNVhPZFcxd1g3UVZodmpQeUdONWFndFd0NEkwNEFRemZmMkJJOFdZYkNhTHh3dXpvVUJuZTI2ZjJaRzNHSmM?oc=5",
+      "concepts": [
+        "federalism"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Federalism and election administration",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Resolution backs panel's role for congressional redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "AOL.com",
+      "published": "2026-12-24T16:00:46Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkVUb1l2TDdUUWZEYTNkUnpoMDROX3dTOWk3d2NvYlNFVEg1U3pYVklLdkFFeUlEVUNYNldsbGNRdVpuODVzUVJaa2ViYVh1eEd2YjJRQVQ2dHVUb2c0YnBPVmxpdUh6TElrZ1JaaUJrWHZ0NThvNzlYSkVRM1hKR2JTTnNnTFZQcWhDcHdaZw?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Democratic Rep. Haley Stevens endorses GOP candidate Mike Rogers in Michigan US Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-24T08:46:44Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlJYd3c1XzlwSnBGZVIyRDlycXViYzVYUkgtN2IwWjFkNDdHT2I3M09Kb3dZaTZtbGd6VEN1TmpiT3cyZVFIa0w0cEZWWGZPTTNFRV8wcEpyNG95ak1jVTJtQlpwTURCS0dxRzZ3ajJMUGxEMmVRaENoMWRCamQtWDVRbWlVYUdhT3BlVzVSWWwtSnZ4YXZNU2p6ZHhOOV9yVGEyLS16c9IBrAFBVV95cUxPcWtuRkpZT2FsMEtxa3hLcE5jSlg1WFp4Tkx1NjRHVFVDZlprTGRoMVpkbkhjLVVzSV83Q3p6b3pkXzdreklHTVcxZGRUSUZmNXZ5MHRqR0dZdUJvcl9XY0JPVlBvUVNRck96Q2FQWXU1Z01waW5ZbFpwVmk4a09LWHFQWmY1bXBlSW1xQTRNVk1XZnhGUDZJOExyWWJyZUlFRmQtcDBoVmZ5Z25w?oc=5",
+      "concepts": [
+        "elite-cues"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
       "category": "Redistricting",
       "title": "How Indiana GOP's failed redistricting push may have helped fuel Democratic wins",
       "summary": "Open the source for the full story.",
@@ -41,21 +95,37 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
+      "category": "Redistricting",
+      "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
       "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-23T19:37:25Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
+      "published": "2026-12-24T04:54:12Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHlPeDNnZGpjNE9wbzNCRnlJZEVtei1zMXUzU25DWFA4aVZmVUN0Y056X3FuaFBfYmx6UGltbE5QdG13QmJaYkd1TVlCckxiTGVzSkFFSWdmc3pZNWhsZmNYT0Rmb09UOXhEWVZQQU83aGphOTdiSHBKNTB3ZkdzbjhscEwwZDlKNU5lYTV4WXFRQmJqdlQxd3NDNFBqcjjSAaQBQVVfeXFMTjZuWnR2MDNFdGk1Q3ZnMElLeUJJd19SXzVWY2VpakkzVUxmdENOTEN2YnI2STRkNDd2cFJETlhHQTQ5X0NqWTZUc2Y1aXB0WHJpWFhqNEEyMkJVbmVYd2tXTlM4R3N1Yy1NbXFkN281TTV3V3JWXzFsLVBaU08yU0tQUnhTVlB5Mlg1MkptdGhhRExlNjlUR28tQV9QSzEyNDRkQ0o?oc=5",
       "concepts": [
-        "party-coalitions"
+        "redistricting"
       ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Britannica",
+      "published": "2026-12-24T17:54:02Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
+      "concepts": [],
       "cases": [
         "michigan"
       ],
       "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
+      "mechanism": "",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
@@ -75,75 +145,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T06:27:03Z",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMjZUNENUZmFrTklxdHFwbkI3cVpWa1FNaGIwWFkyZjFkRlhqQVpNbGVjVGdoY2p2eFM2YnVudmNqdzVodDZNUkZsRkxmNFZiN1hEbzhRbHRXMGpiSld4SmtneXJCX0Y0NWJEbVV6dm9ZN3kxYWpNcFVYeUZFQVVpMUw1LXRBejBJX1FGLUdWWUZudnFsVnpCQ1k4TGdRWWFGMTdaTDhCYU91WUptREpXOUV3RnBSUzFPZjdsaFEwcmwteUp2VzlLNkd0MVRTZFkxY2xJQlBXTW51SlRrbVdyYzJESjAwbkVGZzNN?oc=5",
-      "concepts": [
-        "federalism"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Federalism and election administration",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Senate",
-      "title": "Susan Collins reflects on Maine Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T03:33:42Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnZYNU5oSVBEaWJuQ1ZMTVBKZUxEMDVoNk83MlBQZmlEa0Q1LWtBWk5aT2FFczdoTFFoX2I1SHRpU2o3bFd6aFRNSDBmSXRwRWNJQzNMb1FlWF9PY1ZOSE1iUWJBd0t4UFAxend1cThBLWdseEtxOXowNW5KcW5TSzhDbEV5QWw2ZzlNYWgtaVJQNkMxVnBPdXR1QXNSckMtZnRLdjR6b1hBUWdE?oc=5",
-      "concepts": [],
-      "cases": [
-        "maine"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
-    },
-    {
-      "category": "Senate",
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
-      "summary": "Open the source for the full story.",
-      "why": "Money buys communication and organization, but it follows competitiveness.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-23T01:56:21Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
-      "concepts": [
-        "campaign-finance"
-      ],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "Campaign finance and outside spending",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "U.S. politics",
-      "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
-      "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10.",
-      "why": "Each actor whose agreement is required makes policy change harder.",
-      "source": "NBC News",
-      "published": "2026-12-24T12:28:31Z",
-      "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
-      "concepts": [
-        "veto-players",
-        "candidate-quality"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Divided government and veto players",
-      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
     }
   ]
 }
