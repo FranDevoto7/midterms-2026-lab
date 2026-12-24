@@ -1,9 +1,45 @@
 {
-  "updated_at": "2026-12-24T07:24:06Z",
+  "updated_at": "2026-12-24T15:40:30Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "How Indiana's failed redistricting push may have helped Democrats",
+      "summary": "As Democrats swept races across the country, they also made their first statewide gains in Indiana since 2012.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "CBS News",
+      "published": "2026-12-24T11:00:04Z",
+      "url": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "How Indiana GOP's failed redistricting push may have helped fuel Democratic wins",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "CBS News",
+      "published": "2026-12-24T11:00:04Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzUndVTzZ1cGZ4RDVzVzM3TlFBNHdpV3RoUF9DaXByd2RneTdwLTdQZHQxaUJCRmUzRnpLTEgzUXRuTFppdHRxcDd4aGh6SXgwb0FkeHFNT1RuNE1zREJJcmdMaGFfN21IdTFsTDdYaHlIZFM3dTBtVk53elhrNHM?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Senate",
       "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
@@ -42,12 +78,12 @@
     },
     {
       "category": "Senate",
-      "title": "Mary Peltola Wins as Court Tosses Alaska Senate Lawsuit",
+      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
       "summary": "Open the source for the full story.",
       "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "Morning Honey",
-      "published": "2026-12-23T11:59:37Z",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM21NUG1TVWtNQnU4djBjZnY3SnRwQmN6UlNDbjZwaS1sZHZ3SzRPalo0cjJWdmtrRlZITmI2bks2WVhod0FOM3VzNlR0Vl91Y25wRml6Ty1McF85VGRjMG9ZbVJUMjZEYlhFanpfNkM5Z1o4NlhLSnctMXRZa1lYN0t2Qnl1Ykc5NjVrQ1BVbE1wRHVQMWJwaDNac2tJZkNRUnVMU2tCZmp5ZHZBaTQwZ1ZnMmRDUHRUb3A0bkprQWlaVEU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-23T06:27:03Z",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMjZUNENUZmFrTklxdHFwbkI3cVpWa1FNaGIwWFkyZjFkRlhqQVpNbGVjVGdoY2p2eFM2YnVudmNqdzVodDZNUkZsRkxmNFZiN1hEbzhRbHRXMGpiSld4SmtneXJCX0Y0NWJEbVV6dm9ZN3kxYWpNcFVYeUZFQVVpMUw1LXRBejBJX1FGLUdWWUZudnFsVnpCQ1k4TGdRWWFGMTdaTDhCYU91WUptREpXOUV3RnBSUzFPZjdsaFEwcmwteUp2VzlLNkd0MVRTZFkxY2xJQlBXTW51SlRrbVdyYzJESjAwbkVGZzNN?oc=5",
       "concepts": [
         "federalism"
       ],
@@ -93,57 +129,21 @@
       "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
-      "category": "Senate",
-      "title": "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "Macomb Daily",
-      "published": "2026-12-22T22:16:58Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGxxOS1taHhBaGx6Yk5tdVNiMGVzd2ppcDdoVjJwNUVUNl9FTzRmZHNQY1hYa3NpMTJZSVRveC1WeEpzazVSb3pheG1rY1hjaklsbGc2bHFBZS04Y1pNZU5XM2NoNlZFNlh6a3pnY1dGM213a1lhNEl1eGNOcGRuUFZ6SUp4Z1N2d2htZVhIYWV2VTZBaVIzYkZOY00?oc=5",
+      "category": "U.S. politics",
+      "title": "US, China Extend Trade Truce as Trump Weighs AI Chip Export Bill",
+      "summary": "The Trump administration announced the trade agreement between the United States and China, set to expire in January, will last an additional six months through July 10.",
+      "why": "Each actor whose agreement is required makes policy change harder.",
+      "source": "NBC News",
+      "published": "2026-12-24T12:28:31Z",
+      "url": "https://www.today.com/video/trump-extends-trade-truce-with-china-weighs-ai-chip-export-bill-275832389967",
       "concepts": [
-        "federalism"
+        "veto-players",
+        "candidate-quality"
       ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Federalism and election administration",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Redistricting",
-      "title": "Mississippi House passes state Supreme Court redistricting map",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Charleston Sun-Sentinel",
-      "published": "2026-12-21T18:08:30Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckJVSUhXd1dpcmMzWjlyV2p3TkxPRHVIbEpDdjFySHFQWUFOSnpDRzFuc3JVOVF2WDgzM2RzbkpCRXFfT1pfZ194R2dxeEk1QkN5S3FhMkVzY2hhVWdBMGEzdWQ0d2taOURSazBfd2F4SXdndlJmdXVmM18tWUpBcVIzdHNFNlZJZm9XNHVuTEJuRzVqZy1sMlBEWkxwWHRFSmszdkMtNEZXMk52?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "After midterm defeat, Jon Husted files to run for US Senate in 2028",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "FOX19 | Cincinnati",
-      "published": "2026-12-23T16:50:00Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOFltdnMxTnhMSXMzS20zUng5RTllVUVtMTFRc21hbldHSTdsczVQS3c5YWVMOE9tTHRNN0U4OHpac3B5SjQ2bDFwNGwwNFJKUmNaSE9EN1hhT0ljYU5EMmw2NWhqUDZHN2l5Z1VTMWQ4dnRPdWF6Y2tSRkVwUUlid3RLT01HYnM1a0NmSG5ISlREZkhu0gGoAUFVX3lxTFB3WDlYQlhGdDVQREZSbTFrWFM3ZWRSX1BLNW1pUHNCN0syTTdhR2NITGJ1STZidzRsbTNsNUlWM1lnNkF5Njg2SjliVlVZQnZselAtYXh6MXNoY2tmTmdCczFjSU1OM2s5c29KV184T0Q1a1NjTXRLZWo4OXp6eEtwVEEyWVdIeU1oWW9USmotaVVpWk0xV0N2X21WUTJ2TnNMbzdGZTBPRw?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Divided government and veto players",
+      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
     }
   ]
 }
