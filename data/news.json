@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:22:42Z",
+  "updated_at": "2026-12-25T08:57:41Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -10,7 +10,7 @@
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "Delta Democrat-Times",
-      "published": "2026-12-24T21:32:56Z",
+      "published": "2026-12-23T21:24:18Z",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVRqX1NxQWFDTkx3bDRDa293OC1YV1lXZ1RWVUIxZThVSFF3V01mRXhtREpGY3Q0RTh2ZDRLYVFuOXZRcXpQTWVCZUxXaG5uVVZzd0FmamJGT1ZKMm5ZYS14c1ZmNXhYVWxkbTVaUEYzdi1BWWVPbzBCTU5qcWt0MDkwMzhlaThaMnA5VXZJVVNMWW1ZbTIzRkJIX0xQYW5ROUpZRQ?oc=5",
       "concepts": [
         "redistricting",
@@ -22,25 +22,6 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
-      "category": "Senate",
-      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-24T07:16:04Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
-      "concepts": [
-        "elite-cues",
-        "party-coalitions"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
       "category": "Redistricting",
@@ -115,12 +96,30 @@
       "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
+      "category": "Senate",
+      "title": "Democratic Rep. Haley Stevens endorses GOP candidate Mike Rogers in Michigan US Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-24T08:46:44Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlJYd3c1XzlwSnBGZVIyRDlycXViYzVYUkgtN2IwWjFkNDdHT2I3M09Kb3dZaTZtbGd6VEN1TmpiT3cyZVFIa0w0cEZWWGZPTTNFRV8wcEpyNG95ak1jVTJtQlpwTURCS0dxRzZ3ajJMUGxEMmVRaENoMWRCamQtWDVRbWlVYUdhT3BlVzVSWWwtSnZ4YXZNU2p6ZHhOOV9yVGEyLS16c9IBrAFBVV95cUxPcWtuRkpZT2FsMEtxa3hLcE5jSlg1WFp4Tkx1NjRHVFVDZlprTGRoMVpkbkhjLVVzSV83Q3p6b3pkXzdreklHTVcxZGRUSUZmNXZ5MHRqR0dZdUJvcl9XY0JPVlBvUVNRck96Q2FQWXU1Z01waW5ZbFpwVmk4a09LWHFQWmY1bXBlSW1xQTRNVk1XZnhGUDZJOExyWWJyZUlFRmQtcDBoVmZ5Z25w?oc=5",
+      "concepts": [
+        "elite-cues"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
       "category": "Redistricting",
       "title": "How Indiana GOP's failed redistricting push may have helped fuel Democratic wins",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "CBS News",
-      "published": "2026-12-24T11:00:04Z",
+      "published": "2026-12-24T11:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzUndVTzZ1cGZ4RDVzVzM3TlFBNHdpV3RoUF9DaXByd2RneTdwLTdQZHQxaUJCRmUzRnpLTEgzUXRuTFppdHRxcDd4aGh6SXgwb0FkeHFNT1RuNE1zREJJcmdMaGFfN21IdTFsTDdYaHlIZFM3dTBtVk53elhrNHM?oc=5",
       "concepts": [
         "redistricting"
@@ -138,7 +137,7 @@
       "summary": "Open the source for the full story.",
       "why": "",
       "source": "Britannica",
-      "published": "2026-12-24T17:54:02Z",
+      "published": "2026-12-25T01:43:53Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
       "concepts": [],
       "cases": [
