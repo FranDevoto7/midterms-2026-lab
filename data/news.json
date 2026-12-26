@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:51:41Z",
+  "updated_at": "2026-12-26T16:19:45Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -127,22 +127,20 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Jerry Carl: Alabama GOP must learn from election losses, not redistrict",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "AL.com",
-      "published": "2026-12-23T14:04:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1B0UFBBc2JUdVlub2R3RWsxeHZIYlc1Q0hOMFU4RUpQX1M0RXBRZTRWWkxaUldZR1U3MGI3eHNSSDk0ei01cVhmRkFuZEh4RkhPNGNSazZPbWs0aE1VSU9kNVpqTDhnbVhPLXpJZ1A3dTZJSHo0SWZlZGplc0dGNTdrWnl3NzdPdXVLMDZ1bUE2R2NBMXNuZ3RxSGRSRjdPLVhHSERrSERiYlBSVDVZ?oc=5",
+      "category": "Economy and war",
+      "title": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "summary": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "The Hill",
+      "published": "2026-12-26T16:01:09Z",
+      "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
       "concepts": [
-        "redistricting"
+        "referendum"
       ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
