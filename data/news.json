@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-26T02:18:47Z",
+  "updated_at": "2026-12-26T09:51:41Z",
   "mode": "automatic-rss",
-  "feeds_ok": 9,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
+    {
+      "category": "Senate",
+      "title": "Early Voting Begins for 2026 Midterms as Texas Senate Race Heats Up | EWTN News Nightly",
+      "summary": "Open the source for the full story.",
+      "why": "Margins change when voters switch, or when a different electorate shows up.",
+      "source": "EWTN News",
+      "published": "2026-12-25T09:32:48Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jMTVEUnl0SDlhdngybFI4VVlLbXNyXzFETlhNQS1KU3B3a2VITGltQmtMbnBMX3VoQnFSZGQ3SnczZjRHMG4tdlIzbHRfMU9SbUxhd1NzTnk?oc=5",
+      "concepts": [
+        "turnout"
+      ],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Turnout versus persuasion",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
     {
       "category": "Redistricting",
       "title": "How Indiana's failed redistricting push may have helped Democrats",
@@ -25,100 +41,108 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "U.S. politics",
-      "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-      "summary": "Former Rep.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "The Hill",
-      "published": "2026-12-26T01:50:22Z",
-      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+      "category": "Senate",
+      "title": "Ken Paxton Drops Lawsuit Blocking $1.3M in Legal Aid for Immigrants After Losing Senate Race",
+      "summary": "Open the source for the full story.",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "International Business Times UK",
+      "published": "2026-12-24T16:37:14Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVpDU194VjdGWVNxb25zRzVkbENldEZRbm9HcUU3U2FCa19BTnhlZGR4V2FCYjFCU2VaLWF5ckM1LUlSbkdoUG9ZNVhPZFcxd1g3UVZodmpQeUdONWFndFd0NEkwNEFRemZmMkJJOFdZYkNhTHh3dXpvVUJuZTI2ZjJaRzNHSmM?oc=5",
       "concepts": [
-        "elite-cues"
+        "federalism"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Movement among the sender’s constituency after the cue, relative to comparable places or people."
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "Federalism and election administration",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
-      "category": "Economy and war",
-      "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
-      "summary": "Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Fox News",
-      "published": "2026-12-25T19:00:57Z",
-      "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
+      "category": "Redistricting",
+      "title": "Resolution backs panel's role for congressional redistricting",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "AOL.com",
+      "published": "2026-12-24T16:00:46Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTkVUb1l2TDdUUWZEYTNkUnpoMDROX3dTOWk3d2NvYlNFVEg1U3pYVklLdkFFeUlEVUNYNldsbGNRdVpuODVzUVJaa2ViYVh1eEd2YjJRQVQ2dHVUb2c0YnBPVmxpdUh6TElrZ1JaaUJrWHZ0NThvNzlYSkVRM1hKR2JTTnNnTFZQcWhDcHdaZw?oc=5",
       "concepts": [
-        "referendum"
+        "redistricting"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Economy and war",
-      "title": "2026 in review: Iran, Trump and the midterm elections",
-      "summary": "In a special Christmas Day edition of \"Whole Hog Politics,\" The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, look back at the biggest political developments of 2026.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "The Hill",
-      "published": "2026-12-25T14:00:00Z",
-      "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6291410-2026-review-iran-trump-administration-2026-midterms-live-discussion/",
-      "concepts": [
-        "referendum"
+      "category": "Senate",
+      "title": "Trump told DOJ to sue to block Alaska Senate results if Republican narrowly loses",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-25T13:56:31Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekhpNnRhMmk3WnMteVlLeVRYT2ZMUGRnRkJmSlJxUU9TUm1GN1ZEYWp5SFRqS20tSWVtQWpUMF9VaWd3U1FFRUd1TDRBMk9UTXhpMkhHTlE4NnQzZDEyRjUxQ3lkYlVkZHAxTS05MjJkbDA2VXFNQVBhcGdmUVJ3LTRHTjBScTBucno5Y0NhazNCeWdiLWpJMUlTRjF2Uk5zRzE2SNIBqgFBVV95cUxQUEZqTzdWbGhCLTVzd1J1VlI1cUxOOWFyLXZIbDI0TnA1YXlWQXgyMTFtaXRMdE9jbTIzTXdkUmpXMzJkejdKeHlXc2lHYWVJd2t3WFVVTmNwS05BT2wzTjhkeW0tZ3FpU0Z5aUxmOFFCMWNydkk1S3hPT09xT2w1WWdjdG5ybXRhWl9FZV84TG5kOWM0YkZwNVVYWU9keUFfZWF1ZVIwRUs3UQ?oc=5",
+      "concepts": [],
+      "cases": [
+        "alaska"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
-      "category": "Economy and war",
-      "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-      "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Fox News",
-      "published": "2026-12-24T23:39:27Z",
-      "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
-      "concepts": [
-        "referendum"
+      "category": "Senate",
+      "title": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-25T09:37:46Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
+      "concepts": [],
+      "cases": [
+        "alaska"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
-      "category": "U.S. politics",
-      "title": "Trump tells NBC News he won't veto chip export controls bill",
-      "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-      "why": "Each actor whose agreement is required makes policy change harder.",
-      "source": "NBC News",
-      "published": "2026-12-24T18:45:53Z",
-      "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+      "category": "Redistricting",
+      "title": "How Indiana GOP's failed redistricting push may have helped fuel Democratic wins",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "CBS News",
+      "published": "2026-12-24T11:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzUndVTzZ1cGZ4RDVzVzM3TlFBNHdpV3RoUF9DaXByd2RneTdwLTdQZHQxaUJCRmUzRnpLTEgzUXRuTFppdHRxcDd4aGh6SXgwb0FkeHFNT1RuNE1zREJJcmdMaGFfN21IdTFsTDdYaHlIZFM3dTBtVk53elhrNHM?oc=5",
       "concepts": [
-        "veto-players"
+        "redistricting"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Divided government and veto players",
-      "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Ballot questions",
-      "title": "Voters in the largest cities and state capitals defeated 17.6% of local ballot measures in 2026, up from 13.3% in 2024",
-      "summary": "Welcome to the Wednesday, Dec. 23, 2026, Brew.",
-      "why": "When voters legislate, drafting and implementation become the policy.",
-      "source": "Ballotpedia News",
-      "published": "2026-12-23T10:30:00Z",
-      "url": "https://news.ballotpedia.org/2026/12/23/voters-in-the-largest-cities-and-state-capitals-defeated-17-6-of-local-ballot-measures-in-2026-up-from-13-3-in-2024/",
+      "category": "Redistricting",
+      "title": "Jerry Carl: Alabama GOP must learn from election losses, not redistrict",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "AL.com",
+      "published": "2026-12-23T14:04:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX1B0UFBBc2JUdVlub2R3RWsxeHZIYlc1Q0hOMFU4RUpQX1M0RXBRZTRWWkxaUldZR1U3MGI3eHNSSDk0ei01cVhmRkFuZEh4RkhPNGNSazZPbWs0aE1VSU9kNVpqTDhnbVhPLXpJZ1A3dTZJSHo0SWZlZGplc0dGNTdrWnl3NzdPdXVLMDZ1bUE2R2NBMXNuZ3RxSGRSRjdPLVhHSERrSERiYlBSVDVZ?oc=5",
       "concepts": [
-        "direct-democracy"
+        "redistricting"
       ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Direct democracy and policy design",
-      "watch": "Implementation guidance, local responses and measurable outcomes after passage."
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     }
   ]
 }
