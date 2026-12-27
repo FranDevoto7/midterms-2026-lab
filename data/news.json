@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:42:41Z",
+  "updated_at": "2026-12-27T23:48:38Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -61,6 +61,24 @@
       "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
+      "category": "Redistricting",
+      "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Heartland Post",
+      "published": "2026-12-26T15:12:04Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFBTU2NPX296RF9HNm1jLTNwUXR1RjR6RGFjYVdPTUdNRmk3X2VZNktIQ3hLbllVQUFIWVZ2cG92RDMxUkNsXzQ0TGs1cjF2NUs3blA2Z1lJeVpPWHRfRjhKZF9NanRaYld3RTVRUmRKd0F6XzlicXRhb3BKVmJzV0wtaXZ2MnFUTjlFUmpGT25YUG0zNXo1UzFlU1Q?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
       "category": "Senate",
       "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
       "summary": "Open the source for the full story.",
@@ -94,28 +112,28 @@
     },
     {
       "category": "U.S. politics",
-      "title": "Is Todd Young a Marked Man? Spartz and Other Republicans Eye Indiana's 2028 Senate Primary, Many With Broad Support and Funding, Too.",
-      "summary": "Open the source for the full story.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "Hoosier Enquirer",
-      "published": "2026-12-27T11:12:46Z",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdE5EcXNCbHBqcWtGS3pBVjVTQUlIMTNPWHduOTJRS2dYMHJ1UUpFVTJHZWpWc09qSFFJb3BlRWVRbXhfWTdESE1DSmNOQlZSWHU5b1ZXQnItLUR5SG1yRkx1RDk2TS1FTVVPVDY5ZGJiYzVGNi1zZkFiT2dPZjZ2X2Rob0syVTlvRTlmQWJLS3F3TVVnSzEtMUdXQjMxNU1RM1VQTVptdkNkVGozYkV5WEVwSWt5N1k3aGZtNXVjTW0wRWNBWHNGeEhtYkNTNURm?oc=5",
+      "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+      "summary": "The measure had passed Congress unanimously, spurred by bipartisan anger over the Nvidia scandal and the Trump administration's handling of the chipmaker's technology making its way into China.",
+      "why": "Experienced, scandal-free candidates tend to beat what partisanship predicts.",
+      "source": "PBS News",
+      "published": "2026-12-27T22:11:32Z",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
       "concepts": [
-        "party-coalitions"
+        "candidate-quality"
       ],
       "cases": [],
       "signal": 1,
-      "mechanism": "Party coalitions, primaries and nominations",
-      "watch": "Whether primary losers’ supporters return in November, and how replacement nominees perform."
+      "mechanism": "Candidate quality",
+      "watch": "Performance relative to co-partisans on the same ballot."
     },
     {
       "category": "Economy and war",
-      "title": "Gas Prices Near $4 Put Republicans Under Pressure Ahead of 2026 Midterms",
+      "title": "Ernst Tells CNN Republicans Deserved Their Midterm Defeat as Tariffs and $6 Diesel Hit Farmers",
       "summary": "Open the source for the full story.",
       "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "ariananews.co",
-      "published": "2026-12-27T10:11:34Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYS1FZnJzXzhlR0s0QmFXbXRYdjNDWVQ0ZWtoNUFmanNDVThINWRjRm5Qb1NDYU1abGhWUmY0VVhUdVVuOUlnWlFDb1VLOFdlWjNfajVCbjRiTm9Md1lxYkxpOVI0VzBBWlNfR0xXc1djd1dpeXRXTWNSWnF1VzNCVVBTRWdQSXJEUE5ZUXV2MTVUbV9XbXlBclZ5czNCMHc?oc=5",
+      "source": "Howl.link",
+      "published": "2026-12-27T18:00:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA2YjFqdk03VjFsbXhKU3lKVEhpVk95UnhGd1NlN0FUUFhFcnhublBuMk5jRkd5RXB3dDRJ?oc=5",
       "concepts": [
         "referendum"
       ],
@@ -123,22 +141,6 @@
       "signal": 1,
       "mechanism": "Referendum and retrospective voting",
       "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
-    },
-    {
-      "category": "Courts and elections",
-      "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-      "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether President Donald Trump’s construction plans for several Washington, D.C., landmarks are approved before Democrats take control of…",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "NBC News",
-      "published": "2026-12-26T23:35:44Z",
-      "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-      "concepts": [
-        "federalism"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Federalism and election administration",
-      "watch": "Litigation over ballots and certification (California, Alaska) and court rulings on maps."
     }
   ]
 }
