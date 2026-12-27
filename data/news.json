@@ -1,9 +1,27 @@
 {
-  "updated_at": "2026-12-26T20:50:25Z",
+  "updated_at": "2026-12-27T00:41:47Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
+    {
+      "category": "Redistricting",
+      "title": "Evers Warns Democrats Against Redrawing Wisconsin’s Congressional Maps",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Heartland Post",
+      "published": "2026-12-26T15:12:04Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFBTU2NPX296RF9HNm1jLTNwUXR1RjR6RGFjYVdPTUdNRmk3X2VZNktIQ3hLbllVQUFIWVZ2cG92RDMxUkNsXzQ0TGs1cjF2NUs3blA2Z1lJeVpPWHRfRjhKZF9NanRaYld3RTVRUmRKd0F6XzlicXRhb3BKVmJzV0wtaXZ2MnFUTjlFUmpGT25YUG0zNXo1UzFlU1Q?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
     {
       "category": "Senate",
       "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
@@ -37,24 +55,6 @@
       "signal": 2,
       "mechanism": "Turnout versus persuasion",
       "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Senate",
-      "title": "Appeals court tosses Trump administration lawsuit that sought to block Democrat Mary Peltola’s Alaska Senate win",
-      "summary": "Open the source for the full story.",
-      "why": "States run elections; federal actors and courts contest the edges.",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T22:47:32Z",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUUw1Y2FYcTBkREI3TWxNVjNwZkIya2M0d0UyWUF2dTBjV0tTVmZKOEE2MjhGSHFzeVlTZHM5bllKX09HM3REaTVBdVA3MU10RTZ6TlR2Zk4wSUp2cHdKS0NtRkJQSlMwdlA3Nlh0aUFwMlEyd094Si00NERmUnJVRlk4RTBNcFE3Y3BDc0JoTERpVGJIWlpsVnY4UFZ0XzZBbEZ6VExYSHVRakVaMmpuQ2JuUTY3bzdza3RmT21LajBCeUhpbjBEazFBZXRzLVdiM0VvYkRVVUU5S0MwOGsyTllUbzk4MXp3bmRxN3ZWRjl1Z2FfQ1ZNbjJB?oc=5",
-      "concepts": [
-        "federalism"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Federalism and election administration",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     },
     {
       "category": "Redistricting",
@@ -93,22 +93,6 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-25T09:37:46Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
       "category": "Redistricting",
       "title": "How Indiana GOP's failed redistricting push may have helped fuel Democratic wins",
       "summary": "Open the source for the full story.",
@@ -127,22 +111,36 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Florida legislature approves new congressional map that could give Republicans 4 more seats",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-24T04:54:12Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHlPeDNnZGpjNE9wbzNCRnlJZEVtei1zMXUzU25DWFA4aVZmVUN0Y056X3FuaFBfYmx6UGltbE5QdG13QmJaYkd1TVlCckxiTGVzSkFFSWdmc3pZNWhsZmNYT0Rmb09UOXhEWVZQQU83aGphOTdiSHBKNTB3ZkdzbjhscEwwZDlKNU5lYTV4WXFRQmJqdlQxd3NDNFBqcjjSAaQBQVVfeXFMTjZuWnR2MDNFdGk1Q3ZnMElLeUJJd19SXzVWY2VpakkzVUxmdENOTEN2YnI2STRkNDd2cFJETlhHQTQ5X0NqWTZUc2Y1aXB0WHJpWFhqNEEyMkJVbmVYd2tXTlM4R3N1Yy1NbXFkN281TTV3V3JWXzFsLVBaU08yU0tQUnhTVlB5Mlg1MkptdGhhRExlNjlUR28tQV9QSzEyNDRkQ0o?oc=5",
+      "category": "Courts and elections",
+      "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+      "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority…",
+      "why": "States run elections; federal actors and courts contest the edges.",
+      "source": "NBC News",
+      "published": "2026-12-26T23:35:44Z",
+      "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
       "concepts": [
-        "redistricting"
+        "federalism"
       ],
-      "cases": [
-        "redistricting"
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Federalism and election administration",
+      "watch": "Litigation over ballots and certification (California, Alaska) and court rulings on maps."
+    },
+    {
+      "category": "Economy and war",
+      "title": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "summary": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "The Hill",
+      "published": "2026-12-26T16:01:09Z",
+      "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+      "concepts": [
+        "referendum"
       ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
     }
   ]
 }
