@@ -1,26 +1,27 @@
 {
-  "updated_at": "2026-12-28T06:18:15Z",
+  "updated_at": "2026-12-28T17:43:57Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
     {
       "category": "Senate",
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton",
+      "title": "Stephen Miller Warned 'That Cold War Has Come Home' After Abdul El-Sayed's Michigan Senate Primary Win",
       "summary": "Open the source for the full story.",
-      "why": "Money buys communication and organization, but it follows competitiveness.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-27T17:06:43Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "International Business Times UK",
+      "published": "2026-12-28T15:42:40Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR05CNHhrTC1rZ3JJSGVvN2RkUnB1YTBSQnh1V2ZWQnZrRlN3eTdrQU10WGZxVEhCYjZodWxPUlJhd2RCOFBxWm1waHJvVnRaVVgzbVdydjc1Z2pGSDNHUl9YWDU1eVdGUDNrUHdOUW5FbF9oU2VfQU01R2VObTFBeGtQZEI3NUVNMXc?oc=5",
       "concepts": [
-        "campaign-finance"
+        "referendum",
+        "party-coalitions"
       ],
       "cases": [
-        "texas"
+        "michigan"
       ],
       "signal": 2,
-      "mechanism": "Campaign finance and outside spending",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
       "category": "Redistricting",
@@ -41,23 +42,20 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Virginia Supreme Court overturns Democrats' redistricting measure",
+      "category": "Senate",
+      "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
       "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-25T17:29:47Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMm1XQmNtWWJMMjRWdXhhNG4wcWhjM1FXbW04RGRRWklOZzRBSWNKWnFhb0VaMmc0QmZfLWtRT2JndjNfdjdlRjdpUlVwQkxLTTFESDM3MzN2N0Y3cWpVNmF0SW01dGRQUTEtY09nN3FoQkVUczFKdWprWnpEbkk5M0VRVDNHX0RxUTYtemx3NUs0ck90SWMtZlN0c2F2Ri1ZN2ZURkZwcmRlNlZ0WERoWE1R0gG3AUFVX3lxTE1WZ3p4WE1QdllUdWlyNE01ckhmOHNwQk5iTHJldkhsV0pTUUs5aGJmdUdGX25Wazh4MHhfaXBhWW53Y3BYS25jcmpUVXJQT0VGYkp4bXc5bGw3ZHpZWFF1Q2NwYk85azliU1dHbjkwUlVyQnRmVzlJNG5mRUg4cXg2dFFocEFEYWJLWUhvYXhFOU4ycGtRb3VUR2ZIQnRFa2ZTTTRFQWUxaFZHdi1CYUN6MG52OTJuWQ?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
+      "why": "",
+      "source": "The New York Times",
+      "published": "2026-12-28T10:02:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
+      "concepts": [],
       "cases": [
-        "redistricting"
+        "texas"
       ],
       "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Redistricting",
@@ -96,6 +94,38 @@
     },
     {
       "category": "Senate",
+      "title": "Michigan Senate Odds: Abdul El-Sayed vs. Mike Rogers Odds",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "VegasInsider",
+      "published": "2026-12-27T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm1zWi1waVRTOGtLRkVxcmg4Y3VHak94a3ZybjVtck9mVVhSOEs0bUtBbGhvcHcyU0FhNzdjci1aWldBVFhrV3A1NXdjUE51RWZJRm1qU3hoaTRqUlA1R1d3UG1tZEtWelRWSzk5X1RKbEJITEx2RTJUYTdtMjhpUzZjcnNyc0dUdnZYU0NJQWFlUQ?oc=5",
+      "concepts": [],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Economy and war",
+      "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
+      "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
+      "why": "Voters reward or punish the party in power for conditions they experience.",
+      "source": "Fox News",
+      "published": "2026-12-28T15:37:54Z",
+      "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
+      "concepts": [
+        "referendum"
+      ],
+      "cases": [],
+      "signal": 1,
+      "mechanism": "Referendum and retrospective voting",
+      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
+    },
+    {
+      "category": "Senate",
       "title": "Democrats win South Carolina Senate race in rebuke to Trump",
       "summary": "Open the source for the full story.",
       "why": "",
@@ -109,38 +139,6 @@
       "signal": 2,
       "mechanism": "",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Senate",
-      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Britannica",
-      "published": "2026-12-26T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Senate",
-      "title": "Mary Peltola | Alaska Native, Yupik Tribe, House of Representatives, Senate Candidate, Facts, & Biography",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Britannica",
-      "published": "2026-12-26T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92N0FJZENqSDhaTVhWZzVOQU5STXRMTjJxWkQ1RE9PaHg3U2dBcnJSeUIzNjhPMlYtX3NRbDViUFlQUnhSVzhhS05pWGV3RGUyemJVY3NQZl81NzQ1Qnc?oc=5",
-      "concepts": [],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
     }
   ]
 }
