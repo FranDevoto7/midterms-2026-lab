@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:43:57Z",
+  "updated_at": "2026-12-29T01:50:12Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -25,12 +25,30 @@
     },
     {
       "category": "Redistricting",
-      "title": "What to know about the fight against Florida’s redrawn congressional map",
+      "title": "Texas GOP redraw of congressional map falls far short of goal of 5 new Republican seats",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Tampa Bay Times",
-      "published": "2026-12-27T14:25:46Z",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTRsSk9VSzA2ZHNvUGREdXF0OFBLcEJjVk1MOTJPYUdDOVZoLXR6SUpFUG5QQWN2TmxJRUh6eDFadUhuSUJHUVA1VG9YZ1RTcDJ6Z3l1T1ZJOVk4QnN6S1lNRm1KbGIzeWlnU0ZfOUJ4MHR0UExOQ0FuRlpXZ3JWZjhJTWpuY2Z2ZGJ4TUdhUVFKZ2lkNks0bkVuMEhHcWJfQnFNZHZzbF8xOUtreGpjbzdtcFhaY0E3V1NkMzNxeDhVbnJJUnMxMmZ3eE1aM2ZqcVp5MkJzcw?oc=5",
+      "source": "KVUE",
+      "published": "2026-12-28T23:55:00Z",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQVE2UE53dFRFQXFabXFHY0ZWR0kyWUUyYXBzY3lMS1ljaW1pWjZQMUFlTnl4dXRhXzFsbDFpTHFlelI5cEZfUHFPWUwxcmVQOWZJa3I2ckg0ZmloV2NpZGp0NVdEQUFtNS10VEd5SnlTS05yUDNjSWVuTUhQVEJhOU5mZGNjNkx4OWRuX0Zub0NFaGdKRm1NZVV6T3EzaG9UZGF3RnpXeW5TeDh2MHk0WlZOTUtEOHlCVU8xaXVOTmV1MFpwMklLa215RkxsRk5GNkhtTmZHM0pXaVRoeFFPdnhoZ0tLS3VjSFViY2lDM0Q3dnRHTXMtVEZZeWZQS0NXMnI4cC1RSVpPTVRMWmdmeG5EVFBrQnBQZVVr?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Ohio senator proposes redistricting changes, expansion of state legislature",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Cleveland.com",
+      "published": "2026-12-28T22:05:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX0ZVcm9qYjI2WUktTkdydk9WN1pzRWtfemZQYWtKdk9KSTFtRHRrbVFqYVJULXY2T0Fwb3EyZEVwWEE3bTVOSXdUeDN1aWlLcjhnVWRDdE15NVdpZXM2a2h1QnYtTDBaUVFPU29mVk1PTmNFUnloejZVX1JxQzNHUmRIV01YV2JsR1VZT1paVExjeUZfWTZQeGlibEFnakR5a2pvVy1Fd1l5eFp6aUtSdzdXOUVROUszUUE?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -47,7 +65,7 @@
       "summary": "Open the source for the full story.",
       "why": "",
       "source": "The New York Times",
-      "published": "2026-12-28T10:02:04Z",
+      "published": "2026-12-28T20:14:31Z",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
       "concepts": [],
       "cases": [
@@ -56,6 +74,24 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Paxton’s margin against Abbott’s, county by county."
+    },
+    {
+      "category": "Redistricting",
+      "title": "What to know about the fight against Florida’s redrawn congressional map",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Tampa Bay Times",
+      "published": "2026-12-27T14:25:46Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTRsSk9VSzA2ZHNvUGREdXF0OFBLcEJjVk1MOTJPYUdDOVZoLXR6SUpFUG5QQWN2TmxJRUh6eDFadUhuSUJHUVA1VG9YZ1RTcDJ6Z3l1T1ZJOVk4QnN6S1lNRm1KbGIzeWlnU0ZfOUJ4MHR0UExOQ0FuRlpXZ3JWZjhJTWpuY2Z2ZGJ4TUdhUVFKZ2lkNks0bkVuMEhHcWJfQnFNZHZzbF8xOUtreGpjbzdtcFhaY0E3V1NkMzNxeDhVbnJJUnMxMmZ3eE1aM2ZqcVp5MkJzcw?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -107,38 +143,6 @@
       "signal": 2,
       "mechanism": "",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Economy and war",
-      "title": "Ro Khanna condemns Cuba strike, says Democrats 'must' impeach Trump when they take over Congress in January",
-      "summary": "Rep. Ro Khanna says Democrats must impeach Donald Trump after the Cuba strike, citing the Iran war and firings as the House reconvenes on January 3.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "Fox News",
-      "published": "2026-12-28T15:37:54Z",
-      "url": "https://www.foxnews.com/politics/ro-khanna-condemns-cuba-strike-says-democrats-must-impeach-trump-they-take-congress-january",
-      "concepts": [
-        "referendum"
-      ],
-      "cases": [],
-      "signal": 1,
-      "mechanism": "Referendum and retrospective voting",
-      "watch": "Whether vote choice tracks evaluations of the economy and the Iran war in exit polls and AP VoteCast, and whether places more exposed to fuel prices move differently."
-    },
-    {
-      "category": "Senate",
-      "title": "Democrats win South Carolina Senate race in rebuke to Trump",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Awani International",
-      "published": "2026-12-26T21:06:12Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUmd6M2RYRXVPQUVQQU05SlN5S2hfVldHSDNYYmloTWo3eWR6SFg4VjdSaUFVX08xQkxNYTBlNDV4TFlPblJkenk4N08xdS1lOFBvT3B3WXhaT0prTlFPU2pBMUtLWDh6LVlIOXNpZ0gtLWREU0JzR1RBbnB4aVhkaHZiSUlIMm9wRWY4QTdFSlZVcmFuNmFia3NuWm03UmY1TFg2SGEzQQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
     }
   ]
 }
