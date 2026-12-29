@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:50:12Z",
+  "updated_at": "2026-12-29T09:29:14Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -29,8 +29,26 @@
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
       "source": "KVUE",
-      "published": "2026-12-28T23:55:00Z",
+      "published": "2026-12-28T23:55:42Z",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQVE2UE53dFRFQXFabXFHY0ZWR0kyWUUyYXBzY3lMS1ljaW1pWjZQMUFlTnl4dXRhXzFsbDFpTHFlelI5cEZfUHFPWUwxcmVQOWZJa3I2ckg0ZmloV2NpZGp0NVdEQUFtNS10VEd5SnlTS05yUDNjSWVuTUhQVEJhOU5mZGNjNkx4OWRuX0Zub0NFaGdKRm1NZVV6T3EzaG9UZGF3RnpXeW5TeDh2MHk0WlZOTUtEOHlCVU8xaXVOTmV1MFpwMklLa215RkxsRk5GNkhtTmZHM0pXaVRoeFFPdnhoZ0tLS3VjSFViY2lDM0Q3dnRHTXMtVEZZeWZQS0NXMnI4cC1RSVpPTVRMWmdmeG5EVFBrQnBQZVVr?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Why the Texas GOP's redistricting efforts failed",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "KVUE",
+      "published": "2026-12-28T23:31:25Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSXlTUzJjV1ppZS1XSE5YNXJyTDhQUzg4c2x1aU5iVnZ6c1pOZjlHMktGRWlzVDhHblUxX3d6X2EtSzViUWU2OWNZbUZaM1d6VDlJd21TQS1BbGpNVFU1SG85eUtnckltOVJteFViUks0V241eURVWjBBS01tN2s0NDU5dGRzaG8td05tV1F4QVh5VFJNZmN5d2o5dVg1MHBFaUJjSVJIUEIyTUFEd2lUUzM1QkE5Nlp5QTFReFBFTmVlRXh5VkloM0NKenplRTJYaS05T3hn?oc=5",
       "concepts": [
         "redistricting"
       ],
@@ -60,22 +78,6 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "The New York Times",
-      "published": "2026-12-28T20:14:31Z",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
-      "concepts": [],
-      "cases": [
-        "texas"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
       "category": "Redistricting",
       "title": "What to know about the fight against Florida’s redrawn congressional map",
       "summary": "Open the source for the full story.",
@@ -92,6 +94,22 @@
       "signal": 2,
       "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "The New York Times",
+      "published": "2026-12-28T10:02:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
+      "concepts": [],
+      "cases": [
+        "texas"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Redistricting",
@@ -127,22 +145,6 @@
       "signal": 1,
       "mechanism": "Divided government and veto players",
       "watch": "Chamber control, committee gavels, confirmations and the next appropriations fight."
-    },
-    {
-      "category": "Senate",
-      "title": "Michigan Senate Odds: Abdul El-Sayed vs. Mike Rogers Odds",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "VegasInsider",
-      "published": "2026-12-27T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm1zWi1waVRTOGtLRkVxcmg4Y3VHak94a3ZybjVtck9mVVhSOEs0bUtBbGhvcHcyU0FhNzdjci1aWldBVFhrV3A1NXdjUE51RWZJRm1qU3hoaTRqUlA1R1d3UG1tZEtWelRWSzk5X1RKbEJITEx2RTJUYTdtMjhpUzZjcnNyc0dUdnZYU0NJQWFlUQ?oc=5",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     }
   ]
 }
