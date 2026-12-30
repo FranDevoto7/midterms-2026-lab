@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:14:29Z",
+  "updated_at": "2026-12-30T14:19:07Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -41,6 +41,40 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
+      "category": "Senate",
+      "title": "What to watch in Tuesday primaries: Michigan Senate race could shape Congress",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "KOAA News 5",
+      "published": "2026-12-29T15:25:03Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkVZYUFZbW5MM2txUkRYMEZKekwyd2NGb1ZxeC1wcW11WjV4Uk1lQllaMXNSZHp3OUQxaUxIUWxxLU9GT3dFVGxzVllZVzBfNXBQTkRweTRXa0RNcHA5WDQxOW1najFGV3N6V0VEcHVKeVVsMUp1WjY2NzBlUWZFaTJYWmpVMnBwU0h4Ui1PeGZFQl9aWTcwN0cxeFRMNEVOR3ZFcVBQdGlzSlJDdXBFeDZURVhmQUtaakRsZFJqbHp2R010VlE?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Senate",
+      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
+      "summary": "Open the source for the full story.",
+      "why": "",
+      "source": "Britannica",
+      "published": "2026-12-30T06:11:19Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
+      "concepts": [],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
       "category": "Redistricting",
       "title": "Texas GOP redraw of congressional map falls far short of goal of 5 new Republican seats",
       "summary": "Open the source for the full story.",
@@ -77,22 +111,6 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Senate",
-      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Britannica",
-      "published": "2026-12-29T21:53:14Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
       "category": "Redistricting",
       "title": "Ohio senator proposes redistricting changes, expansion of state legislature",
       "summary": "Open the source for the full story.",
@@ -112,35 +130,19 @@
     },
     {
       "category": "Senate",
-      "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-      "summary": "When the new Congress convenes on Jan. 3, Abdul El-Sayed will be sworn in as the new U.S. senator from Michigan. He'll be the first Muslim American to serve in the Senate.",
-      "why": "",
-      "source": "NPR",
-      "published": "2026-12-29T10:00:00Z",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
-    },
-    {
-      "category": "Senate",
-      "title": "SC Senator-elect Dr. Annie Andrews lands 5 key Senate committee seats, including Health and Commerce",
+      "title": "James Talarico Joins Senate Panel Set to Question Pete Hegseth",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "FOX Carolina News",
-      "published": "2026-12-29T19:02:00Z",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNTFmTmlDSHQzQk5BSzRablJIdmtXSWxsM09wMEU0WkNfY0VHbi0zQWp1QlZJaTlHbUw4dXQtdzBOMWZXS2Z6UTFLYWhLN3NIaldtaUFRb2dFUV93UkU3U2x1ejRRS0FLNkotd25oVi1wZF9nZXE1Y20xN0JOcVFDTERFbGw3MG9CX0g4eGlFcnBGSTl5VDFwX2tPdzVBTnBmZExqaGxaeGdLekJmbTJDWloweEdkVDVDcWlJY3B1VTlNNGdxa3ZiQmVOQnpfc0U?oc=5",
+      "source": "Law Commentary",
+      "published": "2026-12-30T01:30:00Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHVfX1RqaUhFZmQ2Y0tNMlZNaUVKZHctbnpyOEh4M2FKVkVCclFWeGNZUU0ycFlVSmpabm90Qk1lbGRLMEp0eUNiTnc1NTBPV2dSbGI3R2xEX0FteEd3QjQ2akhIbHowWmFhMEJvcWlmaksxYUlRU3VobzNHYzlUNE9vUnE3eUw1OEhUbG11SFNCRloyQkh2Sg?oc=5",
       "concepts": [],
       "cases": [
-        "reach"
+        "texas"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     }
   ]
 }
