@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31T10:46:06Z",
+  "updated_at": "2026-12-31T18:41:05Z",
   "mode": "automatic-rss",
-  "feeds_ok": 18,
+  "feeds_ok": 17,
   "feeds_failed": [
     "Google News"
   ],
   "stories": [
     {
       "category": "Redistricting",
-      "title": "Wisconsin Supreme Court puts 1 congressional map lawsuit on hold",
+      "title": "Wisconsin Supreme Court puts congressional redistricting lawsuit on hold",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WBAY",
-      "published": "2026-12-31T04:28:00Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkt2eFViZGtFVWRxQkhUVm5ORHpNcnJtc2RBM2VrMHJzQlAzc1lUYnllSnhrVDJlak1GV2JuWkdOQTJsN1BPNlU0VkZibll4Z2pOeFRPZi1rOWFxMzhhU2dNcm5vRVFOMWxlTU1Wc2czV0V1elludlNUYWJDM0FHSFNMWmQ0Y1E5RC1qWmZmY0YzelIwTE8wQVp3?oc=5",
+      "source": "WTMJ",
+      "published": "2026-12-31T17:50:10Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVhMSVRRMXN1aWxYckJYUDVuakE0a0FQR0pRM0IyRG03eUZ6WXg4RDd2aWhONk5FMXMyeGZhODRfVkJ0Ym5HbFhVbVY4MC1HMGJmQTRWY056Q1BUYTQyeWF4QmZrS1lUZEVNQTNJQXoyQjlDdTZlbHBwRDN3ZmhmaTBlSnBzbk5lWEJFZU54OUEyS2NCc19Iamlkd0U5LWFFd2toeEtVSjdJQQ?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
@@ -26,23 +26,76 @@
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
-      "category": "Redistricting",
-      "title": "Who won the redistricting war? So far, it looks like Democrats",
-      "summary": "Open the source for the full story.",
-      "why": "Voters reward or punish the party in power for conditions they experience.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-29T18:51:47Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT2pXNHZ6bVlpalZrcTRGTF9zM0lEanlSWEpxX1E1VF84OFkzZ3lEbURkdVY5V0ZxNlF6SnhZNVRacTZLSU5rR1JwRlY0MVVXM2FJQjJMVE9OTkhobHVaTGQtSVRRRzdvam40Q21yVFdNWkFFSXhFbEpualRQY1FMaEg1dWk0d9IBiwFBVV95cUxNdGxHR2Z2T000cFlEVDBvRTN1emRXNUdjdE1tT3Y2SzFxSGVvaWVoTkNCcDlPTFpMdTZtV2laYUlqTFpoMmZIR0NVSlV2anlGd0Znd1BkSTFZMFNIOXVQOXBrYUNWVHhmdW5QSjZCNGJ4Q25OYWtQdkdNVG5STURlbTlIVTJhVERDVHJN?oc=5",
+      "category": "Senate",
+      "title": "Former Trump adviser: El-Sayed could 'pull an Obama' and run for president in 2028",
+      "summary": "Former White House AI and cryptocurrency czar David Sacks says Michigan Sen.-elect Abdul El-Sayed (D) could be running for president in 2028, calling him one of the leading progressives in the Democratic Party.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "The Hill",
+      "published": "2026-12-31T16:32:34Z",
+      "url": "https://thehill.com/homenews/campaign/6309897-david-sacks-all-in-podcast-el-sayed/",
       "concepts": [
-        "referendum",
+        "party-coalitions"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Texas Democrats File Bills to Strip Redistricting Power From Legislature",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Hoodline",
+      "published": "2026-12-31T18:18:52Z",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1V4b1Q5OEpiNjR0Rlp5aEMyNnNURGk0S1RJQ1BzZm1TV3JOaGVJRk41UjEyMWh5TW1rNmJsbGdNZmJCaXZrY09yQlVfMkQwRVMwenFzZVRLWVpIRkpUOFlGZ1JmX3U4azV5Q21SenpuOTZnM1JldVJfVkVnYzByb1VnMmt6VGhWaFZTeEpjeE03NFh5UzJsTXZvUkdaZEhhVmVaMA?oc=5",
+      "concepts": [
         "redistricting"
       ],
       "cases": [
         "redistricting"
       ],
       "signal": 2,
-      "mechanism": "Referendum and retrospective voting",
+      "mechanism": "Gerrymandering and the seats–votes link",
       "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Senate",
+      "title": "Democratic Rep. Haley Stevens endorses GOP candidate Mike Rogers in Michigan US Senate race",
+      "summary": "Open the source for the full story.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-31T10:51:59Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTlJYd3c1XzlwSnBGZVIyRDlycXViYzVYUkgtN2IwWjFkNDdHT2I3M09Kb3dZaTZtbGd6VEN1TmpiT3cyZVFIa0w0cEZWWGZPTTNFRV8wcEpyNG95ak1jVTJtQlpwTURCS0dxRzZ3ajJMUGxEMmVRaENoMWRCamQtWDVRbWlVYUdhT3BlVzVSWWwtSnZ4YXZNU2p6ZHhOOV9yVGEyLS16c9IBrAFBVV95cUxPcWtuRkpZT2FsMEtxa3hLcE5jSlg1WFp4Tkx1NjRHVFVDZlprTGRoMVpkbkhjLVVzSV83Q3p6b3pkXzdreklHTVcxZGRUSUZmNXZ5MHRqR0dZdUJvcl9XY0JPVlBvUVNRck96Q2FQWXU1Z01waW5ZbFpwVmk4a09LWHFQWmY1bXBlSW1xQTRNVk1XZnhGUDZJOExyWWJyZUlFRmQtcDBoVmZ5Z25w?oc=5",
+      "concepts": [
+        "elite-cues"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Senate",
+      "title": "El-Sayed projected to win high-stakes Michigan Senate Democratic primary, as 5 states hold elections",
+      "summary": "Open the source for the full story.",
+      "why": "Nominations reveal bargaining among a party’s factions.",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-31T10:13:24Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDNwTTJ3aXpjYXlBQTRNLUlxUW9fZndfOS03VEN2RzBseV9nc0Z3NkQtOHA0SHZxYVU0OC1uaVFFLVd1UWNReFRpSVpvNllQdTkxYVpMY3E3V3JkVktrbkRUa3NTWmJZVl9zVDNRQ2VsSndxMHZfY3ZUcllyVGtJSTNHVjltZHNoMktjNlhDVEJ2TnJ3MXE0Sk16SENIX0p20gGmAUFVX3lxTE1mbFVabnVWb3BvTEphWUpRUDRRaUp3dkhfLS1PSDA0UFVlNWxXZ25NLTdfRFdfMXdqX2JxWVZvWXZCakQ2Q0dGZlJhN2JFblQ0T0hmM3BFU2NtdEFFNXJQN0VhMUo2aEhBeTEtaUVlaHJOODBXc0tNUy0zU2w3WDZVT2hmQlptUFBQdFpMNjFiOEMtOXNCZ3ZzbjVNQndCQTQxZ3pxbWc?oc=5",
+      "concepts": [
+        "party-coalitions"
+      ],
+      "cases": [
+        "michigan"
+      ],
+      "signal": 2,
+      "mechanism": "Party coalitions, primaries and nominations",
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
       "category": "Redistricting",
@@ -64,88 +117,35 @@
     },
     {
       "category": "Senate",
-      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
+      "title": "2026 Review: Democrat James Talarico’s U.S. Senate Win",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "Britannica",
-      "published": "2026-12-31T06:01:01Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
+      "source": "The Texan",
+      "published": "2026-12-31T11:08:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1A5Y002dkpEY2lYb1U5bmtmbFV1cENHMjE4dGVnTDVzSE1JTEdIVGZVRzhXcmlxbkdGZHJ5eFR0RnAzOU9GejhCWk5ZeXREd0laeXItQVYtcjdoMTBCV19MMWx1cTU3aWZpTDhudUkyNVBrU3N0SXAtbUY0NXB1TUpHNFVDZEg5QkZVejRUam91WE5oYThoZ3M2YkVyZlVpb3k4NmNqbnJZS2N3VWREX1dMNXFaVUhjX3ExU3RIVDBiU1JtN2pYaEZQWWc2RXdEMEJDYTVB?oc=5",
       "concepts": [],
       "cases": [
-        "michigan"
+        "texas"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+      "watch": "Paxton’s margin against Abbott’s, county by county."
     },
     {
       "category": "Senate",
-      "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race",
+      "title": "Democrat Adam Hamilton pulls off upset in Kansas Senate race",
       "summary": "Open the source for the full story.",
-      "why": "Trusted figures help voters infer which choice fits their values.",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "published": "2026-12-29T04:56:03Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
-      "concepts": [
-        "elite-cues",
-        "party-coalitions"
-      ],
-      "cases": [
-        "alaska"
-      ],
-      "signal": 2,
-      "mechanism": "Elite cues and endorsements",
-      "watch": "Daniel J. Sullivan’s first-choice share compared with his 2.5% in the primary."
-    },
-    {
-      "category": "Senate",
-      "title": "Sherrod Brown, former Banking chair, to return to panel",
-      "summary": "Sen. Sherrod Brown (D-Ohio) will once again sit on the Senate Banking Committee, after chairing the panel for the final four years of his first stint in the upper chamber.",
-      "why": "Nominations reveal bargaining among a party’s factions.",
-      "source": "The Hill",
-      "published": "2026-12-29T19:39:24Z",
-      "url": "https://thehill.com/homenews/senate/6306417-brown-joins-senate-banking-committee/",
-      "concepts": [
-        "party-coalitions"
-      ],
+      "why": "",
+      "source": "ABC15 Arizona",
+      "published": "2026-12-31T08:39:34Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzg0VmRaTDF2R3lXVTlCQ0xkY3VOaXlLUnZqVFlhWmx6Z0FHTnFpTi1qVDg3VzF4SzVaNk56ZjNXaEJZeWcwRU1iX1JLOUFEMmVwV21OYW10OVdCWERabXFPVW43UmNQUFFzZ0gwa25hRnFjejRDN010V0dkUWRwVHV6WTJRTmFmM1JEcXRWejRjQldsMFM1VHpXdw?oc=5",
+      "concepts": [],
       "cases": [
         "reach"
       ],
       "signal": 2,
-      "mechanism": "Party coalitions, primaries and nominations",
+      "mechanism": "",
       "watch": "The gap between each Senate margin and Trump’s 2024 margin."
-    },
-    {
-      "category": "Ballot questions",
-      "title": "Maura Healey | Governor, Partner, Massachusetts, & Facts",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "Britannica",
-      "published": "2026-12-31T03:57:50Z",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pSWJzWWFnQWZOcFAtMjJmdUY3UFFENDFpOTZzOUpZLVJCZnExel9IdDBOZDJfUmltcER5YVEtRU9xTFF2aGVreW0xVTU4SkhWa1RPNERRX2JhUjVJbWc?oc=5",
-      "concepts": [],
-      "cases": [
-        "massachusetts"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Whether Question 7 passes, and in which kinds of towns."
-    },
-    {
-      "category": "Senate",
-      "title": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
-      "summary": "Incoming Michigan Senate Majority Leader Darrin Camilleri blasts Gov. Gretchen Whitmer's opt-in to Trump's voucher scheme as a threat to public schools.",
-      "why": "",
-      "source": "Fox News",
-      "published": "2026-12-30T15:17:24Z",
-      "url": "https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
-      "concepts": [],
-      "cases": [
-        "michigan"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     }
   ]
 }
