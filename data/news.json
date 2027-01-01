@@ -1,19 +1,36 @@
 {
-  "updated_at": "2026-12-31T18:41:05Z",
+  "updated_at": "2027-01-01T00:28:56Z",
   "mode": "automatic-rss",
-  "feeds_ok": 17,
-  "feeds_failed": [
-    "Google News"
-  ],
+  "feeds_ok": 19,
+  "feeds_failed": [],
   "stories": [
     {
+      "category": "Senate",
+      "title": "The politicians who lost their careers to scandal in 2026",
+      "summary": "Graham Platner abandoned his Maine Senate campaign in July in response to sexual assault allegations he denies after allies like Ro Khanna withdrew endorsements.",
+      "why": "Trusted figures help voters infer which choice fits their values.",
+      "source": "Fox News",
+      "published": "2026-12-31T19:00:17Z",
+      "url": "https://www.foxnews.com/politics/politicians-lost-careers-scandal-2026",
+      "concepts": [
+        "elite-cues",
+        "candidate-quality"
+      ],
+      "cases": [
+        "maine"
+      ],
+      "signal": 2,
+      "mechanism": "Elite cues and endorsements",
+      "watch": "Collins’s margin against the Republican candidate for governor, town by town."
+    },
+    {
       "category": "Redistricting",
-      "title": "Wisconsin Supreme Court puts congressional redistricting lawsuit on hold",
+      "title": "Wisconsin Supreme Court puts congressional redistricting lawsuit on hold - WTMJ",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "WTMJ",
-      "published": "2026-12-31T17:50:10Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVhMSVRRMXN1aWxYckJYUDVuakE0a0FQR0pRM0IyRG03eUZ6WXg4RDd2aWhONk5FMXMyeGZhODRfVkJ0Ym5HbFhVbVY4MC1HMGJmQTRWY056Q1BUYTQyeWF4QmZrS1lUZEVNQTNJQXoyQjlDdTZlbHBwRDN3ZmhmaTBlSnBzbk5lWEJFZU54OUEyS2NCc19Iamlkd0U5LWFFd2toeEtVSjdJQQ?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-31T20:04:50Z",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MNVhnSHppLUlpdWtJNzBvdTBsbGtucEV6R0VBT2ttSlB6ODlIYUpqbmR2dmxfakM3dkhV?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
@@ -42,6 +59,24 @@
       "signal": 2,
       "mechanism": "Party coalitions, primaries and nominations",
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
+    },
+    {
+      "category": "Redistricting",
+      "title": "Indiana Republicans Avoided a Redistricting Disaster",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "Political Wire",
+      "published": "2026-12-31T22:43:24Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWFnZmVrSGJFeml0Tkxlc0hBR2NubURuSkRxN2xuQTd2ZzBXM2JYQ3BMUXE0OUFkSnotM3ItV0RNVWhQekQ4NUVYTjB1czZJT0hXd1BUQ2ZWR0xsVmRmLUJqTVh5Ry1aV0VNeGJMOUEyVGc4aUxtMlhrZERETVJBOWdKcU5nQmpTMlE?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
     },
     {
       "category": "Redistricting",
@@ -98,54 +133,20 @@
       "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     },
     {
-      "category": "Redistricting",
-      "title": "Texas Democrats Propose Redistricting Changes for 2027",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "The Daily Signal",
-      "published": "2026-12-30T14:31:27Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUF9KcmtkTUY0cm9oLWFNbDhyR3ZRZG91Wno2STdVbXA0WHBCcXpTM3UzRmpCenpzdlpFSGxfczY1Zm52R25HbE1KeTVxU0dLNmVtRWFOOGdCWnQzSDJKZVVha1k4M0ljVTlkUGQ3a2FDVXhqVndpTjlSZm9sOE9GV3UzRkh2VERQMTNOcmR0dklQR281Z3c?oc=5",
-      "concepts": [
-        "redistricting"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
-    {
       "category": "Senate",
-      "title": "2026 Review: Democrat James Talarico’s U.S. Senate Win",
+      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background",
       "summary": "Open the source for the full story.",
       "why": "",
-      "source": "The Texan",
-      "published": "2026-12-31T11:08:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY1A5Y002dkpEY2lYb1U5bmtmbFV1cENHMjE4dGVnTDVzSE1JTEdIVGZVRzhXcmlxbkdGZHJ5eFR0RnAzOU9GejhCWk5ZeXREd0laeXItQVYtcjdoMTBCV19MMWx1cTU3aWZpTDhudUkyNVBrU3N0SXAtbUY0NXB1TUpHNFVDZEg5QkZVejRUam91WE5oYThoZ3M2YkVyZlVpb3k4NmNqbnJZS2N3VWREX1dMNXFaVUhjX3ExU3RIVDBiU1JtN2pYaEZQWWc2RXdEMEJDYTVB?oc=5",
+      "source": "Britannica",
+      "published": "2026-12-31T22:38:12Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5STGJ2a0R5eXp0Z3VaVkNsNm5SS3ZYY2c5WUI2c0RKUHVqS3JiSVd2N1NENENWWHhldFdDZXBNZmdJUTNRY1Y1MmlCdVBkR2V3ajl5THFpRjBwRkJkLVUtYw?oc=5",
       "concepts": [],
       "cases": [
-        "texas"
+        "michigan"
       ],
       "signal": 2,
       "mechanism": "",
-      "watch": "Paxton’s margin against Abbott’s, county by county."
-    },
-    {
-      "category": "Senate",
-      "title": "Democrat Adam Hamilton pulls off upset in Kansas Senate race",
-      "summary": "Open the source for the full story.",
-      "why": "",
-      "source": "ABC15 Arizona",
-      "published": "2026-12-31T08:39:34Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzg0VmRaTDF2R3lXVTlCQ0xkY3VOaXlLUnZqVFlhWmx6Z0FHTnFpTi1qVDg3VzF4SzVaNk56ZjNXaEJZeWcwRU1iX1JLOUFEMmVwV21OYW10OVdCWERabXFPVW43UmNQUFFzZ0gwa25hRnFjejRDN010V0dkUWRwVHV6WTJRTmFmM1JEcXRWejRjQldsMFM1VHpXdw?oc=5",
-      "concepts": [],
-      "cases": [
-        "reach"
-      ],
-      "signal": 2,
-      "mechanism": "",
-      "watch": "The gap between each Senate margin and Trump’s 2024 margin."
+      "watch": "Oakland, Macomb and Wayne counties, where Stevens led the primary, against comparable places where she did not."
     }
   ]
 }
