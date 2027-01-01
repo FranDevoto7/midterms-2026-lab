@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:39:19Z",
+  "updated_at": "2027-01-01T22:42:54Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
@@ -25,12 +25,12 @@
     },
     {
       "category": "Redistricting",
-      "title": "Wisconsin Supreme Court puts congressional redistricting lawsuit on hold - WTMJ",
+      "title": "Wisconsin Supreme Court puts congressional redistricting lawsuit on hold",
       "summary": "Open the source for the full story.",
       "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "Howl.Link",
-      "published": "2026-12-31T20:04:50Z",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MNVhnSHppLUlpdWtJNzBvdTBsbGtucEV6R0VBT2ttSlB6ODlIYUpqbmR2dmxfakM3dkhV?oc=5",
+      "source": "WTMJ",
+      "published": "2026-12-31T17:50:10Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUVhMSVRRMXN1aWxYckJYUDVuakE0a0FQR0pRM0IyRG03eUZ6WXg4RDd2aWhONk5FMXMyeGZhODRfVkJ0Ym5HbFhVbVY4MC1HMGJmQTRWY056Q1BUYTQyeWF4QmZrS1lUZEVNQTNJQXoyQjlDdTZlbHBwRDN3ZmhmaTBlSnBzbk5lWEJFZU54OUEyS2NCc19Iamlkd0U5LWFFd2toeEtVSjdJQQ?oc=5",
       "concepts": [
         "redistricting",
         "federalism"
