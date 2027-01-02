@@ -1,28 +1,9 @@
 {
-  "updated_at": "2027-01-02T03:26:20Z",
+  "updated_at": "2027-01-02T11:25:27Z",
   "mode": "automatic-rss",
   "feeds_ok": 19,
   "feeds_failed": [],
   "stories": [
-    {
-      "category": "Redistricting",
-      "title": "Mississippi House sends the Senate a Supreme Court redistricting plan designed to help Republicans",
-      "summary": "Open the source for the full story.",
-      "why": "District lines translate votes into seats, and interested actors draw them.",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2027-01-01T13:10:52Z",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOV0dmR296QUdrUjdTYXh6c2ViMkUwQkJOdC0tYU5DREhMbElZdERTc3pFdUlIa1FaeGlGeWJDek1yR2R6andzdnJwV1hhVDVRSE1ZQVY3TmtJdnhQd19nLWhlVmtkUG1lSmtVc1JlRlV3SGVIVnNVVVN6bmRzRXJXVXQ2VGtuUHNGVmc0eHBsM0VNREt4UEVyMXZHcnRhanpwSzBMM0lDVG13VUlDNEZTeVllQnRZaVFZbFYxTWxQTS1XNVZaR1JvSDdlSzM0aVozUGNDTHZqQjRSV0l5dWc2UFNRNTFXV0kxMy1LTUo1MEZ3aC1zalE?oc=5",
-      "concepts": [
-        "redistricting",
-        "federalism"
-      ],
-      "cases": [
-        "redistricting"
-      ],
-      "signal": 2,
-      "mechanism": "Gerrymandering and the seats–votes link",
-      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
-    },
     {
       "category": "Senate",
       "title": "The politicians who lost their careers to scandal in 2026",
@@ -140,6 +121,24 @@
       "source": "Hoodline",
       "published": "2026-12-31T18:18:52Z",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1V4b1Q5OEpiNjR0Rlp5aEMyNnNURGk0S1RJQ1BzZm1TV3JOaGVJRk41UjEyMWh5TW1rNmJsbGdNZmJCaXZrY09yQlVfMkQwRVMwenFzZVRLWVpIRkpUOFlGZ1JmX3U4azV5Q21SenpuOTZnM1JldVJfVkVnYzByb1VnMmt6VGhWaFZTeEpjeE03NFh5UzJsTXZvUkdaZEhhVmVaMA?oc=5",
+      "concepts": [
+        "redistricting"
+      ],
+      "cases": [
+        "redistricting"
+      ],
+      "signal": 2,
+      "mechanism": "Gerrymandering and the seats–votes link",
+      "watch": "Texas and Florida seats drawn on 2024 margins: do they hold in a less favorable environment?"
+    },
+    {
+      "category": "Redistricting",
+      "title": "Texas Democrats Propose Redistricting Changes for 2027",
+      "summary": "Open the source for the full story.",
+      "why": "District lines translate votes into seats, and interested actors draw them.",
+      "source": "The Daily Signal",
+      "published": "2026-12-30T14:31:27Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUF9KcmtkTUY0cm9oLWFNbDhyR3ZRZG91Wno2STdVbXA0WHBCcXpTM3UzRmpCenpzdlpFSGxfczY1Zm52R25HbE1KeTVxU0dLNmVtRWFOOGdCWnQzSDJKZVVha1k4M0ljVTlkUGQ3a2FDVXhqVndpTjlSZm9sOE9GV3UzRkh2VERQMTNOcmR0dklQR281Z3c?oc=5",
       "concepts": [
         "redistricting"
       ],
